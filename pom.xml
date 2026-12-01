@@ -246,6 +246,41 @@
 
     <build>
         <plugins>
+            <!-- PIT: mutation testing (Fase 10) -->
+            <plugin>
+                <groupId>org.pitest</groupId>
+                <artifactId>pitest-maven</artifactId>
+                <version>1.20.2</version>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.pitest</groupId>
+                        <artifactId>pitest-junit5-plugin</artifactId>
+                        <version>1.2.3</version>
+                    </dependency>
+                </dependencies>
+                <configuration>
+                    <targetClasses>
+                        <param>org.springframework.samples.petclinic.service.UserServiceImpl</param>
+                        <param>org.springframework.samples.petclinic.model.Owner</param>
+                        <param>org.springframework.samples.petclinic.util.CallMonitoringAspect</param>
+                        <param>org.springframework.samples.petclinic.rest.controller.BindingErrorsResponse</param>
+                    </targetClasses>
+                    <targetTests>
+                        <param>org.springframework.samples.petclinic.service.UserServiceImplTests</param>
+                        <param>org.springframework.samples.petclinic.model.OwnerModelTests</param>
+                        <param>org.springframework.samples.petclinic.util.CallMonitoringAspectTests</param>
+                        <param>org.springframework.samples.petclinic.rest.controller.BindingErrorsResponseTests</param>
+                    </targetTests>
+                    <outputFormats>
+                        <outputFormat>HTML</outputFormat>
+                        <outputFormat>XML</outputFormat>
+                    </outputFormats>
+                    <threads>2</threads>
+                    <jvmArgs>
+                        <value>-Xmx1g</value>
+                    </jvmArgs>
+                </configuration>
+            </plugin>
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
@@ -296,12 +331,12 @@
                                         <limit>
                                             <counter>LINE</counter>
                                             <value>COVEREDRATIO</value>
-                                            <minimum>0.20</minimum>
+                                            <minimum>0.90</minimum>
                                         </limit>
                                         <limit>
                                             <counter>BRANCH</counter>
                                             <value>COVEREDRATIO</value>
-                                            <minimum>0.10</minimum>
+                                            <minimum>0.80</minimum>
                                         </limit>
                                     </limits>
                                 </rule>

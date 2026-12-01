@@ -1,0 +1,254 @@
+{
+  "info": {
+    "name": "PetClinic REST - CRUD",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Owners",
+      "item": [
+        {
+          "name": "Crear owner",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('201 Created', () => pm.response.to.have.status(201));",
+            "pm.test('Temps de resposta < 2000 ms', () => pm.expect(pm.response.responseTime).to.be.below(2000));",
+            "const json = pm.response.json();",
+            "pm.test('JSON amb id i dades correctes', () => {",
+            "  pm.expect(json.id).to.be.a('number');",
+            "  pm.expect(json.firstName).to.eql('Marc');",
+            "  pm.expect(json.city).to.eql('Vic');",
+            "});",
+            "pm.collectionVariables.set('ownerId', json.id);"
+          ]}}],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"firstName\":\"Marc\",\"lastName\":\"Codina\",\"address\":\"Carrer Major 1\",\"city\":\"Vic\",\"telephone\":\"6001234567\"}"},
+            "url": {"raw": "{{baseUrl}}/owners", "host": ["{{baseUrl}}"], "path": ["owners"]}
+          }
+        },
+        {
+          "name": "Llegir owner",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('Temps de resposta < 2000 ms', () => pm.expect(pm.response.responseTime).to.be.below(2000));",
+            "const json = pm.response.json();",
+            "pm.test('Mateix id i cognom', () => {",
+            "  pm.expect(json.id).to.eql(parseInt(pm.collectionVariables.get('ownerId')));",
+            "  pm.expect(json.lastName).to.eql('Codina');",
+            "});"
+          ]}}],
+          "request": {
+            "method": "GET",
+            "url": {"raw": "{{baseUrl}}/owners/{{ownerId}}", "host": ["{{baseUrl}}"], "path": ["owners", "{{ownerId}}"]}
+          }
+        },
+        {
+          "name": "Actualitzar owner",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('204 No Content', () => pm.response.to.have.status(204));",
+            "pm.test('Temps de resposta < 2000 ms', () => pm.expect(pm.response.responseTime).to.be.below(2000));"
+          ]}}],
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"firstName\":\"Marc\",\"lastName\":\"Codina\",\"address\":\"Carrer Major 1\",\"city\":\"Manlleu\",\"telephone\":\"6001234567\"}"},
+            "url": {"raw": "{{baseUrl}}/owners/{{ownerId}}", "host": ["{{baseUrl}}"], "path": ["owners", "{{ownerId}}"]}
+          }
+        },
+        {
+          "name": "Verificar actualitzacio",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('Ciutat actualitzada', () => pm.expect(pm.response.json().city).to.eql('Manlleu'));"
+          ]}}],
+          "request": {
+            "method": "GET",
+            "url": {"raw": "{{baseUrl}}/owners/{{ownerId}}", "host": ["{{baseUrl}}"], "path": ["owners", "{{ownerId}}"]}
+          }
+        },
+        {
+          "name": "Esborrar owner",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('204 No Content', () => pm.response.to.have.status(204));",
+            "pm.test('Temps de resposta < 2000 ms', () => pm.expect(pm.response.responseTime).to.be.below(2000));"
+          ]}}],
+          "request": {
+            "method": "DELETE",
+            "url": {"raw": "{{baseUrl}}/owners/{{ownerId}}", "host": ["{{baseUrl}}"], "path": ["owners", "{{ownerId}}"]}
+          }
+        },
+        {
+          "name": "NEGATIU - owner esborrat no existeix",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('404 Not Found', () => pm.response.to.have.status(404));"
+          ]}}],
+          "request": {
+            "method": "GET",
+            "url": {"raw": "{{baseUrl}}/owners/{{ownerId}}", "host": ["{{baseUrl}}"], "path": ["owners", "{{ownerId}}"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pet types",
+      "item": [
+        {
+          "name": "Crear pettype",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('201 Created', () => pm.response.to.have.status(201));",
+            "pm.test('Temps de resposta < 2000 ms', () => pm.expect(pm.response.responseTime).to.be.below(2000));",
+            "const json = pm.response.json();",
+            "pm.test('JSON amb id i nom', () => {",
+            "  pm.expect(json.id).to.be.a('number');",
+            "  pm.expect(json.name).to.eql('turtle');",
+            "});",
+            "pm.collectionVariables.set('petTypeId', json.id);"
+          ]}}],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\":\"turtle\"}"},
+            "url": {"raw": "{{baseUrl}}/pettypes", "host": ["{{baseUrl}}"], "path": ["pettypes"]}
+          }
+        },
+        {
+          "name": "Llegir pettype",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('Nom correcte', () => pm.expect(pm.response.json().name).to.eql('turtle'));"
+          ]}}],
+          "request": {
+            "method": "GET",
+            "url": {"raw": "{{baseUrl}}/pettypes/{{petTypeId}}", "host": ["{{baseUrl}}"], "path": ["pettypes", "{{petTypeId}}"]}
+          }
+        },
+        {
+          "name": "Actualitzar pettype",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('204 No Content', () => pm.response.to.have.status(204));"
+          ]}}],
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"id\":{{petTypeId}},\"name\":\"tortoise\"}"},
+            "url": {"raw": "{{baseUrl}}/pettypes/{{petTypeId}}", "host": ["{{baseUrl}}"], "path": ["pettypes", "{{petTypeId}}"]}
+          }
+        },
+        {
+          "name": "Verificar pettype actualitzat",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('Nom actualitzat', () => pm.expect(pm.response.json().name).to.eql('tortoise'));"
+          ]}}],
+          "request": {
+            "method": "GET",
+            "url": {"raw": "{{baseUrl}}/pettypes/{{petTypeId}}", "host": ["{{baseUrl}}"], "path": ["pettypes", "{{petTypeId}}"]}
+          }
+        },
+        {
+          "name": "Esborrar pettype",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('204 No Content', () => pm.response.to.have.status(204));"
+          ]}}],
+          "request": {
+            "method": "DELETE",
+            "url": {"raw": "{{baseUrl}}/pettypes/{{petTypeId}}", "host": ["{{baseUrl}}"], "path": ["pettypes", "{{petTypeId}}"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Specialties",
+      "item": [
+        {
+          "name": "Crear specialty",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('201 Created', () => pm.response.to.have.status(201));",
+            "pm.test('Temps de resposta < 2000 ms', () => pm.expect(pm.response.responseTime).to.be.below(2000));",
+            "const json = pm.response.json();",
+            "pm.test('JSON amb id i nom', () => {",
+            "  pm.expect(json.id).to.be.a('number');",
+            "  pm.expect(json.name).to.eql('cardiology');",
+            "});",
+            "pm.collectionVariables.set('specialtyId', json.id);"
+          ]}}],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"name\":\"cardiology\"}"},
+            "url": {"raw": "{{baseUrl}}/specialties", "host": ["{{baseUrl}}"], "path": ["specialties"]}
+          }
+        },
+        {
+          "name": "Llegir specialty",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('Nom correcte', () => pm.expect(pm.response.json().name).to.eql('cardiology'));"
+          ]}}],
+          "request": {
+            "method": "GET",
+            "url": {"raw": "{{baseUrl}}/specialties/{{specialtyId}}", "host": ["{{baseUrl}}"], "path": ["specialties", "{{specialtyId}}"]}
+          }
+        },
+        {
+          "name": "Actualitzar specialty",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('204 No Content', () => pm.response.to.have.status(204));"
+          ]}}],
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"id\":{{specialtyId}},\"name\":\"neurology\"}"},
+            "url": {"raw": "{{baseUrl}}/specialties/{{specialtyId}}", "host": ["{{baseUrl}}"], "path": ["specialties", "{{specialtyId}}"]}
+          }
+        },
+        {
+          "name": "Verificar specialty actualitzada",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('200 OK', () => pm.response.to.have.status(200));",
+            "pm.test('Nom actualitzat', () => pm.expect(pm.response.json().name).to.eql('neurology'));"
+          ]}}],
+          "request": {
+            "method": "GET",
+            "url": {"raw": "{{baseUrl}}/specialties/{{specialtyId}}", "host": ["{{baseUrl}}"], "path": ["specialties", "{{specialtyId}}"]}
+          }
+        },
+        {
+          "name": "Esborrar specialty",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('204 No Content', () => pm.response.to.have.status(204));"
+          ]}}],
+          "request": {
+            "method": "DELETE",
+            "url": {"raw": "{{baseUrl}}/specialties/{{specialtyId}}", "host": ["{{baseUrl}}"], "path": ["specialties", "{{specialtyId}}"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Casos negatius",
+      "item": [
+        {
+          "name": "NEGATIU - crear owner amb telefon invalid",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('Rebutja el telefon de 9 digits (error de validacio)', () => {",
+            "  pm.expect(pm.response.code).to.be.oneOf([400, 500]);",
+            "});"
+          ]}}],
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\"firstName\":\"Marc\",\"lastName\":\"Codina\",\"address\":\"Carrer Major 1\",\"city\":\"Vic\",\"telephone\":\"600123456\"}"},
+            "url": {"raw": "{{baseUrl}}/owners", "host": ["{{baseUrl}}"], "path": ["owners"]}
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {"key": "ownerId", "value": ""},
+    {"key": "petTypeId", "value": ""},
+    {"key": "specialtyId", "value": ""}
+  ]
+}
