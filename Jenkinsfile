@@ -9,6 +9,7 @@ pipeline {
     environment {
         FRONT_REPO = 'https://github.com/MarcCodinaLlonch/spring-petclinic-angular.git'
         BACKEND_URL = 'http://localhost:9966/petclinic/api'
+        GEMINI_MODEL = 'gemini-flash-lite-latest'
     }
 
     stages {
@@ -107,6 +108,44 @@ pipeline {
                 }
             }
         }
+
+        stage('AI Impact Analysis') {
+            steps {
+                // Si l'agent falla (p. ex. 503 de Google) no es trenca el pipeline: queda en UNSTABLE
+                catchError(buildResult: 'SUCCESS', stageResult: 'UNSTABLE') {
+                    withCredentials([string(credentialsId: 'gemini-api-key', variable: 'GEMINI_API_KEY')]) {
+                        sh '''
+                            mkdir -p reports ai-work
+                            # Entrada: fitxers modificats i diff dels ultims commits + prompt
+                            {
+                                cat docs/impact-analysis-prompt.md
+                                echo; echo "## FITXERS DEL PROJECTE"
+                                git ls-files | grep -E "\\.(java|xml|properties|json|ts)$" | grep -v "^postman/" | head -150
+                                echo; echo "## DIFF DELS ULTIMS COMMITS"
+                                git diff HEAD~3 -- . ':!pom.xml' | head -400
+                            } > ai-work/input.md
+
+                            cd ai-work
+                            export GEMINI_CLI_TRUST_WORKSPACE=true
+                            OK=0
+                            for i in 1 2 3; do
+                                if gemini -m "$GEMINI_MODEL" -p "Segueix les instruccions del text d'entrada." < input.md > ../reports/impact-analysis.md 2> gemini-error.log \
+                                   && [ -s ../reports/impact-analysis.md ]; then
+                                    OK=1; break
+                                fi
+                                echo "Intent $i fallit, reintentant..."; sleep 20
+                            done
+                            cd ..
+                            if [ "$OK" != "1" ]; then
+                                echo "L'agent IA no ha respost (veure ai-work/gemini-error.log)"
+                                exit 1
+                            fi
+                            echo "Analisi generada: $(wc -l < reports/impact-analysis.md) linies"
+                        '''
+                    }
+                }
+            }
+        }
     }
 
     post {
@@ -116,7 +155,7 @@ pipeline {
                 pkill -f "spring-petclinic-rest-.*jar" 2>/dev/null || true
                 pkill -f "ng serve" 2>/dev/null || true
             '''
-            archiveArtifacts artifacts: 'target/site/jacoco/**, reports/**, backend.log, frontend/playwright-report/**', allowEmptyArchive: true
+            archiveArtifacts artifacts: 'target/site/jacoco/**, reports/**, backend.log, ai-work/gemini-error.log, frontend/playwright-report/**', allowEmptyArchive: true
             publishHTML(target: [reportDir: 'reports', reportFiles: 'newman-report.html',
                 reportName: 'Newman Report', keepAll: true, allowMissing: true, alwaysLinkToLastBuild: true])
         }
