@@ -10,6 +10,7 @@ pipeline {
         FRONT_REPO = 'https://github.com/MarcCodinaLlonch/spring-petclinic-angular.git'
         BACKEND_URL = 'http://localhost:9966/petclinic/api'
         GEMINI_MODEL = 'gemini-flash-lite-latest'
+        SEC_DIR = 'src/main/java/org/springframework/samples/petclinic'
     }
 
     stages {
@@ -116,13 +117,31 @@ pipeline {
                     withCredentials([string(credentialsId: 'gemini-api-key', variable: 'GEMINI_API_KEY')]) {
                         sh '''
                             mkdir -p reports ai-work
-                            # Entrada: fitxers modificats i diff dels ultims commits + prompt
                             {
                                 cat docs/impact-analysis-prompt.md
+
                                 echo; echo "## FITXERS DEL PROJECTE"
                                 git ls-files | grep -E "\\.(java|xml|properties|json|ts)$" | grep -v "^postman/" | head -150
+
                                 echo; echo "## DIFF DELS ULTIMS COMMITS"
-                                git diff HEAD~3 -- . ':!pom.xml' | head -400
+                                git diff HEAD~3 -- . ':!pom.xml' | head -300
+
+                                echo; echo "## CODI DE SEGURETAT"
+                                for f in $SEC_DIR/security/*.java; do
+                                    echo "### $f"; cat "$f"
+                                done
+
+                                echo; echo "## US DE @CrossOrigin (fitxers)"
+                                grep -rn "@CrossOrigin" $SEC_DIR | head -20
+
+                                echo; echo "## SQL/HQL CONCATENAT (linies)"
+                                grep -rn 'createQuery("[^"]*" *+' $SEC_DIR | head -20
+
+                                echo; echo "## DECISIONS DE SONARQUBE SOBRE ISSUES"
+                                echo "- 8 CORS (@CrossOrigin): False Positive, necessari perque el frontend (4200) consumeix el backend (9966)."
+                                echo "- 2 CSRF desactivat i 1 PasswordEncoder: justificats (API stateless amb HTTP Basic; l'encoder ja es BCrypt)."
+                                echo "- 7 'Use the return value of merge()': acceptats, canviar-ho altera el comportament."
+                                echo "- 17 SQL dinamic (Medium) pendents: l'id es un Integer, risc practic baix."
                             } > ai-work/input.md
 
                             cd ai-work

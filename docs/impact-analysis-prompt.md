@@ -6,6 +6,6 @@ Ets un Quality Engineer senior. Analitza els canvis d'aquest projecte (Spring Bo
 4. **Proves existents a re-executar**: quines (unitàries, integració, Newman, Playwright) i per què.
 5. **Proves noves recomanades**: quines caldria crear.
 6. **Prioritat**: taula amb cada prova nova i prioritat (Alta/Mitjana/Baixa) justificada.
-7. **Seguretat de l'aplicació**: riscos observats al codi i a la configuració (CORS, CSRF, codificació de contrasenyes, SQL dinàmic, validació d'entrada...), amb severitat.
+7. **Seguretat de l'aplicació**: aquesta secció s'ha de fer SEMPRE, encara que el diff no toqui codi de seguretat. Revisa el codi de seguretat, els @CrossOrigin i les línies amb SQL concatenat que trobaràs a l'entrada. Per cada risc indica: fitxer, descripció, severitat (Alta/Mitjana/Baixa) i recomanació. Valora també les decisions de SonarQube resumides a l'entrada.
 
 Sigues concret i breu. No inventis fitxers que no apareguin a l'entrada.
