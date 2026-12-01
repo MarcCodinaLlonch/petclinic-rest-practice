@@ -12,7 +12,7 @@ import static org.mockito.Mockito.when;
 
 /**
  * Tests unitaris de CallMonitoringAspect (sense Spring, amb Mockito).
- * Els mocks esperen un temps conegut per poder validar la mitjana.
+ * Les crides simulen una durada coneguda amb espera activa per validar la mitjana.
  */
 class CallMonitoringAspectTests {
 
@@ -28,7 +28,10 @@ class CallMonitoringAspectTests {
 
     private void slowCall(long millis) throws Throwable {
         when(joinPoint.proceed()).thenAnswer(inv -> {
-            Thread.sleep(millis);
+            long end = System.nanoTime() + millis * 1_000_000L;
+            while (System.nanoTime() < end) {
+                Thread.onSpinWait();
+            }
             return "ok";
         });
         aspect.invoke(joinPoint);
@@ -60,7 +63,6 @@ class CallMonitoringAspectTests {
         slowCall(100);
         slowCall(100);
         assertThat(aspect.getCallCount()).isEqualTo(2);
-        // mitjana ~100 ms: mata la divisio->multiplicacio, el return 0 i la suma->resta
         assertThat(aspect.getCallTime()).isBetween(90L, 190L);
     }
 
