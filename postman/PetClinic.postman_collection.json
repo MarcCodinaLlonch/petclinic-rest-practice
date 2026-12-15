@@ -242,6 +242,16 @@
             "body": {"mode": "raw", "raw": "{\"firstName\":\"Marc\",\"lastName\":\"Codina\",\"address\":\"Carrer Major 1\",\"city\":\"Vic\",\"telephone\":\"600123456\"}"},
             "url": {"raw": "{{baseUrl}}/owners", "host": ["{{baseUrl}}"], "path": ["owners"]}
           }
+        },
+        {
+          "name": "NEGATIU - owner inexistent (id 999999)",
+          "event": [{"listen": "test", "script": {"type": "text/javascript", "exec": [
+            "pm.test('Owner inexistent retorna exactament 404', () => pm.response.to.have.status(404));"
+          ]}}],
+          "request": {
+            "method": "GET",
+            "url": {"raw": "{{baseUrl}}/owners/999999", "host": ["{{baseUrl}}"], "path": ["owners", "999999"]}
+          }
         }
       ]
     }
