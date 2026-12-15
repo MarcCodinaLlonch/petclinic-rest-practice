@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>JdbcVetRepositoryImpl.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">spring-petclinic-rest</a> &gt; <a href="index.source.html" class="el_package">org.springframework.samples.petclinic.repository.jdbc</a> &gt; <span class="el_source">JdbcVetRepositoryImpl.java</span></div><h1>JdbcVetRepositoryImpl.java</h1><pre class="source lang-java linenums">/*
+ * Copyright 2002-2018 the original author or authors.
+ *
+ * Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package org.springframework.samples.petclinic.repository.jdbc;
+
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import javax.sql.DataSource;
+
+import org.springframework.context.annotation.Profile;
+import org.springframework.dao.DataAccessException;
+import org.springframework.dao.EmptyResultDataAccessException;
+import org.springframework.jdbc.core.BeanPropertyRowMapper;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.jdbc.core.namedparam.BeanPropertySqlParameterSource;
+import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
+import org.springframework.jdbc.core.simple.SimpleJdbcInsert;
+import org.springframework.orm.ObjectRetrievalFailureException;
+import org.springframework.samples.petclinic.model.Specialty;
+import org.springframework.samples.petclinic.model.Vet;
+import org.springframework.samples.petclinic.repository.VetRepository;
+import org.springframework.samples.petclinic.util.EntityUtils;
+import org.springframework.stereotype.Repository;
+
+/**
+ * A simple JDBC-based implementation of the {@link VetRepository} interface.
+ *
+ * @author Ken Krebs
+ * @author Juergen Hoeller
+ * @author Rob Harrop
+ * @author Sam Brannen
+ * @author Thomas Risberg
+ * @author Mark Fisher
+ * @author Michael Isvy
+ * @author Vitaliy Fedoriv
+ */
+@Repository
+@Profile(&quot;jdbc&quot;)
+public class JdbcVetRepositoryImpl implements VetRepository {
+
+    private JdbcTemplate jdbcTemplate;
+	private NamedParameterJdbcTemplate namedParameterJdbcTemplate;
+	private SimpleJdbcInsert insertVet;
+
+<span class="fc" id="L63">    public JdbcVetRepositoryImpl(DataSource dataSource, JdbcTemplate jdbcTemplate) {</span>
+<span class="fc" id="L64">        this.jdbcTemplate = jdbcTemplate;</span>
+<span class="fc" id="L65">		this.insertVet = new SimpleJdbcInsert(dataSource).withTableName(&quot;vets&quot;).usingGeneratedKeyColumns(&quot;id&quot;);</span>
+<span class="fc" id="L66">		this.namedParameterJdbcTemplate = new NamedParameterJdbcTemplate(dataSource);</span>
+<span class="fc" id="L67">    }</span>
+
+    /**
+     * Refresh the cache of Vets that the ClinicService is holding.
+     */
+    @Override
+    public Collection&lt;Vet&gt; findAll() throws DataAccessException {
+<span class="fc" id="L74">        List&lt;Vet&gt; vets = new ArrayList&lt;&gt;();</span>
+        // Retrieve the list of all vets.
+<span class="fc" id="L76">        vets.addAll(this.jdbcTemplate.query(</span>
+            &quot;SELECT id, first_name, last_name FROM vets ORDER BY last_name,first_name&quot;,
+<span class="fc" id="L78">            BeanPropertyRowMapper.newInstance(Vet.class)));</span>
+
+        // Retrieve the list of all possible specialties.
+<span class="fc" id="L81">        final List&lt;Specialty&gt; specialties = this.jdbcTemplate.query(</span>
+            &quot;SELECT id, name FROM specialties&quot;,
+<span class="fc" id="L83">            BeanPropertyRowMapper.newInstance(Specialty.class));</span>
+
+        // Build each vet's list of specialties.
+<span class="fc bfc" id="L86" title="All 2 branches covered.">        for (Vet vet : vets) {</span>
+<span class="fc" id="L87">            final List&lt;Integer&gt; vetSpecialtiesIds = this.jdbcTemplate.query(</span>
+                &quot;SELECT specialty_id FROM vet_specialties WHERE vet_id=?&quot;,
+<span class="fc" id="L89">                new BeanPropertyRowMapper&lt;Integer&gt;() {</span>
+                    @Override
+                    public Integer mapRow(ResultSet rs, int row) throws SQLException {
+<span class="fc" id="L92">                        return rs.getInt(1);</span>
+                    }
+                },
+<span class="fc" id="L95">                vet.getId());</span>
+<span class="fc bfc" id="L96" title="All 2 branches covered.">            for (int specialtyId : vetSpecialtiesIds) {</span>
+<span class="fc" id="L97">                Specialty specialty = EntityUtils.getById(specialties, Specialty.class, specialtyId);</span>
+<span class="fc" id="L98">                vet.addSpecialty(specialty);</span>
+<span class="fc" id="L99">            }</span>
+<span class="fc" id="L100">        }</span>
+<span class="fc" id="L101">        return vets;</span>
+    }
+    
+	@Override
+	public Vet findById(int id) throws DataAccessException {
+		Vet vet;
+		try {
+<span class="fc" id="L108">			Map&lt;String, Object&gt; vet_params = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L109">			vet_params.put(&quot;id&quot;, id);</span>
+<span class="fc" id="L110">			vet = this.namedParameterJdbcTemplate.queryForObject(</span>
+					&quot;SELECT id, first_name, last_name FROM vets WHERE id= :id&quot;,
+					vet_params,
+<span class="fc" id="L113">					BeanPropertyRowMapper.newInstance(Vet.class));</span>
+
+<span class="fc" id="L115">			final List&lt;Specialty&gt; specialties = this.namedParameterJdbcTemplate.query(</span>
+<span class="fc" id="L116">					&quot;SELECT id, name FROM specialties&quot;, vet_params, BeanPropertyRowMapper.newInstance(Specialty.class));</span>
+
+<span class="fc" id="L118">			final List&lt;Integer&gt; vetSpecialtiesIds = this.namedParameterJdbcTemplate.query(</span>
+					&quot;SELECT specialty_id FROM vet_specialties WHERE vet_id=:id&quot;,
+					vet_params,
+<span class="fc" id="L121">					new BeanPropertyRowMapper&lt;Integer&gt;() {</span>
+						@Override
+						public Integer mapRow(ResultSet rs, int row) throws SQLException {
+<span class="nc" id="L124">							return rs.getInt(1);</span>
+						}
+					});
+<span class="pc bpc" id="L127" title="1 of 2 branches missed.">			for (int specialtyId : vetSpecialtiesIds) {</span>
+<span class="nc" id="L128">				Specialty specialty = EntityUtils.getById(specialties, Specialty.class, specialtyId);</span>
+<span class="nc" id="L129">				vet.addSpecialty(specialty);</span>
+<span class="nc" id="L130">			}</span>
+
+<span class="fc" id="L132">		} catch (EmptyResultDataAccessException ex) {</span>
+<span class="fc" id="L133">			throw new ObjectRetrievalFailureException(Vet.class, id);</span>
+<span class="fc" id="L134">		}</span>
+<span class="fc" id="L135">		return vet;</span>
+	}
+
+	@Override
+	public void save(Vet vet) throws DataAccessException {
+<span class="fc" id="L140">		BeanPropertySqlParameterSource parameterSource = new BeanPropertySqlParameterSource(vet);</span>
+<span class="fc bfc" id="L141" title="All 2 branches covered.">		if (vet.isNew()) {</span>
+<span class="fc" id="L142">			Number newKey = this.insertVet.executeAndReturnKey(parameterSource);</span>
+<span class="fc" id="L143">			vet.setId(newKey.intValue());</span>
+<span class="fc" id="L144">			updateVetSpecialties(vet);</span>
+<span class="fc" id="L145">		} else {</span>
+<span class="fc" id="L146">			this.namedParameterJdbcTemplate</span>
+<span class="fc" id="L147">					.update(&quot;UPDATE vets SET first_name=:firstName, last_name=:lastName WHERE id=:id&quot;, parameterSource);</span>
+<span class="fc" id="L148">			updateVetSpecialties(vet);</span>
+		}
+<span class="fc" id="L150">	}</span>
+
+	@Override
+	public void delete(Vet vet) throws DataAccessException {
+<span class="fc" id="L154">		Map&lt;String, Object&gt; params = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L155">		params.put(&quot;id&quot;, vet.getId());</span>
+<span class="fc" id="L156">		this.namedParameterJdbcTemplate.update(&quot;DELETE FROM vet_specialties WHERE vet_id=:id&quot;, params);</span>
+<span class="fc" id="L157">		this.namedParameterJdbcTemplate.update(&quot;DELETE FROM vets WHERE id=:id&quot;, params);</span>
+<span class="fc" id="L158">	}</span>
+	
+	private void updateVetSpecialties(Vet vet) throws DataAccessException {
+<span class="fc" id="L161">		Map&lt;String, Object&gt; params = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L162">		params.put(&quot;id&quot;, vet.getId());</span>
+<span class="fc" id="L163">		this.namedParameterJdbcTemplate.update(&quot;DELETE FROM vet_specialties WHERE vet_id=:id&quot;, params);</span>
+<span class="pc bpc" id="L164" title="1 of 2 branches missed.">		for (Specialty spec : vet.getSpecialties()) {</span>
+<span class="nc" id="L165">			params.put(&quot;spec_id&quot;, spec.getId());</span>
+<span class="nc bnc" id="L166" title="All 2 branches missed.">			if(!(spec.getId() == null)) {</span>
+<span class="nc" id="L167">				this.namedParameterJdbcTemplate.update(&quot;INSERT INTO vet_specialties VALUES (:id, :spec_id)&quot;, params);</span>
+			}
+<span class="nc" id="L169">		}</span>
+<span class="fc" id="L170">	}</span>
+
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.13.202504020838</span></div></body></html>

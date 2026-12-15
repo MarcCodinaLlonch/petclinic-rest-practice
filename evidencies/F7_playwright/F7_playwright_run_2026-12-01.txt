@@ -1,0 +1,12 @@
+
+Running 2 tests using 1 worker
+
+  ✓  1 playwright-tests/smoke.spec.ts:5:1 › la pagina principal es carrega (263ms)
+  ✓  2 playwright-tests/smoke.spec.ts:11:1 › Pet types mostra dades del backend (299ms)
+
+  2 passed (1.1s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report[39m
+[36m[39m

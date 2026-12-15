@@ -1,0 +1,120 @@
+[INFO]  Bootstrapper: Retrieving info from "package.json" file
+[INFO]  Bootstrapper: Platform: linux x64
+[INFO]  Bootstrapper: Server URL: http://localhost:9000
+[INFO]  Bootstrapper: Using SonarScanner for NPM (@sonar/scan)
+[INFO]  Bootstrapper: Version: 5.1.0
+[INFO]  Bootstrapper: SonarQube server version: 26.8.0
+[INFO]  Bootstrapper: JRE provisioning is supported
+[INFO]  Bootstrapper: Using JRE from the cache
+[INFO]  ScannerEngine: Starting SonarScanner Engine...
+[INFO]  ScannerEngine: Java 21.0.11 Eclipse Adoptium (64-bit)
+[INFO]  ScannerEngine: Load global settings
+[INFO]  ScannerEngine: Load global settings (done) | time=92ms
+[INFO]  ScannerEngine: Server id: 86E1FA4D-AaCkMcN1RKzG85NqDmxO
+[INFO]  ScannerEngine: Loading required plugins
+[INFO]  ScannerEngine: Load plugins index
+[INFO]  ScannerEngine: Load plugins index (done) | time=86ms
+[INFO]  ScannerEngine: Load/download plugins
+[INFO]  ScannerEngine: Load/download plugins (done) | time=27ms
+[INFO]  ScannerEngine: Process project properties
+[INFO]  ScannerEngine: Process project properties (done) | time=14ms
+[INFO]  ScannerEngine: Project key: petclinic-frontend
+[INFO]  ScannerEngine: Base dir: /home/marcc/Projectes/DevCloudIA/quality-engineering/spring-petclinic-angular
+[INFO]  ScannerEngine: Working dir: /home/marcc/Projectes/DevCloudIA/quality-engineering/spring-petclinic-angular/.scannerwork
+[INFO]  ScannerEngine: Load project settings for component key: 'petclinic-frontend'
+[INFO]  ScannerEngine: Load project settings for component key: 'petclinic-frontend' (done) | time=36ms
+[INFO]  ScannerEngine: Load quality profiles
+[INFO]  ScannerEngine: Load quality profiles (done) | time=103ms
+[INFO]  ScannerEngine: Load active rules
+[INFO]  ScannerEngine: Load active rules (done) | time=415ms
+[INFO]  ScannerEngine: Load analysis cache
+[INFO]  ScannerEngine: Load analysis cache (404) | time=13ms
+[INFO]  ScannerEngine: Preprocessing files...
+[INFO]  ScannerEngine: 3 languages detected in 127 preprocessed files (done) | time=100ms
+[INFO]  ScannerEngine: 127 files ignored because of inclusion/exclusion patterns
+[INFO]  ScannerEngine: 0 files ignored because of scm ignore settings
+[INFO]  ScannerEngine: Loading plugins for detected languages
+[INFO]  ScannerEngine: Load/download plugins
+[INFO]  ScannerEngine: Load/download plugins (done) | time=47ms
+[INFO]  ScannerEngine: Load project repositories
+[INFO]  ScannerEngine: Load project repositories (done) | time=109ms
+[INFO]  ScannerEngine: Indexing files...
+[INFO]  ScannerEngine: Project configuration:
+[INFO]  ScannerEngine:   Excluded sources: **/*.spec.ts, **/node_modules/**, **/*.spec.ts
+[INFO]  ScannerEngine:   Included tests: **/*.spec.ts
+[INFO]  ScannerEngine: 127 files indexed (done) | time=21ms
+[INFO]  ScannerEngine: Quality profile for css: Sonar way
+[INFO]  ScannerEngine: Quality profile for ts: Sonar way
+[INFO]  ScannerEngine: Quality profile for web: Sonar way
+[INFO]  ScannerEngine: ------------- Run sensors on module petclinic-frontend
+[INFO]  ScannerEngine: Load metrics repository
+[INFO]  ScannerEngine: Load metrics repository (done) | time=43ms
+[INFO]  ScannerEngine: Reflections took 59 ms to scan 1 urls, producing 30 keys and 295 values
+[INFO]  ScannerEngine: Sensor IaC hadolint report Sensor [iac]
+[INFO]  ScannerEngine: Sensor IaC hadolint report Sensor [iac] (done) | time=1ms
+[INFO]  ScannerEngine: Sensor Java Config Sensor [iac]
+[INFO]  ScannerEngine: There are no files to be analyzed for the Java language
+[INFO]  ScannerEngine: Sensor Java Config Sensor [iac] (done) | time=76ms
+[INFO]  ScannerEngine: Sensor IaC Docker Sensor [iac]
+[INFO]  ScannerEngine: There are no files to be analyzed for the Docker language
+[INFO]  ScannerEngine: Sensor IaC Docker Sensor [iac] (done) | time=2ms
+[INFO]  ScannerEngine: Sensor HTML [web]
+[INFO]  ScannerEngine: Sensor HTML [web] (done) | time=285ms
+[INFO]  ScannerEngine: Sensor JavaScript/TypeScript Coverage [javascript]
+[INFO]  ScannerEngine: Analysing [/home/marcc/Projectes/DevCloudIA/quality-engineering/spring-petclinic-angular/coverage/lcov.info]
+[WARN]  ScannerEngine: Could not resolve 2 file paths in [/home/marcc/Projectes/DevCloudIA/quality-engineering/spring-petclinic-angular/coverage/lcov.info]
+[WARN]  ScannerEngine: First unresolved path: src/polyfills.ts (Run in DEBUG mode to get full list of unresolved paths)
+[INFO]  ScannerEngine: Sensor JavaScript/TypeScript Coverage [javascript] (done) | time=48ms
+[INFO]  ScannerEngine: Sensor TextAndSecretsSensor [text]
+[INFO]  ScannerEngine: Available processors: 8
+[INFO]  ScannerEngine: Using 8 threads for analysis.
+[INFO]  ScannerEngine: Start fetching files for the text and secrets analysis
+[INFO]  ScannerEngine: Using Git CLI to retrieve dirty files
+[INFO]  ScannerEngine: Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+[INFO]  ScannerEngine: Starting the text and secrets analysis
+[INFO]  ScannerEngine: 127 source files to be analyzed for the text and secrets analysis
+[INFO]  ScannerEngine: 127/127 source files have been analyzed for the text and secrets analysis
+[INFO]  ScannerEngine: Sensor TextAndSecretsSensor [text] (done) | time=343ms
+[INFO]  ScannerEngine: ------------- Run sensors on project
+[INFO]  ScannerEngine: Sensor JavaScript/TypeScript/CSS analysis [javascript]
+[INFO]  ScannerEngine: Detected os: Linux arch: amd64 alpine: false. Platform: LINUX_X64
+[INFO]  ScannerEngine: Deploy location /home/marcc/.sonar/js/node-runtime, tagetRuntime: /home/marcc/.sonar/js/node-runtime/node,  version: /home/marcc/.sonar/js/node-runtime/version.txt
+[INFO]  ScannerEngine: Using embedded Node.js runtime.
+[INFO]  ScannerEngine: Using Node.js executable: '/home/marcc/.sonar/js/node-runtime/node'.
+[INFO]  ScannerEngine: Memory configuration: OS (23299 MB), Node.js (4288 MB).
+[INFO]  ScannerEngine: gRPC analyze-project server listening on 127.0.0.1:43231
+[INFO]  ScannerEngine: Plugin version: [13.4.0.43982]
+[INFO]  ScannerEngine: Found 1 tsconfig.json file(s): [/home/marcc/Projectes/DevCloudIA/quality-engineering/spring-petclinic-angular/tsconfig.json]
+[INFO]  ScannerEngine: 127 source files to be analyzed
+[INFO]  ScannerEngine: Creating TypeScript(6.0.3) program with configuration file /home/marcc/Projectes/DevCloudIA/quality-engineering/spring-petclinic-angular/tsconfig.json [lib: lib.es2017.d.ts, lib.dom.d.ts]
+[INFO]  ScannerEngine: Analyzing 83 file(s) from tsconfig /home/marcc/Projectes/DevCloudIA/quality-engineering/spring-petclinic-angular/tsconfig.json (413 total files in program)
+[INFO]  ScannerEngine: 127/127 source files have been analyzed
+[INFO]  ScannerEngine: Hit the cache for 0 out of 105
+[INFO]  ScannerEngine: Miss the cache for 105 out of 105: ANALYSIS_MODE_INELIGIBLE [105/105]
+[INFO]  ScannerEngine: Sensor JavaScript/TypeScript/CSS analysis [javascript] (done) | time=9648ms
+[INFO]  ScannerEngine: Sensor IaC Project Sensor [iac]
+[INFO]  ScannerEngine: Sensor IaC Project Sensor [iac] (done) | time=0ms
+[INFO]  ScannerEngine: Sensor Zero Coverage Sensor
+[INFO]  ScannerEngine: Sensor Zero Coverage Sensor (done) | time=10ms
+[INFO]  ScannerEngine: ------------- Gather SCA dependencies on project
+[INFO]  ScannerEngine: Dependency analysis skipped
+[INFO]  ScannerEngine: SCM Publisher SCM provider for this project is: git
+[INFO]  ScannerEngine: SCM Publisher 122 source files to be analyzed
+[INFO]  ScannerEngine: SCM Publisher 122/122 source files have been analyzed (done) | time=409ms
+[INFO]  ScannerEngine: CPD Executor 34 files had no CPD blocks
+[INFO]  ScannerEngine: CPD Executor Calculating CPD for 65 files
+[INFO]  ScannerEngine: CPD Executor CPD calculation finished (done) | time=24ms
+[INFO]  ScannerEngine: SCM revision ID '608496a672949e6ab4ea5c4d55870fe79efbbc8d'
+[INFO]  ScannerEngine: Analysis report generated in 106ms, dir size=812.1 kB
+[INFO]  ScannerEngine: Analysis report compressed in 206ms, zip size=409.0 kB
+[INFO]  ScannerEngine: Analysis report uploaded in 58ms
+[INFO]  ScannerEngine: ANALYSIS SUCCESSFUL, you can find the results at: http://localhost:9000/dashboard?id=petclinic-frontend
+[INFO]  ScannerEngine: Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+[INFO]  ScannerEngine: More about the report processing at http://localhost:9000/api/ce/task?id=fe9a06b5-f0a1-4a39-81fe-b041dc3bd55a
+[INFO]  ScannerEngine: Analysis total time: 13.650 s
+[INFO]  ScannerEngine: SonarScanner Engine completed successfully
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>PetMapperImpl.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">spring-petclinic-rest</a> &gt; <a href="index.source.html" class="el_package">org.springframework.samples.petclinic.mapper</a> &gt; <span class="el_source">PetMapperImpl.java</span></div><h1>PetMapperImpl.java</h1><pre class="source lang-java linenums">package org.springframework.samples.petclinic.mapper;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
+import javax.annotation.processing.Generated;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.samples.petclinic.model.Owner;
+import org.springframework.samples.petclinic.model.Pet;
+import org.springframework.samples.petclinic.model.PetType;
+import org.springframework.samples.petclinic.model.Visit;
+import org.springframework.samples.petclinic.rest.dto.PetDto;
+import org.springframework.samples.petclinic.rest.dto.PetFieldsDto;
+import org.springframework.samples.petclinic.rest.dto.PetTypeDto;
+import org.springframework.samples.petclinic.rest.dto.VisitDto;
+import org.springframework.stereotype.Component;
+
+@Generated(
+    value = &quot;org.mapstruct.ap.MappingProcessor&quot;
+)
+@Component
+<span class="fc" id="L22">public class PetMapperImpl implements PetMapper {</span>
+
+    @Autowired
+    private VisitMapper visitMapper;
+
+    @Override
+    public PetDto toPetDto(Pet pet) {
+<span class="fc bfc" id="L29" title="All 2 branches covered.">        if ( pet == null ) {</span>
+<span class="fc" id="L30">            return null;</span>
+        }
+
+<span class="fc" id="L33">        PetDto petDto = new PetDto();</span>
+
+<span class="fc" id="L35">        petDto.setOwnerId( petOwnerId( pet ) );</span>
+<span class="fc" id="L36">        petDto.setName( pet.getName() );</span>
+<span class="fc" id="L37">        petDto.setBirthDate( pet.getBirthDate() );</span>
+<span class="fc" id="L38">        petDto.setType( toPetTypeDto( pet.getType() ) );</span>
+<span class="fc" id="L39">        petDto.setId( pet.getId() );</span>
+<span class="fc" id="L40">        petDto.setVisits( visitListToVisitDtoList( pet.getVisits() ) );</span>
+
+<span class="fc" id="L42">        return petDto;</span>
+    }
+
+    @Override
+    public Collection&lt;PetDto&gt; toPetsDto(Collection&lt;Pet&gt; pets) {
+<span class="fc bfc" id="L47" title="All 2 branches covered.">        if ( pets == null ) {</span>
+<span class="fc" id="L48">            return null;</span>
+        }
+
+<span class="fc" id="L51">        Collection&lt;PetDto&gt; collection = new ArrayList&lt;PetDto&gt;( pets.size() );</span>
+<span class="fc bfc" id="L52" title="All 2 branches covered.">        for ( Pet pet : pets ) {</span>
+<span class="fc" id="L53">            collection.add( toPetDto( pet ) );</span>
+<span class="fc" id="L54">        }</span>
+
+<span class="fc" id="L56">        return collection;</span>
+    }
+
+    @Override
+    public Collection&lt;Pet&gt; toPets(Collection&lt;PetDto&gt; pets) {
+<span class="fc bfc" id="L61" title="All 2 branches covered.">        if ( pets == null ) {</span>
+<span class="fc" id="L62">            return null;</span>
+        }
+
+<span class="fc" id="L65">        Collection&lt;Pet&gt; collection = new ArrayList&lt;Pet&gt;( pets.size() );</span>
+<span class="fc bfc" id="L66" title="All 2 branches covered.">        for ( PetDto petDto : pets ) {</span>
+<span class="fc" id="L67">            collection.add( toPet( petDto ) );</span>
+<span class="fc" id="L68">        }</span>
+
+<span class="fc" id="L70">        return collection;</span>
+    }
+
+    @Override
+    public Pet toPet(PetDto petDto) {
+<span class="fc bfc" id="L75" title="All 2 branches covered.">        if ( petDto == null ) {</span>
+<span class="fc" id="L76">            return null;</span>
+        }
+
+<span class="fc" id="L79">        Pet pet = new Pet();</span>
+
+<span class="fc" id="L81">        pet.setOwner( petDtoToOwner( petDto ) );</span>
+<span class="fc" id="L82">        pet.setId( petDto.getId() );</span>
+<span class="fc" id="L83">        pet.setName( petDto.getName() );</span>
+<span class="fc" id="L84">        pet.setBirthDate( petDto.getBirthDate() );</span>
+<span class="fc" id="L85">        pet.setType( toPetType( petDto.getType() ) );</span>
+<span class="fc" id="L86">        pet.setVisits( visitDtoListToVisitList( petDto.getVisits() ) );</span>
+
+<span class="fc" id="L88">        return pet;</span>
+    }
+
+    @Override
+    public Pet toPet(PetFieldsDto petFieldsDto) {
+<span class="fc bfc" id="L93" title="All 2 branches covered.">        if ( petFieldsDto == null ) {</span>
+<span class="fc" id="L94">            return null;</span>
+        }
+
+<span class="fc" id="L97">        Pet pet = new Pet();</span>
+
+<span class="fc" id="L99">        pet.setName( petFieldsDto.getName() );</span>
+<span class="fc" id="L100">        pet.setBirthDate( petFieldsDto.getBirthDate() );</span>
+<span class="fc" id="L101">        pet.setType( toPetType( petFieldsDto.getType() ) );</span>
+
+<span class="fc" id="L103">        return pet;</span>
+    }
+
+    @Override
+    public PetTypeDto toPetTypeDto(PetType petType) {
+<span class="fc bfc" id="L108" title="All 2 branches covered.">        if ( petType == null ) {</span>
+<span class="fc" id="L109">            return null;</span>
+        }
+
+<span class="fc" id="L112">        PetTypeDto petTypeDto = new PetTypeDto();</span>
+
+<span class="fc" id="L114">        petTypeDto.setName( petType.getName() );</span>
+<span class="fc" id="L115">        petTypeDto.setId( petType.getId() );</span>
+
+<span class="fc" id="L117">        return petTypeDto;</span>
+    }
+
+    @Override
+    public PetType toPetType(PetTypeDto petTypeDto) {
+<span class="fc bfc" id="L122" title="All 2 branches covered.">        if ( petTypeDto == null ) {</span>
+<span class="fc" id="L123">            return null;</span>
+        }
+
+<span class="fc" id="L126">        PetType petType = new PetType();</span>
+
+<span class="fc" id="L128">        petType.setId( petTypeDto.getId() );</span>
+<span class="fc" id="L129">        petType.setName( petTypeDto.getName() );</span>
+
+<span class="fc" id="L131">        return petType;</span>
+    }
+
+    @Override
+    public Collection&lt;PetTypeDto&gt; toPetTypeDtos(Collection&lt;PetType&gt; petTypes) {
+<span class="fc bfc" id="L136" title="All 2 branches covered.">        if ( petTypes == null ) {</span>
+<span class="fc" id="L137">            return null;</span>
+        }
+
+<span class="fc" id="L140">        Collection&lt;PetTypeDto&gt; collection = new ArrayList&lt;PetTypeDto&gt;( petTypes.size() );</span>
+<span class="fc bfc" id="L141" title="All 2 branches covered.">        for ( PetType petType : petTypes ) {</span>
+<span class="fc" id="L142">            collection.add( toPetTypeDto( petType ) );</span>
+<span class="fc" id="L143">        }</span>
+
+<span class="fc" id="L145">        return collection;</span>
+    }
+
+    private Integer petOwnerId(Pet pet) {
+<span class="fc" id="L149">        Owner owner = pet.getOwner();</span>
+<span class="fc bfc" id="L150" title="All 2 branches covered.">        if ( owner == null ) {</span>
+<span class="fc" id="L151">            return null;</span>
+        }
+<span class="fc" id="L153">        return owner.getId();</span>
+    }
+
+    protected List&lt;VisitDto&gt; visitListToVisitDtoList(List&lt;Visit&gt; list) {
+<span class="pc bpc" id="L157" title="1 of 2 branches missed.">        if ( list == null ) {</span>
+<span class="nc" id="L158">            return null;</span>
+        }
+
+<span class="fc" id="L161">        List&lt;VisitDto&gt; list1 = new ArrayList&lt;VisitDto&gt;( list.size() );</span>
+<span class="pc bpc" id="L162" title="1 of 2 branches missed.">        for ( Visit visit : list ) {</span>
+<span class="nc" id="L163">            list1.add( visitMapper.toVisitDto( visit ) );</span>
+<span class="nc" id="L164">        }</span>
+
+<span class="fc" id="L166">        return list1;</span>
+    }
+
+    protected Owner petDtoToOwner(PetDto petDto) {
+<span class="pc bpc" id="L170" title="1 of 2 branches missed.">        if ( petDto == null ) {</span>
+<span class="nc" id="L171">            return null;</span>
+        }
+
+<span class="fc" id="L174">        Owner owner = new Owner();</span>
+
+<span class="fc" id="L176">        owner.setId( petDto.getOwnerId() );</span>
+
+<span class="fc" id="L178">        return owner;</span>
+    }
+
+    protected List&lt;Visit&gt; visitDtoListToVisitList(List&lt;VisitDto&gt; list) {
+<span class="pc bpc" id="L182" title="1 of 2 branches missed.">        if ( list == null ) {</span>
+<span class="nc" id="L183">            return null;</span>
+        }
+
+<span class="fc" id="L186">        List&lt;Visit&gt; list1 = new ArrayList&lt;Visit&gt;( list.size() );</span>
+<span class="pc bpc" id="L187" title="1 of 2 branches missed.">        for ( VisitDto visitDto : list ) {</span>
+<span class="nc" id="L188">            list1.add( visitMapper.toVisit( visitDto ) );</span>
+<span class="nc" id="L189">        }</span>
+
+<span class="fc" id="L191">        return list1;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.13.202504020838</span></div></body></html>

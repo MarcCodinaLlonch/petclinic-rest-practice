@@ -1,0 +1,764 @@
+[[1;34mINFO[m] Scanning for projects...
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/maven/sonar-maven-plugin/maven-metadata.xml
+Progress (1): 1.4 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/maven/sonar-maven-plugin/maven-metadata.xml[90m (1.4 kB at 3.8 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/maven/sonar-maven-plugin/5.9.0.7382/sonar-maven-plugin-5.9.0.7382.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 18 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/maven/sonar-maven-plugin/5.9.0.7382/sonar-maven-plugin-5.9.0.7382.pom[90m (18 kB at 241 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/maven/sonar-scanner-maven/5.9.0.7382/sonar-scanner-maven-5.9.0.7382.pom
+Progress (1): 3.3 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/maven/sonar-scanner-maven/5.9.0.7382/sonar-scanner-maven-5.9.0.7382.pom[90m (3.3 kB at 43 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/parent/parent/88.0.0.3367/parent-88.0.0.3367.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 20 kBProgress (1): 25 kBProgress (1): 29 kBProgress (1): 32 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/parent/parent/88.0.0.3367/parent-88.0.0.3367.pom[90m (32 kB at 328 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/maven/sonar-maven-plugin/5.9.0.7382/sonar-maven-plugin-5.9.0.7382.jar
+Progress (1): 3.3/131 kBProgress (1): 6.0/131 kBProgress (1): 8.8/131 kBProgress (1): 11/131 kB Progress (1): 14/131 kBProgress (1): 17/131 kBProgress (1): 20/131 kBProgress (1): 22/131 kBProgress (1): 25/131 kBProgress (1): 28/131 kBProgress (1): 32/131 kBProgress (1): 36/131 kBProgress (1): 40/131 kBProgress (1): 44/131 kBProgress (1): 48/131 kBProgress (1): 53/131 kBProgress (1): 57/131 kBProgress (1): 61/131 kBProgress (1): 65/131 kBProgress (1): 69/131 kBProgress (1): 73/131 kBProgress (1): 77/131 kBProgress (1): 81/131 kBProgress (1): 85/131 kBProgress (1): 89/131 kBProgress (1): 93/131 kBProgress (1): 96/131 kBProgress (1): 100/131 kBProgress (1): 104/131 kBProgress (1): 108/131 kBProgress (1): 112/131 kBProgress (1): 116/131 kBProgress (1): 120/131 kBProgress (1): 124/131 kBProgress (1): 128/131 kBProgress (1): 131 kB                        Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/maven/sonar-maven-plugin/5.9.0.7382/sonar-maven-plugin-5.9.0.7382.jar[90m (131 kB at 1.3 MB/s)[0m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------< [0;36morg.springframework.samples:spring-petclinic-rest[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding spring-petclinic-rest 3.4.3[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.4.1:clean[m [1m(default-clean)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.5.0:enforce[m [1m(enforce-java)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.5.0:enforce[m [1m(enforce-maven)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjacoco:0.8.13:prepare-agent[m [1m(prepare-agent)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] argLine set to -javaagent:/home/marcc/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/jacoco.exec,excludes=**/org/springframework/samples/petclinic/rest/dto/**:**/org/springframework/samples/petclinic/rest/api/**
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mopenapi-generator:7.14.0:generate[m [1m(default)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Generating with dryRun=false
+[[1;34mINFO[m] Output directory (/home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi) does not exist, or is inaccessible. No file (.openapi-generator-ignore) will be evaluated.
+[[1;34mINFO[m] OpenAPI Generator: spring (server)
+[[1;34mINFO[m] Generator 'spring' is considered stable.
+[[1;34mINFO[m] ----------------------------------
+[[1;34mINFO[m] Environment variable JAVA_POST_PROCESS_FILE not defined so the Java code may not be properly formatted. To define it, try 'export JAVA_POST_PROCESS_FILE="/usr/local/bin/clang-format -i"' (Linux/Mac)
+[[1;34mINFO[m] NOTE: To enable file post-processing, 'enablePostProcessFile' must be set to `true` (--enable-post-process-file for CLI).
+[[1;34mINFO[m] Invoker Package Name, originally not set, is now derived from api package name: org.springframework.samples.petclinic.rest
+[[1;34mINFO[m] Processing operation failingRequest
+[[1;34mINFO[m] Processing operation listOwners
+[[1;34mINFO[m] Processing operation addOwner
+[[1;34mINFO[m] Processing operation getOwner
+[[1;34mINFO[m] Processing operation updateOwner
+[[1;34mINFO[m] Processing operation deleteOwner
+[[1;34mINFO[m] Processing operation addPetToOwner
+[[1;34mINFO[m] Processing operation getOwnersPet
+[[1;34mINFO[m] Processing operation updateOwnersPet
+[[1;34mINFO[m] Processing operation addVisitToOwner
+[[1;34mINFO[m] Processing operation listPetTypes
+[[1;34mINFO[m] Processing operation addPetType
+[[1;34mINFO[m] Processing operation getPetType
+[[1;34mINFO[m] Processing operation updatePetType
+[[1;34mINFO[m] Processing operation deletePetType
+[[1;34mINFO[m] Processing operation listPets
+[[1;34mINFO[m] Processing operation getPet
+[[1;34mINFO[m] Processing operation updatePet
+[[1;34mINFO[m] Processing operation deletePet
+[[1;34mINFO[m] Processing operation listVisits
+[[1;34mINFO[m] Processing operation addVisit
+[[1;34mINFO[m] Processing operation getVisit
+[[1;34mINFO[m] Processing operation updateVisit
+[[1;34mINFO[m] Processing operation deleteVisit
+[[1;34mINFO[m] Processing operation listSpecialties
+[[1;34mINFO[m] Processing operation addSpecialty
+[[1;34mINFO[m] Processing operation getSpecialty
+[[1;34mINFO[m] Processing operation updateSpecialty
+[[1;34mINFO[m] Processing operation deleteSpecialty
+[[1;34mINFO[m] Processing operation listVets
+[[1;34mINFO[m] Processing operation addVet
+[[1;34mINFO[m] Processing operation getVet
+[[1;34mINFO[m] Processing operation updateVet
+[[1;34mINFO[m] Processing operation deleteVet
+[[1;34mINFO[m] Processing operation addUser
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ProblemDetailDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/RoleDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/SpecialtyDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/UserDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ValidationMessageDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitFieldsDto.java
+[[1;33mWARNING[m] No application/json content media type found in response. Response examples can currently only be generated for application/json media type.
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OopsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OwnersApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PetsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PettypesApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/SpecialtiesApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/UsersApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VetsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VisitsApi.java
+[[1;34mINFO[m] Skipping generation of Webhooks.
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/pom.xml
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/README.md
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/ApiUtil.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator-ignore
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator/VERSION
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator/FILES
+############################################################################################
+# Thanks for using OpenAPI Generator.                                                      #
+# We appreciate your support! Please consider donation to help us maintain this project.   #
+# https://opencollective.com/openapi_generator/donate                                      #
+############################################################################################
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:add-source[m [1m(add-source)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Source directory: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.4:build-info[m [1m(default)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Copying 5 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 15 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.0:compile[m [1m(default-compile)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 107 source files with javac [debug parameters release 17] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:testResources[m [1m(default-testResources)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/test/resources to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.0:testCompile[m [1m(default-testCompile)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 8 source files with javac [debug parameters release 17] to target/test-classes
+[[1;34mINFO[m] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msurefire:3.5.3:test[m [1m(default-test)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.model.[1mValidatorTests[m
+INFO  Version - HV000001: Hibernate Validator 8.0.2.Final
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m1[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.965 s -- in org.springframework.samples.petclinic.model.[1mValidatorTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.[1mSpringConfigTests[m
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  SpringConfigTests - Starting SpringConfigTests using Java 21.0.13.1 with PID 414114 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG SpringConfigTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  SpringConfigTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 87 ms. Found 7 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-1 - Starting...
+INFO  PoolBase - HikariPool-1 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-1 - Added connection org.hsqldb.jdbc.JDBCConnection@26501a93
+INFO  HikariDataSource - HikariPool-1 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  Version - HHH000412: Hibernate ORM core version 6.6.22.Final
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+INFO  QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  SpringConfigTests - Started SpringConfigTests in 7.549 seconds (process running for 9.825)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/marcc/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.6/byte-buddy-agent-1.17.6.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m1[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.384 s -- in org.springframework.samples.petclinic.[1mSpringConfigTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceSpringDataJpaTests[m
+INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceSpringDataJpaTests]: ClinicServiceSpringDataJpaTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceSpringDataJpaTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  ClinicServiceSpringDataJpaTests - Starting ClinicServiceSpringDataJpaTests using Java 21.0.13.1 with PID 414114 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG ClinicServiceSpringDataJpaTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  ClinicServiceSpringDataJpaTests - The following 2 profiles are active: "spring-data-jpa", "hsqldb"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 7 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-2 - Starting...
+INFO  PoolBase - HikariPool-2 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-2 - Added connection org.hsqldb.jdbc.JDBCConnection@3941812e
+INFO  HikariDataSource - HikariPool-2 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  ClinicServiceSpringDataJpaTests - Started ClinicServiceSpringDataJpaTests in 0.792 seconds (process running for 11.033)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m5[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.083 s -- in org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceSpringDataJpaTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceJdbcTests[m
+INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceJdbcTests]: ClinicServiceJdbcTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceJdbcTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  ClinicServiceJdbcTests - Starting ClinicServiceJdbcTests using Java 21.0.13.1 with PID 414114 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG ClinicServiceJdbcTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  ClinicServiceJdbcTests - The following 2 profiles are active: "jdbc", "hsqldb"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-3 - Starting...
+INFO  PoolBase - HikariPool-3 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-3 - Added connection org.hsqldb.jdbc.JDBCConnection@64fa4f0
+INFO  HikariDataSource - HikariPool-3 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  ClinicServiceJdbcTests - Started ClinicServiceJdbcTests in 0.65 seconds (process running for 11.96)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m5[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.756 s -- in org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceJdbcTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceJpaTests[m
+INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceJpaTests]: ClinicServiceJpaTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceJpaTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  ClinicServiceJpaTests - Starting ClinicServiceJpaTests using Java 21.0.13.1 with PID 414114 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG ClinicServiceJpaTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  ClinicServiceJpaTests - The following 2 profiles are active: "jpa", "hsqldb"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-4 - Starting...
+INFO  PoolBase - HikariPool-4 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-4 - Added connection org.hsqldb.jdbc.JDBCConnection@28afcd94
+INFO  HikariDataSource - HikariPool-4 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  ClinicServiceJpaTests - Started ClinicServiceJpaTests in 0.631 seconds (process running for 12.698)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m5[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.692 s -- in org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceJpaTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mVetRestControllerTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.VetRestControllerTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  VetRestControllerTests - Starting VetRestControllerTests using Java 21.0.13.1 with PID 414114 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG VetRestControllerTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  VetRestControllerTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 7 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-5 - Starting...
+INFO  PoolBase - HikariPool-5 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-5 - Added connection org.hsqldb.jdbc.JDBCConnection@375d549c
+INFO  HikariDataSource - HikariPool-5 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  VetRestControllerTests - Started VetRestControllerTests in 1.586 seconds (process running for 14.36)
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 1 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m10[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.558 s -- in org.springframework.samples.petclinic.rest.controller.[1mVetRestControllerTests[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1;32mTests run: 27, Failures: 0, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjar:3.4.2:jar[m [1m(default-jar)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/spring-petclinic-rest-3.4.3.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.4:repackage[m [1m(repackage)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Replacing main artifact /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/spring-petclinic-rest-3.4.3.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[[1;34mINFO[m] The original artifact has been renamed to /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/spring-petclinic-rest-3.4.3.jar.original
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjacoco:0.8.13:check[m [1m(check)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Loading execution data file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/jacoco.exec
+[[1;34mINFO[m] Analyzed bundle 'spring-petclinic-rest' with 63 classes
+[[1;34mINFO[m] All coverage checks have been met.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjacoco:0.8.13:report[m [1m(report)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Loading execution data file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/jacoco.exec
+[[1;34mINFO[m] Analyzed bundle 'spring-petclinic-rest' with 63 classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m>>> [0;32msurefire-report:3.2.5:report[m [1m(surefire-report)[0;1m > [0;1m[surefire]test[m @ [36mspring-petclinic-rest[0;1m >>>[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.5.0:enforce[m [1m(enforce-java)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.5.0:enforce[m [1m(enforce-maven)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjacoco:0.8.13:prepare-agent[m [1m(prepare-agent)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] argLine set to -javaagent:/home/marcc/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/jacoco.exec,excludes=**/org/springframework/samples/petclinic/rest/dto/**:**/org/springframework/samples/petclinic/rest/api/**
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mopenapi-generator:7.14.0:generate[m [1m(default)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Generating with dryRun=false
+[[1;34mINFO[m] OpenAPI Generator: spring (server)
+[[1;34mINFO[m] Generator 'spring' is considered stable.
+[[1;34mINFO[m] ----------------------------------
+[[1;34mINFO[m] Environment variable JAVA_POST_PROCESS_FILE not defined so the Java code may not be properly formatted. To define it, try 'export JAVA_POST_PROCESS_FILE="/usr/local/bin/clang-format -i"' (Linux/Mac)
+[[1;34mINFO[m] NOTE: To enable file post-processing, 'enablePostProcessFile' must be set to `true` (--enable-post-process-file for CLI).
+[[1;34mINFO[m] Invoker Package Name, originally not set, is now derived from api package name: org.springframework.samples.petclinic.rest
+[[1;34mINFO[m] Processing operation failingRequest
+[[1;34mINFO[m] Processing operation listOwners
+[[1;34mINFO[m] Processing operation addOwner
+[[1;34mINFO[m] Processing operation getOwner
+[[1;34mINFO[m] Processing operation updateOwner
+[[1;34mINFO[m] Processing operation deleteOwner
+[[1;34mINFO[m] Processing operation addPetToOwner
+[[1;34mINFO[m] Processing operation getOwnersPet
+[[1;34mINFO[m] Processing operation updateOwnersPet
+[[1;34mINFO[m] Processing operation addVisitToOwner
+[[1;34mINFO[m] Processing operation listPetTypes
+[[1;34mINFO[m] Processing operation addPetType
+[[1;34mINFO[m] Processing operation getPetType
+[[1;34mINFO[m] Processing operation updatePetType
+[[1;34mINFO[m] Processing operation deletePetType
+[[1;34mINFO[m] Processing operation listPets
+[[1;34mINFO[m] Processing operation getPet
+[[1;34mINFO[m] Processing operation updatePet
+[[1;34mINFO[m] Processing operation deletePet
+[[1;34mINFO[m] Processing operation listVisits
+[[1;34mINFO[m] Processing operation addVisit
+[[1;34mINFO[m] Processing operation getVisit
+[[1;34mINFO[m] Processing operation updateVisit
+[[1;34mINFO[m] Processing operation deleteVisit
+[[1;34mINFO[m] Processing operation listSpecialties
+[[1;34mINFO[m] Processing operation addSpecialty
+[[1;34mINFO[m] Processing operation getSpecialty
+[[1;34mINFO[m] Processing operation updateSpecialty
+[[1;34mINFO[m] Processing operation deleteSpecialty
+[[1;34mINFO[m] Processing operation listVets
+[[1;34mINFO[m] Processing operation addVet
+[[1;34mINFO[m] Processing operation getVet
+[[1;34mINFO[m] Processing operation updateVet
+[[1;34mINFO[m] Processing operation deleteVet
+[[1;34mINFO[m] Processing operation addUser
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ProblemDetailDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/RoleDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/SpecialtyDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/UserDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ValidationMessageDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitFieldsDto.java
+[[1;33mWARNING[m] No application/json content media type found in response. Response examples can currently only be generated for application/json media type.
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OopsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OwnersApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PetsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PettypesApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/SpecialtiesApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/UsersApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VetsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VisitsApi.java
+[[1;34mINFO[m] Skipping generation of Webhooks.
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/pom.xml
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/README.md
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/ApiUtil.java
+[[1;34mINFO[m] Skipped /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator-ignore (Skipped by supportingFiles options supplied by user.)
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator/VERSION
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator/FILES
+############################################################################################
+# Thanks for using OpenAPI Generator.                                                      #
+# We appreciate your support! Please consider donation to help us maintain this project.   #
+# https://opencollective.com/openapi_generator/donate                                      #
+############################################################################################
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:add-source[m [1m(add-source)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Source directory: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.4:build-info[m [1m(default)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Copying 5 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 15 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.0:compile[m [1m(default-compile)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 107 source files with javac [debug parameters release 17] to target/classes
+[[1;33mWARNING[m] Overwriting artifact's file from /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/spring-petclinic-rest-3.4.3.jar to /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:testResources[m [1m(default-testResources)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/test/resources to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.0:testCompile[m [1m(default-testCompile)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 8 source files with javac [debug parameters release 17] to target/test-classes
+[[1;34mINFO[m] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msurefire:3.5.3:test[m [1m(default-test)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Skipping execution of surefire because it has already been run for this configuration
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m<<< [0;32msurefire-report:3.2.5:report[m [1m(surefire-report)[0;1m < [0;1m[surefire]test[m @ [36mspring-petclinic-rest[0;1m <<<[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msurefire-report:3.2.5:report[m [1m(surefire-report)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Rendering content with [1morg.apache.maven.skins:maven-default-skin:jar:1.3 skin[m.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------< [0;36morg.springframework.samples:spring-petclinic-rest[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding spring-petclinic-rest 3.4.3[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msonar:5.9.0.7382:sonar[m [1m(default-cli)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library/4.3.0.11766/sonar-scanner-java-library-4.3.0.11766.pom
+Progress (1): 4.1 kBProgress (1): 6.5 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library/4.3.0.11766/sonar-scanner-java-library-4.3.0.11766.pom[90m (6.5 kB at 68 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library-parent/4.3.0.11766/sonar-scanner-java-library-parent-4.3.0.11766.pom
+Progress (1): 4.1 kBProgress (1): 4.2 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library-parent/4.3.0.11766/sonar-scanner-java-library-parent-4.3.0.11766.pom[90m (4.2 kB at 53 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/junit/junit-bom/6.1.3/junit-bom-6.1.3.pom
+Progress (1): 4.1 kBProgress (1): 5.4 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/junit/junit-bom/6.1.3/junit-bom-6.1.3.pom[90m (5.4 kB at 80 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/code/gson/gson/2.15.0/gson-2.15.0.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 20 kBProgress (1): 23 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/code/gson/gson/2.15.0/gson-2.15.0.pom[90m (23 kB at 312 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/code/gson/gson-parent/2.15.0/gson-parent-2.15.0.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 20 kBProgress (1): 25 kBProgress (1): 27 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/code/gson/gson-parent/2.15.0/gson-parent-2.15.0.pom[90m (27 kB at 193 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.pom
+Progress (1): 4.1 kBProgress (1): 4.3 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.pom[90m (4.3 kB at 63 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/errorprone/error_prone_parent/2.50.0/error_prone_parent-2.50.0.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/errorprone/error_prone_parent/2.50.0/error_prone_parent-2.50.0.pom[90m (16 kB at 173 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-download-cache/4.3.0.11766/sonar-scanner-download-cache-4.3.0.11766.pom
+Progress (1): 2.1 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-download-cache/4.3.0.11766/sonar-scanner-download-cache-4.3.0.11766.pom[90m (2.1 kB at 30 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library-batch-interface/4.3.0.11766/sonar-scanner-java-library-batch-interface-4.3.0.11766.pom
+Progress (1): 555 B                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library-batch-interface/4.3.0.11766/sonar-scanner-java-library-batch-interface-4.3.0.11766.pom[90m (555 B at 7.5 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/commons/commons-lang3/3.21.0/commons-lang3-3.21.0.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 20 kBProgress (1): 25 kBProgress (1): 29 kBProgress (1): 33 kBProgress (1): 36 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/commons/commons-lang3/3.21.0/commons-lang3-3.21.0.pom[90m (36 kB at 445 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/commons/commons-parent/105/commons-parent-105.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 20 kBProgress (1): 25 kBProgress (1): 29 kBProgress (1): 33 kBProgress (1): 37 kBProgress (1): 41 kBProgress (1): 45 kBProgress (1): 49 kBProgress (1): 53 kBProgress (1): 57 kBProgress (1): 61 kBProgress (1): 66 kBProgress (1): 70 kBProgress (1): 74 kBProgress (1): 78 kBProgress (1): 80 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/commons/commons-parent/105/commons-parent-105.pom[90m (80 kB at 1.0 MB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/apache/39/apache-39.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 20 kBProgress (1): 25 kBProgress (1): 27 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/apache/39/apache-39.pom[90m (27 kB at 351 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom
+Progress (1): 4.1 kBProgress (1): 5.7 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom[90m (5.7 kB at 90 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/ayza/10.1.0/ayza-10.1.0.pom
+Progress (1): 4.1 kBProgress (1): 5.5 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/ayza/10.1.0/ayza-10.1.0.pom[90m (5.5 kB at 57 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/ayza-parent/10.1.0/ayza-parent-10.1.0.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 14 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/ayza-parent/10.1.0/ayza-parent-10.1.0.pom[90m (14 kB at 212 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/ayza-bom/10.1.0/ayza-bom-10.1.0.pom
+Progress (1): 4.1 kBProgress (1): 6.5 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/ayza-bom/10.1.0/ayza-bom-10.1.0.pom[90m (6.5 kB at 102 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/sude/2.0.2/sude-2.0.2.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 13 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/sude/2.0.2/sude-2.0.2.pom[90m (13 kB at 195 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/laleler/1.0.0/laleler-1.0.0.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/laleler/1.0.0/laleler-1.0.0.pom[90m (12 kB at 155 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/desidero/1.0.1/desidero-1.0.1.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 14 kB                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/desidero/1.0.1/desidero-1.0.1.pom[90m (14 kB at 175 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/bouncycastle/bcprov-jdk18on/1.86/bcprov-jdk18on-1.86.pom
+Progress (1): 1.2 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/bouncycastle/bcprov-jdk18on/1.86/bcprov-jdk18on-1.86.pom[90m (1.2 kB at 18 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mde/siegmar/fastcsv/3.7.0/fastcsv-3.7.0.pom
+Progress (1): 1.4 kB                    Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mde/siegmar/fastcsv/3.7.0/fastcsv-3.7.0.pom[90m (1.4 kB at 19 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/codehaus/plexus/plexus-utils/3.4.1/plexus-utils-3.4.1.jar
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library/4.3.0.11766/sonar-scanner-java-library-4.3.0.11766.jar
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/code/gson/gson/2.15.0/gson-2.15.0.jar
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar
+Progress (1): 4.1/264 kBProgress (1): 7.4/264 kBProgress (1): 11/264 kB Progress (1): 15/264 kBProgress (1): 20/264 kBProgress (1): 24/264 kBProgress (1): 28/264 kBProgress (1): 32/264 kBProgress (1): 36/264 kBProgress (1): 40/264 kBProgress (1): 44/264 kBProgress (1): 48/264 kBProgress (1): 52/264 kBProgress (1): 56/264 kBProgress (1): 61/264 kBProgress (1): 65/264 kBProgress (1): 69/264 kBProgress (1): 73/264 kBProgress (1): 77/264 kBProgress (1): 81/264 kBProgress (1): 85/264 kBProgress (1): 89/264 kBProgress (1): 93/264 kBProgress (1): 97/264 kBProgress (1): 101/264 kBProgress (1): 106/264 kBProgress (1): 110/264 kBProgress (1): 114/264 kBProgress (1): 118/264 kBProgress (1): 122/264 kBProgress (1): 126/264 kBProgress (1): 130/264 kBProgress (1): 134/264 kBProgress (1): 138/264 kBProgress (1): 142/264 kBProgress (1): 147/264 kBProgress (1): 151/264 kBProgress (1): 155/264 kBProgress (1): 159/264 kBProgress (1): 163/264 kBProgress (1): 167/264 kBProgress (1): 171/264 kBProgress (1): 175/264 kBProgress (1): 179/264 kBProgress (1): 183/264 kBProgress (1): 187/264 kBProgress (1): 192/264 kBProgress (1): 196/264 kBProgress (1): 200/264 kBProgress (1): 204/264 kBProgress (1): 208/264 kBProgress (1): 212/264 kBProgress (1): 216/264 kBProgress (1): 220/264 kBProgress (1): 224/264 kBProgress (1): 228/264 kBProgress (1): 233/264 kBProgress (1): 237/264 kBProgress (1): 241/264 kBProgress (1): 245/264 kBProgress (1): 249/264 kBProgress (1): 253/264 kBProgress (1): 257/264 kBProgress (1): 261/264 kBProgress (1): 264 kB    Progress (2): 264 kB | 3.3/130 kBProgress (2): 264 kB | 6.0/130 kBProgress (2): 264 kB | 8.8/130 kBProgress (2): 264 kB | 11/130 kB Progress (2): 264 kB | 14/130 kBProgress (2): 264 kB | 17/130 kBProgress (2): 264 kB | 20/130 kBProgress (2): 264 kB | 22/130 kBProgress (2): 264 kB | 25/130 kBProgress (2): 264 kB | 28/130 kBProgress (2): 264 kB | 31/130 kBProgress (2): 264 kB | 34/130 kBProgress (2): 264 kB | 36/130 kBProgress (2): 264 kB | 39/130 kBProgress (2): 264 kB | 42/130 kBProgress (2): 264 kB | 45/130 kBProgress (2): 264 kB | 47/130 kBProgress (2): 264 kB | 50/130 kBProgress (2): 264 kB | 53/130 kBProgress (2): 264 kB | 57/130 kBProgress (2): 264 kB | 61/130 kBProgress (3): 264 kB | 61/130 kB | 3.3/316 kBProgress (4): 264 kB | 61/130 kB | 3.3/316 kB | 3.3/20 kBProgress (5): 264 kB | 61/130 kB | 3.3/316 kB | 3.3/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 3.3/316 kB | 6.0/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 6.0/316 kB | 6.0/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 6.0/316 kB | 6.0/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 6.0/316 kB | 8.8/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 8.8/316 kB | 8.8/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 8.8/316 kB | 8.8/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 8.8/316 kB | 11/20 kB | 0/1.1 MB Progress (5): 264 kB | 61/130 kB | 8.8/316 kB | 11/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 11/316 kB | 11/20 kB | 0/1.1 MB Progress (5): 264 kB | 61/130 kB | 11/316 kB | 14/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 11/316 kB | 14/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 14/316 kB | 14/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 14/316 kB | 17/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 17/316 kB | 17/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 17/316 kB | 17/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 17/316 kB | 20/20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 17/316 kB | 20 kB | 0/1.1 MB   Progress (5): 264 kB | 61/130 kB | 20/316 kB | 20 kB | 0/1.1 MBProgress (5): 264 kB | 61/130 kB | 20/316 kB | 20 kB | 0/1.1 MB                                                               Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/codehaus/plexus/plexus-utils/3.4.1/plexus-utils-3.4.1.jar[90m (264 kB at 3.3 MB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcommons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar
+Progress (4): 61/130 kB | 22/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 22/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 22/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 25/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 28/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 28/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 31/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 31/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 34/316 kB | 20 kB | 0/1.1 MBProgress (4): 61/130 kB | 34/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 36/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 36/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 39/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 39/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 42/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 45/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 47/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 50/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 53/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 61/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 65/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 69/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 73/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 77/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 81/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 86/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 90/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 94/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 57/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 61/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 65/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 65/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 69/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 73/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 98/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 102/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 106/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 110/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 114/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 118/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 122/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 125/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 129/130 kB | 77/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 77/316 kB | 20 kB | 0.1/1.1 MB    Progress (4): 130 kB | 81/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 86/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 90/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 93/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 98/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 102/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 106/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 110/316 kB | 20 kB | 0.1/1.1 MBProgress (4): 130 kB | 114/316 kB | 20 kB | 0.1/1.1 MB                                                      Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar[90m (20 kB at 184 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcommons-io/commons-io/2.20.0/commons-io-2.20.0.jar
+Progress (3): 130 kB | 118/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 122/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 126/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 126/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 130/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 130/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 134/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 138/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 138/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 143/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 143/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 147/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 147/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 151/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 151/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 155/316 kB | 0.1/1.1 MBProgress (3): 130 kB | 155/316 kB | 0.1/1.1 MBProgress (4): 130 kB | 155/316 kB | 0.1/1.1 MB | 3.3/375 kBProgress (4): 130 kB | 159/316 kB | 0.1/1.1 MB | 3.3/375 kBProgress (4): 130 kB | 159/316 kB | 0.1/1.1 MB | 3.3/375 kBProgress (4): 130 kB | 163/316 kB | 0.1/1.1 MB | 3.3/375 kBProgress (4): 130 kB | 163/316 kB | 0.1/1.1 MB | 6.0/375 kBProgress (4): 130 kB | 163/316 kB | 0.1/1.1 MB | 8.8/375 kBProgress (4): 130 kB | 167/316 kB | 0.1/1.1 MB | 8.8/375 kBProgress (4): 130 kB | 167/316 kB | 0.1/1.1 MB | 11/375 kB Progress (4): 130 kB | 167/316 kB | 0.1/1.1 MB | 14/375 kBProgress (4): 130 kB | 167/316 kB | 0.1/1.1 MB | 17/375 kBProgress (4): 130 kB | 167/316 kB | 0.1/1.1 MB | 20/375 kBProgress (4): 130 kB | 167/316 kB | 0.1/1.1 MB | 20/375 kBProgress (4): 130 kB | 171/316 kB | 0.1/1.1 MB | 20/375 kBProgress (4): 130 kB | 171/316 kB | 0.1/1.1 MB | 22/375 kBProgress (4): 130 kB | 171/316 kB | 0.1/1.1 MB | 22/375 kBProgress (4): 130 kB | 171/316 kB | 0.1/1.1 MB | 25/375 kBProgress (4): 130 kB | 175/316 kB | 0.1/1.1 MB | 25/375 kBProgress (4): 130 kB | 177/316 kB | 0.1/1.1 MB | 25/375 kBProgress (4): 130 kB | 177/316 kB | 0.1/1.1 MB | 25/375 kBProgress (4): 130 kB | 177/316 kB | 0.1/1.1 MB | 28/375 kBProgress (4): 130 kB | 181/316 kB | 0.1/1.1 MB | 28/375 kBProgress (4): 130 kB | 181/316 kB | 0.1/1.1 MB | 28/375 kBProgress (4): 130 kB | 181/316 kB | 0.1/1.1 MB | 31/375 kBProgress (4): 130 kB | 181/316 kB | 0.1/1.1 MB | 33/375 kBProgress (4): 130 kB | 181/316 kB | 0.1/1.1 MB | 33/375 kBProgress (4): 130 kB | 181/316 kB | 0.1/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.1/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.1/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 181/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 186/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 190/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 194/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 198/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 202/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 206/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 210/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 214/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 218/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 222/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 227/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 231/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 235/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 239/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 243/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 247/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 251/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 253/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 258/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 262/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 266/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 270/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 274/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 278/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 282/316 kB | 0.2/1.1 MB | 37/375 kBProgress (4): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 4.1/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 7.4/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 11/564 kB Progress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 15/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 20/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 24/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 28/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 32/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 36/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 40/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 44/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 48/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 52/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 56/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 61/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 65/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 69/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 73/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 77/564 kBProgress (5): 130 kB | 286/316 kB | 0.2/1.1 MB | 37/375 kB | 81/564 kB                                                                      Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library/4.3.0.11766/sonar-scanner-java-library-4.3.0.11766.jar[90m (130 kB at 894 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-download-cache/4.3.0.11766/sonar-scanner-download-cache-4.3.0.11766.jar
+Progress (4): 286/316 kB | 0.2/1.1 MB | 37/375 kB | 85/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 37/375 kB | 89/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 37/375 kB | 93/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 37/375 kB | 97/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 37/375 kB | 101/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 37/375 kB | 106/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 37/375 kB | 110/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 37/375 kB | 114/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 41/375 kB | 114/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 41/375 kB | 118/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 41/375 kB | 122/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 41/375 kB | 126/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 41/375 kB | 130/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 46/375 kB | 130/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 130/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 134/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 138/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 142/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 147/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 151/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 155/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 159/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 163/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 167/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 171/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 175/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 179/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 183/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 187/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 192/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 50/375 kB | 196/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 196/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 196/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 196/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 200/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 204/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 208/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 212/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 212/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 216/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 220/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 224/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 228/564 kBProgress (4): 286/316 kB | 0.2/1.1 MB | 54/375 kB | 228/564 kBProgress (4): 290/316 kB | 0.2/1.1 MB | 54/375 kB | 228/564 kBProgress (4): 294/316 kB | 0.2/1.1 MB | 54/375 kB | 228/564 kBProgress (4): 299/316 kB | 0.2/1.1 MB | 54/375 kB | 228/564 kBProgress (4): 299/316 kB | 0.2/1.1 MB | 54/375 kB | 233/564 kBProgress (4): 303/316 kB | 0.2/1.1 MB | 54/375 kB | 233/564 kBProgress (4): 303/316 kB | 0.2/1.1 MB | 54/375 kB | 237/564 kBProgress (4): 303/316 kB | 0.2/1.1 MB | 54/375 kB | 241/564 kBProgress (4): 303/316 kB | 0.2/1.1 MB | 54/375 kB | 245/564 kBProgress (4): 303/316 kB | 0.2/1.1 MB | 54/375 kB | 245/564 kBProgress (4): 303/316 kB | 0.2/1.1 MB | 54/375 kB | 245/564 kBProgress (4): 307/316 kB | 0.2/1.1 MB | 54/375 kB | 245/564 kBProgress (4): 311/316 kB | 0.2/1.1 MB | 54/375 kB | 245/564 kBProgress (4): 315/316 kB | 0.2/1.1 MB | 54/375 kB | 245/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 245/564 kB    Progress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 249/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 253/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 257/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 261/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 265/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 269/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 273/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 278/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 282/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 282/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 286/564 kBProgress (4): 316 kB | 0.2/1.1 MB | 54/375 kB | 290/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 290/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 294/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 298/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 302/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 306/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 310/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 314/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 319/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 323/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 327/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 331/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 335/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 339/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 343/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 347/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 347/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 347/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 351/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 355/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 360/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 364/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 364/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 364/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 368/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 372/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 372/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 376/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 376/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 380/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 380/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 380/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 384/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 388/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 392/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 396/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 396/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 396/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 400/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 405/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 409/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 413/564 kBProgress (4): 316 kB | 0.3/1.1 MB | 54/375 kB | 413/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 413/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 413/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 413/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 417/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 417/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 421/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 421/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 425/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 429/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 433/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 437/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 441/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 446/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 446/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 446/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 446/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 446/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 450/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 454/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 458/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 462/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 466/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 470/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 474/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 478/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 482/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 486/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 54/375 kB | 491/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 58/375 kB | 491/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 58/375 kB | 495/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 62/375 kB | 495/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 65/375 kB | 495/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 69/375 kB | 495/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 495/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 499/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 499/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 503/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 507/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 507/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 511/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 515/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 519/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 523/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 73/375 kB | 527/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 77/375 kB | 527/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 81/375 kB | 527/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 85/375 kB | 527/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 89/375 kB | 527/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 527/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 527/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 532/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 532/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 536/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 540/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 544/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 548/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 552/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 556/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 560/564 kBProgress (4): 316 kB | 0.4/1.1 MB | 93/375 kB | 564 kB    Progress (4): 316 kB | 0.4/1.1 MB | 97/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 97/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 97/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 101/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 106/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 110/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 114/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.5/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kBProgress (4): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kBProgress (5): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kB | 3.4/9.5 kBProgress (5): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kB | 7.5/9.5 kBProgress (5): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kB | 9.5 kB    Progress (5): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kB | 9.5 kBProgress (5): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kB | 9.5 kBProgress (5): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kB | 9.5 kBProgress (5): 316 kB | 0.6/1.1 MB | 118/375 kB | 564 kB | 9.5 kB                                                                Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcom/google/code/gson/gson/2.15.0/gson-2.15.0.jar[90m (316 kB at 1.7 MB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library-batch-interface/4.3.0.11766/sonar-scanner-java-library-batch-interface-4.3.0.11766.jar
+Progress (4): 0.7/1.1 MB | 118/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 118/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 122/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 126/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 126/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 126/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 130/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 132/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 136/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 140/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 145/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 149/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 153/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 157/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 161/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 165/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 169/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 173/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 177/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 181/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 186/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 190/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 194/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 198/375 kB | 564 kB | 9.5 kBProgress (4): 0.7/1.1 MB | 200/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 200/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 200/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 200/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 200/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 204/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 208/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 212/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 216/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 216/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 216/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 216/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 220/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 220/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 224/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 229/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 233/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 233/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 233/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 233/375 kB | 564 kB | 9.5 kBProgress (4): 0.8/1.1 MB | 233/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 233/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 233/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 237/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 241/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 245/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 245/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 249/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 249/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 253/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 257/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 261/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 0.9/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 1.0/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 1.0/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 1.0/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 1.0/1.1 MB | 265/375 kB | 564 kB | 9.5 kBProgress (4): 1.0/1.1 MB | 265/375 kB | 564 kB | 9.5 kB                                                       Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcommons-io/commons-io/2.20.0/commons-io-2.20.0.jar[90m (564 kB at 2.8 MB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/ayza/10.1.0/ayza-10.1.0.jar
+Progress (3): 1.0/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.0/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.0/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.0/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.0/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.0/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.0/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1/1.1 MB | 265/375 kB | 9.5 kBProgress (3): 1.1 MB | 265/375 kB | 9.5 kB    Progress (3): 1.1 MB | 270/375 kB | 9.5 kBProgress (3): 1.1 MB | 274/375 kB | 9.5 kBProgress (3): 1.1 MB | 278/375 kB | 9.5 kBProgress (3): 1.1 MB | 282/375 kB | 9.5 kBProgress (3): 1.1 MB | 286/375 kB | 9.5 kBProgress (3): 1.1 MB | 290/375 kB | 9.5 kBProgress (3): 1.1 MB | 294/375 kB | 9.5 kBProgress (3): 1.1 MB | 298/375 kB | 9.5 kBProgress (3): 1.1 MB | 302/375 kB | 9.5 kBProgress (3): 1.1 MB | 306/375 kB | 9.5 kBProgress (3): 1.1 MB | 310/375 kB | 9.5 kBProgress (3): 1.1 MB | 315/375 kB | 9.5 kBProgress (3): 1.1 MB | 319/375 kB | 9.5 kBProgress (3): 1.1 MB | 323/375 kB | 9.5 kBProgress (3): 1.1 MB | 327/375 kB | 9.5 kBProgress (3): 1.1 MB | 331/375 kB | 9.5 kBProgress (3): 1.1 MB | 335/375 kB | 9.5 kBProgress (3): 1.1 MB | 339/375 kB | 9.5 kBProgress (3): 1.1 MB | 343/375 kB | 9.5 kBProgress (3): 1.1 MB | 347/375 kB | 9.5 kBProgress (3): 1.1 MB | 351/375 kB | 9.5 kBProgress (3): 1.1 MB | 355/375 kB | 9.5 kBProgress (3): 1.1 MB | 360/375 kB | 9.5 kBProgress (3): 1.1 MB | 364/375 kB | 9.5 kBProgress (3): 1.1 MB | 368/375 kB | 9.5 kBProgress (3): 1.1 MB | 372/375 kB | 9.5 kBProgress (3): 1.1 MB | 375 kB | 9.5 kB    Progress (4): 1.1 MB | 375 kB | 9.5 kB | 4.1/4.7 kBProgress (4): 1.1 MB | 375 kB | 9.5 kB | 4.7 kB                                                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-download-cache/4.3.0.11766/sonar-scanner-download-cache-4.3.0.11766.jar[90m (9.5 kB at 43 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/sude/2.0.2/sude-2.0.2.jar
+Progress (4): 1.1 MB | 375 kB | 4.7 kB | 4.1/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 7.4/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 11/184 kB Progress (4): 1.1 MB | 375 kB | 4.7 kB | 15/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 20/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 24/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 28/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 32/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 36/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 40/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 44/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 48/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 52/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 56/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 61/184 kBProgress (4): 1.1 MB | 375 kB | 4.7 kB | 65/184 kB                                                  Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/sonarsource/scanner/lib/sonar-scanner-java-library-batch-interface/4.3.0.11766/sonar-scanner-java-library-batch-interface-4.3.0.11766.jar[90m (4.7 kB at 19 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/laleler/1.0.0/laleler-1.0.0.jar
+Progress (3): 1.1 MB | 375 kB | 69/184 kBProgress (3): 1.1 MB | 375 kB | 73/184 kBProgress (3): 1.1 MB | 375 kB | 77/184 kBProgress (3): 1.1 MB | 375 kB | 81/184 kBProgress (4): 1.1 MB | 375 kB | 81/184 kB | 3.4/8.6 kBProgress (4): 1.1 MB | 375 kB | 85/184 kB | 3.4/8.6 kBProgress (4): 1.1 MB | 375 kB | 89/184 kB | 3.4/8.6 kBProgress (4): 1.1 MB | 375 kB | 93/184 kB | 3.4/8.6 kBProgress (4): 1.1 MB | 375 kB | 97/184 kB | 3.4/8.6 kBProgress (4): 1.1 MB | 375 kB | 97/184 kB | 7.5/8.6 kBProgress (4): 1.1 MB | 375 kB | 97/184 kB | 8.6 kB    Progress (4): 1.1 MB | 375 kB | 101/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 106/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 110/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 114/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 118/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 122/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 126/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 130/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 134/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 138/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 142/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 147/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 151/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 155/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 159/184 kB | 8.6 kBProgress (4): 1.1 MB | 375 kB | 163/184 kB | 8.6 kB                                                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar[90m (1.1 MB at 4.4 MB/s)[0m
+Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mcommons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar[90m (375 kB at 1.5 MB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/desidero/1.0.1/desidero-1.0.1.jar
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/bouncycastle/bcprov-jdk18on/1.86/bcprov-jdk18on-1.86.jar
+Progress (2): 167/184 kB | 8.6 kBProgress (2): 171/184 kB | 8.6 kBProgress (2): 175/184 kB | 8.6 kBProgress (2): 179/184 kB | 8.6 kBProgress (2): 183/184 kB | 8.6 kBProgress (2): 184 kB | 8.6 kB    Progress (3): 184 kB | 8.6 kB | 4.1/20 kBProgress (3): 184 kB | 8.6 kB | 7.4/20 kBProgress (3): 184 kB | 8.6 kB | 11/20 kB Progress (3): 184 kB | 8.6 kB | 16/20 kBProgress (3): 184 kB | 8.6 kB | 20 kB                                        Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/sude/2.0.2/sude-2.0.2.jar[90m (8.6 kB at 30 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mde/siegmar/fastcsv/3.7.0/fastcsv-3.7.0.jar
+Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/ayza/10.1.0/ayza-10.1.0.jar[90m (184 kB at 647 kB/s)[0m
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar
+Progress (2): 20 kB | 4.1/26 kBProgress (2): 20 kB | 7.4/26 kBProgress (2): 20 kB | 11/26 kB Progress (2): 20 kB | 16/26 kBProgress (2): 20 kB | 20/26 kBProgress (2): 20 kB | 24/26 kBProgress (2): 20 kB | 26 kB   Progress (3): 20 kB | 26 kB | 0/7.2 MBProgress (3): 20 kB | 26 kB | 0.1/7.2 MBProgress (3): 20 kB | 26 kB | 0.1/7.2 MBProgress (3): 20 kB | 26 kB | 0.2/7.2 MBProgress (3): 20 kB | 26 kB | 0.2/7.2 MBProgress (3): 20 kB | 26 kB | 0.2/7.2 MBProgress (3): 20 kB | 26 kB | 0.3/7.2 MBProgress (3): 20 kB | 26 kB | 0.3/7.2 MBProgress (3): 20 kB | 26 kB | 0.4/7.2 MBProgress (3): 20 kB | 26 kB | 0.4/7.2 MBProgress (3): 20 kB | 26 kB | 0.5/7.2 MBProgress (3): 20 kB | 26 kB | 0.5/7.2 MBProgress (3): 20 kB | 26 kB | 0.5/7.2 MBProgress (3): 20 kB | 26 kB | 0.6/7.2 MBProgress (3): 20 kB | 26 kB | 0.6/7.2 MBProgress (3): 20 kB | 26 kB | 0.7/7.2 MBProgress (3): 20 kB | 26 kB | 0.7/7.2 MBProgress (3): 20 kB | 26 kB | 0.7/7.2 MBProgress (3): 20 kB | 26 kB | 0.8/7.2 MBProgress (3): 20 kB | 26 kB | 0.8/7.2 MBProgress (3): 20 kB | 26 kB | 0.9/7.2 MBProgress (4): 20 kB | 26 kB | 0.9/7.2 MB | 4.1/82 kBProgress (4): 20 kB | 26 kB | 0.9/7.2 MB | 7.4/82 kBProgress (4): 20 kB | 26 kB | 0.9/7.2 MB | 11/82 kB Progress (4): 20 kB | 26 kB | 0.9/7.2 MB | 16/82 kBProgress (4): 20 kB | 26 kB | 0.9/7.2 MB | 20/82 kBProgress (4): 20 kB | 26 kB | 0.9/7.2 MB | 24/82 kB                                                   Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/laleler/1.0.0/laleler-1.0.0.jar[90m (20 kB at 58 kB/s)[0m
+Progress (3): 26 kB | 0.9/7.2 MB | 28/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 32/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 36/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 40/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 44/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 48/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 52/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 57/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 61/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 65/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 69/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 73/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 77/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 81/82 kBProgress (3): 26 kB | 0.9/7.2 MB | 82 kB   Progress (4): 26 kB | 0.9/7.2 MB | 82 kB | 4.1/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 7.4/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 11/703 kB Progress (4): 26 kB | 0.9/7.2 MB | 82 kB | 15/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 20/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 24/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 28/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 32/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 36/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 40/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 44/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 48/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 52/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 56/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 61/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 65/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 69/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 73/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 77/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 81/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 85/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 89/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 93/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 97/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 101/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 106/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 110/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 114/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 118/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 122/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 126/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 130/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 134/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 138/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 142/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 147/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 151/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 155/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 159/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 163/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 167/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 171/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 175/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 179/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 183/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 187/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 192/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 196/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 200/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 204/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 208/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 212/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 216/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 220/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 224/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 228/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 233/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 237/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 241/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 245/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 249/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 253/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 257/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 261/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 265/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 269/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 273/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 278/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 282/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 286/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 290/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 294/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 298/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 302/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 306/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 310/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 314/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 319/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 323/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 327/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 331/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 335/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 339/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 343/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 347/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 351/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 355/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 360/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 364/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 368/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 372/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 376/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 380/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 384/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 388/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 392/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 396/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 400/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 405/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 409/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 413/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 417/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 421/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 425/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 429/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 429/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 433/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 437/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 441/703 kBProgress (4): 26 kB | 0.9/7.2 MB | 82 kB | 446/703 kB                                                     Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mio/github/hakky54/desidero/1.0.1/desidero-1.0.1.jar[90m (26 kB at 75 kB/s)[0m
+Progress (3): 0.9/7.2 MB | 82 kB | 450/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 454/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 458/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 462/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 466/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 470/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 474/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 478/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 482/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 486/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 491/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 495/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 499/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 503/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 507/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 511/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 515/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 519/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 523/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 527/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 532/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 536/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 540/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 544/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 548/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 552/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 556/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 560/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 564/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 568/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 572/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 577/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 581/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 585/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 589/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 593/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 597/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 601/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 605/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 609/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 613/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 618/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 622/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 626/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 630/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 634/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 638/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 642/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 646/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 650/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 654/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 659/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 663/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 667/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 671/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 675/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 679/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 683/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 687/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 687/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 691/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 695/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 699/703 kBProgress (3): 0.9/7.2 MB | 82 kB | 703 kB    Progress (3): 1.0/7.2 MB | 82 kB | 703 kBProgress (3): 1.0/7.2 MB | 82 kB | 703 kBProgress (3): 1.1/7.2 MB | 82 kB | 703 kBProgress (3): 1.1/7.2 MB | 82 kB | 703 kBProgress (3): 1.1/7.2 MB | 82 kB | 703 kBProgress (3): 1.2/7.2 MB | 82 kB | 703 kBProgress (3): 1.2/7.2 MB | 82 kB | 703 kBProgress (3): 1.3/7.2 MB | 82 kB | 703 kBProgress (3): 1.3/7.2 MB | 82 kB | 703 kBProgress (3): 1.3/7.2 MB | 82 kB | 703 kBProgress (3): 1.4/7.2 MB | 82 kB | 703 kBProgress (3): 1.4/7.2 MB | 82 kB | 703 kBProgress (3): 1.5/7.2 MB | 82 kB | 703 kBProgress (3): 1.5/7.2 MB | 82 kB | 703 kBProgress (3): 1.6/7.2 MB | 82 kB | 703 kBProgress (3): 1.6/7.2 MB | 82 kB | 703 kBProgress (3): 1.6/7.2 MB | 82 kB | 703 kBProgress (3): 1.7/7.2 MB | 82 kB | 703 kBProgress (3): 1.7/7.2 MB | 82 kB | 703 kBProgress (3): 1.8/7.2 MB | 82 kB | 703 kBProgress (3): 1.8/7.2 MB | 82 kB | 703 kB                                         Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0mde/siegmar/fastcsv/3.7.0/fastcsv-3.7.0.jar[90m (82 kB at 206 kB/s)[0m
+Progress (2): 1.8/7.2 MB | 703 kBProgress (2): 1.9/7.2 MB | 703 kBProgress (2): 1.9/7.2 MB | 703 kBProgress (2): 2.0/7.2 MB | 703 kBProgress (2): 2.0/7.2 MB | 703 kBProgress (2): 2.0/7.2 MB | 703 kBProgress (2): 2.1/7.2 MB | 703 kBProgress (2): 2.1/7.2 MB | 703 kBProgress (2): 2.2/7.2 MB | 703 kBProgress (2): 2.2/7.2 MB | 703 kBProgress (2): 2.2/7.2 MB | 703 kBProgress (2): 2.3/7.2 MB | 703 kBProgress (2): 2.3/7.2 MB | 703 kB                                 Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar[90m (703 kB at 1.7 MB/s)[0m
+Progress (1): 2.4/7.2 MBProgress (1): 2.4/7.2 MBProgress (1): 2.4/7.2 MBProgress (1): 2.5/7.2 MBProgress (1): 2.5/7.2 MBProgress (1): 2.6/7.2 MBProgress (1): 2.6/7.2 MBProgress (1): 2.6/7.2 MBProgress (1): 2.7/7.2 MBProgress (1): 2.7/7.2 MBProgress (1): 2.8/7.2 MBProgress (1): 2.8/7.2 MBProgress (1): 2.9/7.2 MBProgress (1): 2.9/7.2 MBProgress (1): 2.9/7.2 MBProgress (1): 3.0/7.2 MBProgress (1): 3.0/7.2 MBProgress (1): 3.1/7.2 MBProgress (1): 3.1/7.2 MBProgress (1): 3.1/7.2 MBProgress (1): 3.2/7.2 MBProgress (1): 3.2/7.2 MBProgress (1): 3.3/7.2 MBProgress (1): 3.3/7.2 MBProgress (1): 3.3/7.2 MBProgress (1): 3.4/7.2 MBProgress (1): 3.4/7.2 MBProgress (1): 3.5/7.2 MBProgress (1): 3.5/7.2 MBProgress (1): 3.5/7.2 MBProgress (1): 3.6/7.2 MBProgress (1): 3.6/7.2 MBProgress (1): 3.7/7.2 MBProgress (1): 3.7/7.2 MBProgress (1): 3.7/7.2 MBProgress (1): 3.8/7.2 MBProgress (1): 3.8/7.2 MBProgress (1): 3.9/7.2 MBProgress (1): 3.9/7.2 MBProgress (1): 4.0/7.2 MBProgress (1): 4.0/7.2 MBProgress (1): 4.0/7.2 MBProgress (1): 4.1/7.2 MBProgress (1): 4.1/7.2 MBProgress (1): 4.2/7.2 MBProgress (1): 4.2/7.2 MBProgress (1): 4.2/7.2 MBProgress (1): 4.3/7.2 MBProgress (1): 4.3/7.2 MBProgress (1): 4.4/7.2 MBProgress (1): 4.4/7.2 MBProgress (1): 4.4/7.2 MBProgress (1): 4.5/7.2 MBProgress (1): 4.5/7.2 MBProgress (1): 4.6/7.2 MBProgress (1): 4.6/7.2 MBProgress (1): 4.6/7.2 MBProgress (1): 4.7/7.2 MBProgress (1): 4.7/7.2 MBProgress (1): 4.8/7.2 MBProgress (1): 4.8/7.2 MBProgress (1): 4.8/7.2 MBProgress (1): 4.9/7.2 MBProgress (1): 4.9/7.2 MBProgress (1): 5.0/7.2 MBProgress (1): 5.0/7.2 MBProgress (1): 5.1/7.2 MBProgress (1): 5.1/7.2 MBProgress (1): 5.1/7.2 MBProgress (1): 5.2/7.2 MBProgress (1): 5.2/7.2 MBProgress (1): 5.3/7.2 MBProgress (1): 5.3/7.2 MBProgress (1): 5.3/7.2 MBProgress (1): 5.4/7.2 MBProgress (1): 5.4/7.2 MBProgress (1): 5.5/7.2 MBProgress (1): 5.5/7.2 MBProgress (1): 5.5/7.2 MBProgress (1): 5.6/7.2 MBProgress (1): 5.6/7.2 MBProgress (1): 5.7/7.2 MBProgress (1): 5.7/7.2 MBProgress (1): 5.7/7.2 MBProgress (1): 5.8/7.2 MBProgress (1): 5.8/7.2 MBProgress (1): 5.9/7.2 MBProgress (1): 5.9/7.2 MBProgress (1): 6.0/7.2 MBProgress (1): 6.0/7.2 MBProgress (1): 6.0/7.2 MBProgress (1): 6.1/7.2 MBProgress (1): 6.1/7.2 MBProgress (1): 6.2/7.2 MBProgress (1): 6.2/7.2 MBProgress (1): 6.2/7.2 MBProgress (1): 6.3/7.2 MBProgress (1): 6.3/7.2 MBProgress (1): 6.4/7.2 MBProgress (1): 6.4/7.2 MBProgress (1): 6.4/7.2 MBProgress (1): 6.5/7.2 MBProgress (1): 6.5/7.2 MBProgress (1): 6.6/7.2 MBProgress (1): 6.6/7.2 MBProgress (1): 6.6/7.2 MBProgress (1): 6.7/7.2 MBProgress (1): 6.7/7.2 MBProgress (1): 6.8/7.2 MBProgress (1): 6.8/7.2 MBProgress (1): 6.9/7.2 MBProgress (1): 6.9/7.2 MBProgress (1): 6.9/7.2 MBProgress (1): 7.0/7.2 MBProgress (1): 7.0/7.2 MBProgress (1): 7.1/7.2 MBProgress (1): 7.1/7.2 MBProgress (1): 7.1/7.2 MBProgress (1): 7.2/7.2 MBProgress (1): 7.2/7.2 MBProgress (1): 7.2 MB                        Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/bouncycastle/bcprov-jdk18on/1.86/bcprov-jdk18on-1.86.jar[90m (7.2 MB at 10 MB/s)[0m
+[[1;33mWARNING[m] Using an unspecified version instead of an explicit plugin version may introduce breaking analysis changes at an unwanted time. It is highly recommended to use an explicit version, e.g. 'org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382'.
+[[1;34mINFO[m] Java 21.0.13.1 Ubuntu (64-bit)
+[[1;34mINFO[m] Linux 7.0.0-43-generic (amd64)
+[[1;34mINFO[m] Communicating with SonarQube Community Build 26.8.0.126808
+[[1;34mINFO[m] JRE provisioning: os[linux], arch[x86_64]
+[[1;34mINFO[m] Starting SonarScanner Engine...
+[[1;34mINFO[m] Java 21.0.11 Eclipse Adoptium (64-bit)
+[[1;34mINFO[m] Load global settings
+[[1;34mINFO[m] Load global settings (done) | time=88ms
+[[1;34mINFO[m] Server id: 86E1FA4D-AaCkMcN1RKzG85NqDmxO
+[[1;34mINFO[m] Loading required plugins
+[[1;34mINFO[m] Load plugins index
+[[1;34mINFO[m] Load plugins index (done) | time=19ms
+[[1;34mINFO[m] Load/download plugins
+[[1;34mINFO[m] Load/download plugins (done) | time=210ms
+[[1;34mINFO[m] Process project properties
+[[1;34mINFO[m] Process project properties (done) | time=10ms
+[[1;34mINFO[m] Project key: petclinic-backend
+[[1;34mINFO[m] Base dir: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice
+[[1;34mINFO[m] Working dir: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/sonar
+[[1;34mINFO[m] Load project settings for component key: 'petclinic-backend'
+[[1;34mINFO[m] Load project settings for component key: 'petclinic-backend' (done) | time=18ms
+[[1;34mINFO[m] Load quality profiles
+[[1;34mINFO[m] Load quality profiles (done) | time=128ms
+[[1;34mINFO[m] Load active rules
+[[1;34mINFO[m] Load active rules (done) | time=376ms
+[[1;34mINFO[m] Load analysis cache
+[[1;34mINFO[m] Load analysis cache (404) | time=8ms
+[[1;34mINFO[m] Preprocessing files...
+[[1;34mINFO[m] 3 languages detected in 97 preprocessed files (done) | time=124ms
+[[1;34mINFO[m] 0 files ignored because of scm ignore settings
+[[1;34mINFO[m] Loading plugins for detected languages
+[[1;34mINFO[m] Load/download plugins
+[[1;34mINFO[m] Load/download plugins (done) | time=825ms
+[[1;34mINFO[m] Load project repositories
+[[1;34mINFO[m] Load project repositories (done) | time=83ms
+[[1;34mINFO[m] Indexing files...
+[[1;34mINFO[m] Project configuration:
+[[1;34mINFO[m] 97 files indexed (done) | time=13ms
+[[1;34mINFO[m] Quality profile for java: Sonar way
+[[1;34mINFO[m] Quality profile for xml: Sonar way
+[[1;34mINFO[m] Quality profile for yaml: Sonar way
+[[1;34mINFO[m] ------------- Run sensors on module petclinic-backend
+[[1;34mINFO[m] Load metrics repository
+[[1;34mINFO[m] Load metrics repository (done) | time=18ms
+[[1;34mINFO[m] Sensor JavaSensor [java]
+[[1;34mINFO[m] Configured Java source version (sonar.java.source): 17, preview features enabled (sonar.java.enablePreview): false
+[[1;34mINFO[m] Server-side caching is enabled. The Java analyzer will not try to leverage data from a previous analysis.
+[[1;34mINFO[m] Using ECJ batch to parse 83 Main java source files with batch size 305 KB.
+[[1;34mINFO[m] Starting batch processing.
+[[1;34mINFO[m] The Java analyzer cannot skip unchanged files in this context. A full analysis is performed for all files.
+[[1;34mINFO[m] 100% analyzed
+[[1;34mINFO[m] Batch processing: Done.
+[[1;34mINFO[m] Did not optimize analysis for any files, performed a full analysis for all 83 files.
+[[1;34mINFO[m] Using ECJ batch to parse 8 Test java source files with batch size 305 KB.
+[[1;34mINFO[m] Starting batch processing.
+[[1;34mINFO[m] 100% analyzed
+[[1;34mINFO[m] Batch processing: Done.
+[[1;34mINFO[m] Did not optimize analysis for any files, performed a full analysis for all 8 files.
+[[1;34mINFO[m] No "Generated" source files to scan.
+[[1;34mINFO[m] Sensor JavaSensor [java] (done) | time=3244ms
+[[1;34mINFO[m] Sensor SurefireSensor [java]
+[[1;34mINFO[m] parsing [/home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/surefire-reports]
+[[1;34mINFO[m] Sensor SurefireSensor [java] (done) | time=41ms
+[[1;34mINFO[m] Sensor XML Sensor [xml]
+[[1;34mINFO[m] 1 source file to be analyzed
+[[1;34mINFO[m] 1/1 source file has been analyzed
+[[1;34mINFO[m] Sensor XML Sensor [xml] (done) | time=127ms
+[[1;34mINFO[m] Sensor JaCoCo XML Report Importer [jacoco]
+[[1;34mINFO[m] Importing 1 report(s). Turn your logs in debug mode in order to see the exhaustive list.
+[[1;33mWARNING[m] File 'SpecialtyMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'PetMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'OwnerMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'VetMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'VisitMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'UserMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'PetTypeMapperImpl.java' not found in project sources
+[[1;34mINFO[m] Sensor JaCoCo XML Report Importer [jacoco] (done) | time=62ms
+[[1;34mINFO[m] Sensor IaC hadolint report Sensor [iac]
+[[1;34mINFO[m] Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+[[1;34mINFO[m] Sensor Java Config Sensor [iac]
+[[1;34mINFO[m] There are no files to be analyzed for the Java language
+[[1;34mINFO[m] Sensor Java Config Sensor [iac] (done) | time=13ms
+[[1;34mINFO[m] Sensor IaC Docker Sensor [iac]
+[[1;34mINFO[m] There are no files to be analyzed for the Docker language
+[[1;34mINFO[m] Sensor IaC Docker Sensor [iac] (done) | time=3ms
+[[1;34mINFO[m] Sensor TextAndSecretsSensor [text]
+[[1;34mINFO[m] Available processors: 8
+[[1;34mINFO[m] Using 8 threads for analysis.
+[[1;34mINFO[m] Start fetching files for the text and secrets analysis
+[[1;34mINFO[m] Using Git CLI to retrieve dirty files
+[[1;34mINFO[m] Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+[[1;34mINFO[m] Starting the text and secrets analysis
+[[1;34mINFO[m] 97 source files to be analyzed for the text and secrets analysis
+[[1;34mINFO[m] 97/97 source files have been analyzed for the text and secrets analysis
+[[1;34mINFO[m] Sensor TextAndSecretsSensor [text] (done) | time=304ms
+[[1;34mINFO[m] ------------- Run sensors on project
+[[1;34mINFO[m] Sensor JaCoCo Aggregate XML Report Importer [jacoco]
+[[1;34mINFO[m] Sensor JaCoCo Aggregate XML Report Importer [jacoco] (done) | time=0ms
+[[1;34mINFO[m] Sensor IaC Project Sensor [iac]
+[[1;34mINFO[m] Sensor IaC Project Sensor [iac] (done) | time=1ms
+[[1;34mINFO[m] Sensor JavaProjectSensor [java]
+[[1;34mINFO[m] Sensor JavaProjectSensor [java] (done) | time=1ms
+[[1;34mINFO[m] Sensor Zero Coverage Sensor
+[[1;34mINFO[m] Sensor Zero Coverage Sensor (done) | time=1ms
+[[1;34mINFO[m] Sensor Java CPD Block Indexer
+[[1;34mINFO[m] Sensor Java CPD Block Indexer (done) | time=53ms
+[[1;34mINFO[m] ------------- Gather SCA dependencies on project
+[[1;34mINFO[m] Dependency analysis skipped
+[[1;34mINFO[m] SCM Publisher SCM provider for this project is: git
+[[1;34mINFO[m] SCM Publisher 92 source files to be analyzed
+[[1;34mINFO[m] SCM Publisher 92/92 source files have been analyzed (done) | time=642ms
+[[1;34mINFO[m] CPD Executor 35 files had no CPD blocks
+[[1;34mINFO[m] CPD Executor Calculating CPD for 48 files
+[[1;34mINFO[m] CPD Executor CPD calculation finished (done) | time=8ms
+[[1;34mINFO[m] SCM revision ID 'a579a0697847b0e03c9e65fee5a5d4bbb6f5e6cd'
+[[1;34mINFO[m] Analysis report generated in 92ms, dir size=761.3 kB
+[[1;34mINFO[m] Analysis report compressed in 97ms, zip size=332.4 kB
+[[1;34mINFO[m] Analysis report uploaded in 50ms
+[[1;34mINFO[m] ANALYSIS SUCCESSFUL, you can find the results at: http://localhost:9000/dashboard?id=petclinic-backend
+[[1;34mINFO[m] Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+[[1;34mINFO[m] More about the report processing at http://localhost:9000/api/ce/task?id=7f5e6f31-b7f4-4843-9827-4fa362ed647e
+[[1;34mINFO[m] Analysis total time: 7.693 s
+[[1;34mINFO[m] SonarScanner Engine completed successfully
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  39.727 s
+[[1;34mINFO[m] Finished at: 2026-11-25T16:59:13+01:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

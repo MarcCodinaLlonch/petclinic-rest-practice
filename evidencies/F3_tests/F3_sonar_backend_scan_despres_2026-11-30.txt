@@ -1,0 +1,983 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------< [0;36morg.springframework.samples:spring-petclinic-rest[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding spring-petclinic-rest 3.4.3[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.4.1:clean[m [1m(default-clean)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Deleting /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.5.0:enforce[m [1m(enforce-java)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.5.0:enforce[m [1m(enforce-maven)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjacoco:0.8.13:prepare-agent[m [1m(prepare-agent)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] argLine set to -javaagent:/home/marcc/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/jacoco.exec,excludes=**/org/springframework/samples/petclinic/rest/dto/**:**/org/springframework/samples/petclinic/rest/api/**
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mopenapi-generator:7.14.0:generate[m [1m(default)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Generating with dryRun=false
+[[1;34mINFO[m] Output directory (/home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi) does not exist, or is inaccessible. No file (.openapi-generator-ignore) will be evaluated.
+[[1;34mINFO[m] OpenAPI Generator: spring (server)
+[[1;34mINFO[m] Generator 'spring' is considered stable.
+[[1;34mINFO[m] ----------------------------------
+[[1;34mINFO[m] Environment variable JAVA_POST_PROCESS_FILE not defined so the Java code may not be properly formatted. To define it, try 'export JAVA_POST_PROCESS_FILE="/usr/local/bin/clang-format -i"' (Linux/Mac)
+[[1;34mINFO[m] NOTE: To enable file post-processing, 'enablePostProcessFile' must be set to `true` (--enable-post-process-file for CLI).
+[[1;34mINFO[m] Invoker Package Name, originally not set, is now derived from api package name: org.springframework.samples.petclinic.rest
+[[1;34mINFO[m] Processing operation failingRequest
+[[1;34mINFO[m] Processing operation listOwners
+[[1;34mINFO[m] Processing operation addOwner
+[[1;34mINFO[m] Processing operation getOwner
+[[1;34mINFO[m] Processing operation updateOwner
+[[1;34mINFO[m] Processing operation deleteOwner
+[[1;34mINFO[m] Processing operation addPetToOwner
+[[1;34mINFO[m] Processing operation getOwnersPet
+[[1;34mINFO[m] Processing operation updateOwnersPet
+[[1;34mINFO[m] Processing operation addVisitToOwner
+[[1;34mINFO[m] Processing operation listPetTypes
+[[1;34mINFO[m] Processing operation addPetType
+[[1;34mINFO[m] Processing operation getPetType
+[[1;34mINFO[m] Processing operation updatePetType
+[[1;34mINFO[m] Processing operation deletePetType
+[[1;34mINFO[m] Processing operation listPets
+[[1;34mINFO[m] Processing operation getPet
+[[1;34mINFO[m] Processing operation updatePet
+[[1;34mINFO[m] Processing operation deletePet
+[[1;34mINFO[m] Processing operation listVisits
+[[1;34mINFO[m] Processing operation addVisit
+[[1;34mINFO[m] Processing operation getVisit
+[[1;34mINFO[m] Processing operation updateVisit
+[[1;34mINFO[m] Processing operation deleteVisit
+[[1;34mINFO[m] Processing operation listSpecialties
+[[1;34mINFO[m] Processing operation addSpecialty
+[[1;34mINFO[m] Processing operation getSpecialty
+[[1;34mINFO[m] Processing operation updateSpecialty
+[[1;34mINFO[m] Processing operation deleteSpecialty
+[[1;34mINFO[m] Processing operation listVets
+[[1;34mINFO[m] Processing operation addVet
+[[1;34mINFO[m] Processing operation getVet
+[[1;34mINFO[m] Processing operation updateVet
+[[1;34mINFO[m] Processing operation deleteVet
+[[1;34mINFO[m] Processing operation addUser
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ProblemDetailDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/RoleDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/SpecialtyDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/UserDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ValidationMessageDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitFieldsDto.java
+[[1;33mWARNING[m] No application/json content media type found in response. Response examples can currently only be generated for application/json media type.
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OopsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OwnersApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PetsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PettypesApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/SpecialtiesApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/UsersApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VetsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VisitsApi.java
+[[1;34mINFO[m] Skipping generation of Webhooks.
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/pom.xml
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/README.md
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/ApiUtil.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator-ignore
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator/VERSION
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator/FILES
+############################################################################################
+# Thanks for using OpenAPI Generator.                                                      #
+# We appreciate your support! Please consider donation to help us maintain this project.   #
+# https://opencollective.com/openapi_generator/donate                                      #
+############################################################################################
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:add-source[m [1m(add-source)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Source directory: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.4:build-info[m [1m(default)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Copying 5 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 15 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.0:compile[m [1m(default-compile)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 107 source files with javac [debug parameters release 17] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:testResources[m [1m(default-testResources)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/test/resources to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.0:testCompile[m [1m(default-testCompile)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 22 source files with javac [debug parameters release 17] to target/test-classes
+[[1;34mINFO[m] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msurefire:3.5.3:test[m [1m(default-test)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.mapper.[1mOwnerMapperTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.mapper.OwnerMapperTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  Version - HV000001: Hibernate Validator 8.0.2.Final
+INFO  OwnerMapperTests - Starting OwnerMapperTests using Java 21.0.13.1 with PID 58659 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG OwnerMapperTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  OwnerMapperTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 115 ms. Found 7 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-1 - Starting...
+INFO  PoolBase - HikariPool-1 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-1 - Added connection org.hsqldb.jdbc.JDBCConnection@42ca6733
+INFO  HikariDataSource - HikariPool-1 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  Version - HHH000412: Hibernate ORM core version 6.6.22.Final
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/marcc/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.6/byte-buddy-agent-1.17.6.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+INFO  QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  OwnerMapperTests - Started OwnerMapperTests in 8.247 seconds (process running for 10.115)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m8[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.417 s -- in org.springframework.samples.petclinic.mapper.[1mOwnerMapperTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.mapper.[1mVetAndSpecialtyMapperTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.mapper.VetAndSpecialtyMapperTests
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m8[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in org.springframework.samples.petclinic.mapper.[1mVetAndSpecialtyMapperTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.mapper.[1mVisitPetTypeUserMapperTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.mapper.VisitPetTypeUserMapperTests
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m10[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.045 s -- in org.springframework.samples.petclinic.mapper.[1mVisitPetTypeUserMapperTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.mapper.[1mPetMapperTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.mapper.PetMapperTests
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m9[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s -- in org.springframework.samples.petclinic.mapper.[1mPetMapperTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.model.[1mOwnerModelTests[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m7[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in org.springframework.samples.petclinic.model.[1mOwnerModelTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.model.[1mValidatorTests[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m1[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in org.springframework.samples.petclinic.model.[1mValidatorTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.[1mSpringConfigTests[m
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  SpringConfigTests - Starting SpringConfigTests using Java 21.0.13.1 with PID 58659 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG SpringConfigTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  SpringConfigTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 24 ms. Found 7 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-2 - Starting...
+INFO  PoolBase - HikariPool-2 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-2 - Added connection org.hsqldb.jdbc.JDBCConnection@4029956
+INFO  HikariDataSource - HikariPool-2 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  SpringConfigTests - Started SpringConfigTests in 0.936 seconds (process running for 11.474)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m1[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.948 s -- in org.springframework.samples.petclinic.[1mSpringConfigTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.util.[1mCallMonitoringAspectTests[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m6[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.432 s -- in org.springframework.samples.petclinic.util.[1mCallMonitoringAspectTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.service.[1mUserServiceImplTests[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m4[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.165 s -- in org.springframework.samples.petclinic.service.[1mUserServiceImplTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceSpringDataJpaTests[m
+INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceSpringDataJpaTests]: ClinicServiceSpringDataJpaTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceSpringDataJpaTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  ClinicServiceSpringDataJpaTests - Starting ClinicServiceSpringDataJpaTests using Java 21.0.13.1 with PID 58659 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG ClinicServiceSpringDataJpaTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  ClinicServiceSpringDataJpaTests - The following 2 profiles are active: "spring-data-jpa", "hsqldb"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 45 ms. Found 7 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-3 - Starting...
+INFO  PoolBase - HikariPool-3 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-3 - Added connection org.hsqldb.jdbc.JDBCConnection@5794838e
+INFO  HikariDataSource - HikariPool-3 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  ClinicServiceSpringDataJpaTests - Started ClinicServiceSpringDataJpaTests in 1.744 seconds (process running for 13.898)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m22[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.958 s -- in org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceSpringDataJpaTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceJdbcTests[m
+INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceJdbcTests]: ClinicServiceJdbcTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceJdbcTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  ClinicServiceJdbcTests - Starting ClinicServiceJdbcTests using Java 21.0.13.1 with PID 58659 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG ClinicServiceJdbcTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  ClinicServiceJdbcTests - The following 2 profiles are active: "jdbc", "hsqldb"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-4 - Starting...
+INFO  PoolBase - HikariPool-4 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-4 - Added connection org.hsqldb.jdbc.JDBCConnection@7c15982
+INFO  HikariDataSource - HikariPool-4 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  ClinicServiceJdbcTests - Started ClinicServiceJdbcTests in 1.03 seconds (process running for 16.108)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m22[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.469 s -- in org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceJdbcTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceJpaTests[m
+INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceJpaTests]: ClinicServiceJpaTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceJpaTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  ClinicServiceJpaTests - Starting ClinicServiceJpaTests using Java 21.0.13.1 with PID 58659 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG ClinicServiceJpaTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  ClinicServiceJpaTests - The following 2 profiles are active: "jpa", "hsqldb"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-5 - Starting...
+INFO  PoolBase - HikariPool-5 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-5 - Added connection org.hsqldb.jdbc.JDBCConnection@65c00d9
+INFO  HikariDataSource - HikariPool-5 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  ClinicServiceJpaTests - Started ClinicServiceJpaTests in 0.843 seconds (process running for 17.395)
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m22[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.164 s -- in org.springframework.samples.petclinic.service.clinicService.[1mClinicServiceJpaTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mOwnerRestControllerTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.OwnerRestControllerTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  OwnerRestControllerTests - Starting OwnerRestControllerTests using Java 21.0.13.1 with PID 58659 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG OwnerRestControllerTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  OwnerRestControllerTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 18 ms. Found 7 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-6 - Starting...
+INFO  PoolBase - HikariPool-6 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-6 - Added connection org.hsqldb.jdbc.JDBCConnection@1adbabb8
+INFO  HikariDataSource - HikariPool-6 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-6)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  OwnerRestControllerTests - Started OwnerRestControllerTests in 0.9 seconds (process running for 18.631)
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 1 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m18[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.668 s -- in org.springframework.samples.petclinic.rest.controller.[1mOwnerRestControllerTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mSpecialtyRestControllerTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.SpecialtyRestControllerTests
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m9[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.151 s -- in org.springframework.samples.petclinic.rest.controller.[1mSpecialtyRestControllerTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mVetRestControllerTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.VetRestControllerTests
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 1 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 1 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m10[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.301 s -- in org.springframework.samples.petclinic.rest.controller.[1mVetRestControllerTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mUserRestControllerTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.UserRestControllerTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+INFO  UserRestControllerTests - Starting UserRestControllerTests using Java 21.0.13.1 with PID 58659 (started by marcc in /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice)
+DEBUG UserRestControllerTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+INFO  UserRestControllerTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 7 JPA repository interfaces.
+INFO  HikariDataSource - HikariPool-7 - Starting...
+INFO  PoolBase - HikariPool-7 - Driver does not support get/set network timeout for connections. (característica no soportada)
+INFO  HikariPool - HikariPool-7 - Added connection org.hsqldb.jdbc.JDBCConnection@50655f4f
+INFO  HikariDataSource - HikariPool-7 - Start completed.
+INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO  pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-7)']
+	Database driver: undefined/unknown
+	Database version: 2.7.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+WARN  UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: [REDACTAT]
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+INFO  UserRestControllerTests - Started UserRestControllerTests in 0.72 seconds (process running for 20.57)
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m2[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.791 s -- in org.springframework.samples.petclinic.rest.controller.[1mUserRestControllerTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mVisitRestControllerTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.VisitRestControllerTests
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m9[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.147 s -- in org.springframework.samples.petclinic.rest.controller.[1mVisitRestControllerTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mBindingErrorsResponseTests[m
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m7[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in org.springframework.samples.petclinic.rest.controller.[1mBindingErrorsResponseTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mPetTypeRestControllerTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.PetTypeRestControllerTests
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 1 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m9[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.149 s -- in org.springframework.samples.petclinic.rest.controller.[1mPetTypeRestControllerTests[m
+[[1;34mINFO[m] Running org.springframework.samples.petclinic.rest.controller.[1mPetRestControllerTests[m
+INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.PetRestControllerTests
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 1 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+INFO  TestDispatcherServlet - Initializing Servlet ''
+INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[[1;34mINFO[m] [1;32mTests run: [0;1;32m8[m, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 s -- in org.springframework.samples.petclinic.rest.controller.[1mPetRestControllerTests[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1;32mTests run: 192, Failures: 0, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjar:3.4.2:jar[m [1m(default-jar)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Building jar: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/spring-petclinic-rest-3.4.3.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.4:repackage[m [1m(repackage)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Replacing main artifact /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/spring-petclinic-rest-3.4.3.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[[1;34mINFO[m] The original artifact has been renamed to /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/spring-petclinic-rest-3.4.3.jar.original
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjacoco:0.8.13:check[m [1m(check)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Loading execution data file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/jacoco.exec
+[[1;34mINFO[m] Analyzed bundle 'spring-petclinic-rest' with 63 classes
+[[1;34mINFO[m] All coverage checks have been met.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjacoco:0.8.13:report[m [1m(report)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Loading execution data file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/jacoco.exec
+[[1;34mINFO[m] Analyzed bundle 'spring-petclinic-rest' with 63 classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m>>> [0;32msurefire-report:3.2.5:report[m [1m(surefire-report)[0;1m > [0;1m[surefire]test[m @ [36mspring-petclinic-rest[0;1m >>>[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.5.0:enforce[m [1m(enforce-java)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.5.0:enforce[m [1m(enforce-maven)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mjacoco:0.8.13:prepare-agent[m [1m(prepare-agent)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] argLine set to -javaagent:/home/marcc/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/jacoco.exec,excludes=**/org/springframework/samples/petclinic/rest/dto/**:**/org/springframework/samples/petclinic/rest/api/**
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mopenapi-generator:7.14.0:generate[m [1m(default)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Generating with dryRun=false
+[[1;34mINFO[m] OpenAPI Generator: spring (server)
+[[1;34mINFO[m] Generator 'spring' is considered stable.
+[[1;34mINFO[m] ----------------------------------
+[[1;34mINFO[m] Environment variable JAVA_POST_PROCESS_FILE not defined so the Java code may not be properly formatted. To define it, try 'export JAVA_POST_PROCESS_FILE="/usr/local/bin/clang-format -i"' (Linux/Mac)
+[[1;34mINFO[m] NOTE: To enable file post-processing, 'enablePostProcessFile' must be set to `true` (--enable-post-process-file for CLI).
+[[1;34mINFO[m] Invoker Package Name, originally not set, is now derived from api package name: org.springframework.samples.petclinic.rest
+[[1;34mINFO[m] Processing operation failingRequest
+[[1;34mINFO[m] Processing operation listOwners
+[[1;34mINFO[m] Processing operation addOwner
+[[1;34mINFO[m] Processing operation getOwner
+[[1;34mINFO[m] Processing operation updateOwner
+[[1;34mINFO[m] Processing operation deleteOwner
+[[1;34mINFO[m] Processing operation addPetToOwner
+[[1;34mINFO[m] Processing operation getOwnersPet
+[[1;34mINFO[m] Processing operation updateOwnersPet
+[[1;34mINFO[m] Processing operation addVisitToOwner
+[[1;34mINFO[m] Processing operation listPetTypes
+[[1;34mINFO[m] Processing operation addPetType
+[[1;34mINFO[m] Processing operation getPetType
+[[1;34mINFO[m] Processing operation updatePetType
+[[1;34mINFO[m] Processing operation deletePetType
+[[1;34mINFO[m] Processing operation listPets
+[[1;34mINFO[m] Processing operation getPet
+[[1;34mINFO[m] Processing operation updatePet
+[[1;34mINFO[m] Processing operation deletePet
+[[1;34mINFO[m] Processing operation listVisits
+[[1;34mINFO[m] Processing operation addVisit
+[[1;34mINFO[m] Processing operation getVisit
+[[1;34mINFO[m] Processing operation updateVisit
+[[1;34mINFO[m] Processing operation deleteVisit
+[[1;34mINFO[m] Processing operation listSpecialties
+[[1;34mINFO[m] Processing operation addSpecialty
+[[1;34mINFO[m] Processing operation getSpecialty
+[[1;34mINFO[m] Processing operation updateSpecialty
+[[1;34mINFO[m] Processing operation deleteSpecialty
+[[1;34mINFO[m] Processing operation listVets
+[[1;34mINFO[m] Processing operation addVet
+[[1;34mINFO[m] Processing operation getVet
+[[1;34mINFO[m] Processing operation updateVet
+[[1;34mINFO[m] Processing operation deleteVet
+[[1;34mINFO[m] Processing operation addUser
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ProblemDetailDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/RoleDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/SpecialtyDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/UserDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ValidationMessageDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetFieldsDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitDto.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitFieldsDto.java
+[[1;33mWARNING[m] No application/json content media type found in response. Response examples can currently only be generated for application/json media type.
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OopsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OwnersApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PetsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PettypesApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/SpecialtiesApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/UsersApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VetsApi.java
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VisitsApi.java
+[[1;34mINFO[m] Skipping generation of Webhooks.
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/pom.xml
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/README.md
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/ApiUtil.java
+[[1;34mINFO[m] Skipped /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator-ignore (Skipped by supportingFiles options supplied by user.)
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator/VERSION
+[[1;34mINFO[m] writing file /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/.openapi-generator/FILES
+############################################################################################
+# Thanks for using OpenAPI Generator.                                                      #
+# We appreciate your support! Please consider donation to help us maintain this project.   #
+# https://opencollective.com/openapi_generator/donate                                      #
+############################################################################################
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:add-source[m [1m(add-source)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Source directory: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/generated-sources/openapi/src/main/java added.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.4:build-info[m [1m(default)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Copying 5 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 15 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.0:compile[m [1m(default-compile)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 107 source files with javac [debug parameters release 17] to target/classes
+[[1;33mWARNING[m] Overwriting artifact's file from /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/spring-petclinic-rest-3.4.3.jar to /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:testResources[m [1m(default-testResources)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/test/resources to target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.0:testCompile[m [1m(default-testCompile)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 22 source files with javac [debug parameters release 17] to target/test-classes
+[[1;34mINFO[m] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msurefire:3.5.3:test[m [1m(default-test)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Skipping execution of surefire because it has already been run for this configuration
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m<<< [0;32msurefire-report:3.2.5:report[m [1m(surefire-report)[0;1m < [0;1m[surefire]test[m @ [36mspring-petclinic-rest[0;1m <<<[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msurefire-report:3.2.5:report[m [1m(surefire-report)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;34mINFO[m] Rendering content with [1morg.apache.maven.skins:maven-default-skin:jar:1.3 skin[m.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------< [0;36morg.springframework.samples:spring-petclinic-rest[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding spring-petclinic-rest 3.4.3[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32msonar:5.9.0.7382:sonar[m [1m(default-cli)[m @ [36mspring-petclinic-rest[0;1m ---[m
+[[1;33mWARNING[m] Using an unspecified version instead of an explicit plugin version may introduce breaking analysis changes at an unwanted time. It is highly recommended to use an explicit version, e.g. 'org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382'.
+[[1;34mINFO[m] Java 21.0.13.1 Ubuntu (64-bit)
+[[1;34mINFO[m] Linux 7.0.0-44-generic (amd64)
+[[1;34mINFO[m] Communicating with SonarQube Community Build 26.8.0.126808
+[[1;34mINFO[m] JRE provisioning: os[linux], arch[x86_64]
+[[1;34mINFO[m] Starting SonarScanner Engine...
+[[1;34mINFO[m] Java 21.0.11 Eclipse Adoptium (64-bit)
+[[1;34mINFO[m] Load global settings
+[[1;34mINFO[m] Load global settings (done) | time=63ms
+[[1;34mINFO[m] Server id: 86E1FA4D-AaCkMcN1RKzG85NqDmxO
+[[1;34mINFO[m] Loading required plugins
+[[1;34mINFO[m] Load plugins index
+[[1;34mINFO[m] Load plugins index (done) | time=12ms
+[[1;34mINFO[m] Load/download plugins
+[[1;34mINFO[m] Load/download plugins (done) | time=30ms
+[[1;34mINFO[m] Process project properties
+[[1;34mINFO[m] Process project properties (done) | time=16ms
+[[1;34mINFO[m] Project key: petclinic-backend
+[[1;34mINFO[m] Base dir: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice
+[[1;34mINFO[m] Working dir: /home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/sonar
+[[1;34mINFO[m] Load project settings for component key: 'petclinic-backend'
+[[1;34mINFO[m] Load project settings for component key: 'petclinic-backend' (done) | time=22ms
+[[1;34mINFO[m] Load quality profiles
+[[1;34mINFO[m] Load quality profiles (done) | time=43ms
+[[1;34mINFO[m] Load active rules
+[[1;34mINFO[m] Load active rules (done) | time=239ms
+[[1;34mINFO[m] Load analysis cache
+[[1;34mINFO[m] Load analysis cache (5.1 kB) | time=18ms
+[[1;34mINFO[m] Preprocessing files...
+[[1;34mINFO[m] 3 languages detected in 111 preprocessed files (done) | time=123ms
+[[1;34mINFO[m] 0 files ignored because of scm ignore settings
+[[1;34mINFO[m] Loading plugins for detected languages
+[[1;34mINFO[m] Load/download plugins
+[[1;34mINFO[m] Load/download plugins (done) | time=10ms
+[[1;34mINFO[m] Load project repositories
+[[1;34mINFO[m] Load project repositories (done) | time=95ms
+[[1;34mINFO[m] Indexing files...
+[[1;34mINFO[m] Project configuration:
+[[1;34mINFO[m] 111 files indexed (done) | time=16ms
+[[1;34mINFO[m] Quality profile for java: Sonar way
+[[1;34mINFO[m] Quality profile for xml: Sonar way
+[[1;34mINFO[m] Quality profile for yaml: Sonar way
+[[1;34mINFO[m] ------------- Run sensors on module petclinic-backend
+[[1;34mINFO[m] Load metrics repository
+[[1;34mINFO[m] Load metrics repository (done) | time=21ms
+[[1;34mINFO[m] Sensor JavaSensor [java]
+[[1;34mINFO[m] Configured Java source version (sonar.java.source): 17, preview features enabled (sonar.java.enablePreview): false
+[[1;34mINFO[m] Server-side caching is enabled. The Java analyzer will not try to leverage data from a previous analysis.
+[[1;34mINFO[m] Using ECJ batch to parse 83 Main java source files with batch size 305 KB.
+[[1;34mINFO[m] Starting batch processing.
+[[1;34mINFO[m] The Java analyzer cannot skip unchanged files in this context. A full analysis is performed for all files.
+[[1;34mINFO[m] 100% analyzed
+[[1;34mINFO[m] Batch processing: Done.
+[[1;34mINFO[m] Did not optimize analysis for any files, performed a full analysis for all 83 files.
+[[1;34mINFO[m] Using ECJ batch to parse 22 Test java source files with batch size 305 KB.
+[[1;34mINFO[m] Starting batch processing.
+[[1;34mINFO[m] 100% analyzed
+[[1;34mINFO[m] Batch processing: Done.
+[[1;34mINFO[m] Did not optimize analysis for any files, performed a full analysis for all 22 files.
+[[1;34mINFO[m] No "Generated" source files to scan.
+[[1;34mINFO[m] Sensor JavaSensor [java] (done) | time=5027ms
+[[1;34mINFO[m] Sensor SurefireSensor [java]
+[[1;34mINFO[m] parsing [/home/marcc/Projectes/DevCloudIA/quality-engineering/petclinic-rest-practice/target/surefire-reports]
+[[1;34mINFO[m] Sensor SurefireSensor [java] (done) | time=77ms
+[[1;34mINFO[m] Sensor XML Sensor [xml]
+[[1;34mINFO[m] 1 source file to be analyzed
+[[1;34mINFO[m] 1/1 source file has been analyzed
+[[1;34mINFO[m] Sensor XML Sensor [xml] (done) | time=150ms
+[[1;34mINFO[m] Sensor JaCoCo XML Report Importer [jacoco]
+[[1;34mINFO[m] Importing 1 report(s). Turn your logs in debug mode in order to see the exhaustive list.
+[[1;33mWARNING[m] File 'SpecialtyMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'PetMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'OwnerMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'VetMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'VisitMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'UserMapperImpl.java' not found in project sources
+[[1;33mWARNING[m] File 'PetTypeMapperImpl.java' not found in project sources
+[[1;34mINFO[m] Sensor JaCoCo XML Report Importer [jacoco] (done) | time=66ms
+[[1;34mINFO[m] Sensor IaC hadolint report Sensor [iac]
+[[1;34mINFO[m] Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+[[1;34mINFO[m] Sensor Java Config Sensor [iac]
+[[1;34mINFO[m] There are no files to be analyzed for the Java language
+[[1;34mINFO[m] Sensor Java Config Sensor [iac] (done) | time=19ms
+[[1;34mINFO[m] Sensor IaC Docker Sensor [iac]
+[[1;34mINFO[m] There are no files to be analyzed for the Docker language
+[[1;34mINFO[m] Sensor IaC Docker Sensor [iac] (done) | time=3ms
+[[1;34mINFO[m] Sensor TextAndSecretsSensor [text]
+[[1;34mINFO[m] Available processors: 8
+[[1;34mINFO[m] Using 8 threads for analysis.
+[[1;34mINFO[m] Start fetching files for the text and secrets analysis
+[[1;34mINFO[m] Using Git CLI to retrieve dirty files
+[[1;34mINFO[m] Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+[[1;34mINFO[m] Starting the text and secrets analysis
+[[1;34mINFO[m] 111 source files to be analyzed for the text and secrets analysis
+[[1;34mINFO[m] 111/111 source files have been analyzed for the text and secrets analysis
+[[1;34mINFO[m] Sensor TextAndSecretsSensor [text] (done) | time=390ms
+[[1;34mINFO[m] ------------- Run sensors on project
+[[1;34mINFO[m] Sensor JaCoCo Aggregate XML Report Importer [jacoco]
+[[1;34mINFO[m] Sensor JaCoCo Aggregate XML Report Importer [jacoco] (done) | time=0ms
+[[1;34mINFO[m] Sensor IaC Project Sensor [iac]
+[[1;34mINFO[m] Sensor IaC Project Sensor [iac] (done) | time=2ms
+[[1;34mINFO[m] Sensor JavaProjectSensor [java]
+[[1;34mINFO[m] Sensor JavaProjectSensor [java] (done) | time=1ms
+[[1;34mINFO[m] Sensor Zero Coverage Sensor
+[[1;34mINFO[m] Sensor Zero Coverage Sensor (done) | time=2ms
+[[1;34mINFO[m] Sensor Java CPD Block Indexer
+[[1;34mINFO[m] Sensor Java CPD Block Indexer (done) | time=72ms
+[[1;34mINFO[m] ------------- Gather SCA dependencies on project
+[[1;34mINFO[m] Dependency analysis skipped
+[[1;34mINFO[m] SCM Publisher SCM provider for this project is: git
+[[1;34mINFO[m] SCM Publisher 16 source files to be analyzed
+[[1;34mINFO[m] SCM Publisher 0/16 source files have been analyzed (done) | time=284ms
+[[1;33mWARNING[m] Missing blame information for the following files:
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/rest/controller/VisitRestControllerTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/mapper/PetMapperTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/rest/controller/UserRestControllerTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/service/clinicService/AbstractClinicServiceTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/rest/controller/PetTypeRestControllerTests.java
+[[1;33mWARNING[m]   * pom.xml
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/rest/controller/BindingErrorsResponseTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/mapper/VetAndSpecialtyMapperTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/model/OwnerModelTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/rest/controller/OwnerRestControllerTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/util/CallMonitoringAspectTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/rest/controller/PetRestControllerTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/mapper/OwnerMapperTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/mapper/VisitPetTypeUserMapperTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/service/UserServiceImplTests.java
+[[1;33mWARNING[m]   * src/test/java/org/springframework/samples/petclinic/rest/controller/SpecialtyRestControllerTests.java
+[[1;33mWARNING[m] This may lead to missing/broken features in SonarQube
+[[1;34mINFO[m] CPD Executor 35 files had no CPD blocks
+[[1;34mINFO[m] CPD Executor Calculating CPD for 48 files
+[[1;34mINFO[m] CPD Executor CPD calculation finished (done) | time=13ms
+[[1;34mINFO[m] SCM revision ID 'a579a0697847b0e03c9e65fee5a5d4bbb6f5e6cd'
+[[1;34mINFO[m] Analysis report generated in 128ms, dir size=821.3 kB
+[[1;34mINFO[m] Analysis report compressed in 127ms, zip size=339.9 kB
+[[1;34mINFO[m] Analysis report uploaded in 122ms
+[[1;34mINFO[m] ANALYSIS SUCCESSFUL, you can find the results at: http://localhost:9000/dashboard?id=petclinic-backend
+[[1;34mINFO[m] Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+[[1;34mINFO[m] More about the report processing at http://localhost:9000/api/ce/task?id=bcadb4cb-94a4-4425-ba28-0e5bef027112
+[[1;34mINFO[m] Analysis total time: 8.913 s
+[[1;34mINFO[m] SonarScanner Engine completed successfully
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  43.045 s
+[[1;34mINFO[m] Finished at: 2026-11-30T19:21:20+01:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

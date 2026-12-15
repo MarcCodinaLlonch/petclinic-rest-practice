@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>JdbcVisitRepositoryImpl.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">spring-petclinic-rest</a> &gt; <a href="index.source.html" class="el_package">org.springframework.samples.petclinic.repository.jdbc</a> &gt; <span class="el_source">JdbcVisitRepositoryImpl.java</span></div><h1>JdbcVisitRepositoryImpl.java</h1><pre class="source lang-java linenums">/*
+ * Copyright 2002-2017 the original author or authors.
+ *
+ * Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package org.springframework.samples.petclinic.repository.jdbc;
+
+import org.springframework.context.annotation.Profile;
+import org.springframework.dao.DataAccessException;
+import org.springframework.dao.EmptyResultDataAccessException;
+import org.springframework.jdbc.core.BeanPropertyRowMapper;
+import org.springframework.jdbc.core.RowMapper;
+import org.springframework.jdbc.core.namedparam.MapSqlParameterSource;
+import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
+import org.springframework.jdbc.core.simple.SimpleJdbcInsert;
+import org.springframework.orm.ObjectRetrievalFailureException;
+import org.springframework.samples.petclinic.model.Owner;
+import org.springframework.samples.petclinic.model.PetType;
+import org.springframework.samples.petclinic.model.Visit;
+import org.springframework.samples.petclinic.repository.VisitRepository;
+import org.springframework.stereotype.Repository;
+
+import javax.sql.DataSource;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.*;
+
+/**
+ * A simple JDBC-based implementation of the {@link VisitRepository} interface.
+ *
+ * @author Ken Krebs
+ * @author Juergen Hoeller
+ * @author Rob Harrop
+ * @author Sam Brannen
+ * @author Thomas Risberg
+ * @author Mark Fisher
+ * @author Michael Isvy
+ * @author Vitaliy Fedoriv
+ */
+@Repository
+@Profile(&quot;jdbc&quot;)
+public class JdbcVisitRepositoryImpl implements VisitRepository {
+
+    protected SimpleJdbcInsert insertVisit;
+    private NamedParameterJdbcTemplate namedParameterJdbcTemplate;
+
+<span class="fc" id="L57">    public JdbcVisitRepositoryImpl(DataSource dataSource) {</span>
+<span class="fc" id="L58">        this.namedParameterJdbcTemplate = new NamedParameterJdbcTemplate(dataSource);</span>
+
+<span class="fc" id="L60">        this.insertVisit = new SimpleJdbcInsert(dataSource)</span>
+<span class="fc" id="L61">            .withTableName(&quot;visits&quot;)</span>
+<span class="fc" id="L62">            .usingGeneratedKeyColumns(&quot;id&quot;);</span>
+<span class="fc" id="L63">    }</span>
+
+
+    /**
+     * Creates a {@link MapSqlParameterSource} based on data values from the supplied {@link Visit} instance.
+     */
+    protected MapSqlParameterSource createVisitParameterSource(Visit visit) {
+<span class="nc" id="L70">        return new MapSqlParameterSource()</span>
+<span class="nc" id="L71">            .addValue(&quot;id&quot;, visit.getId())</span>
+<span class="nc" id="L72">            .addValue(&quot;visit_date&quot;, visit.getDate())</span>
+<span class="nc" id="L73">            .addValue(&quot;description&quot;, visit.getDescription())</span>
+<span class="nc" id="L74">            .addValue(&quot;pet_id&quot;, visit.getPet().getId());</span>
+    }
+
+    @Override
+    public List&lt;Visit&gt; findByPetId(Integer petId) {
+<span class="nc" id="L79">        Map&lt;String, Object&gt; params = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L80">        params.put(&quot;id&quot;, petId);</span>
+<span class="nc" id="L81">        JdbcPet pet = this.namedParameterJdbcTemplate.queryForObject(</span>
+            &quot;SELECT id as pets_id, name, birth_date, type_id, owner_id FROM pets WHERE id=:id&quot;,
+            params,
+            new JdbcPetRowMapper());
+
+<span class="nc" id="L86">        List&lt;Visit&gt; visits = this.namedParameterJdbcTemplate.query(</span>
+            &quot;SELECT id as visit_id, visit_date, description FROM visits WHERE pet_id=:id&quot;,
+            params, new JdbcVisitRowMapper());
+
+<span class="nc bnc" id="L90" title="All 2 branches missed.">        for (Visit visit : visits) {</span>
+<span class="nc" id="L91">            visit.setPet(pet);</span>
+<span class="nc" id="L92">        }</span>
+
+<span class="nc" id="L94">        return visits;</span>
+    }
+
+    @Override
+    public Visit findById(int id) throws DataAccessException {
+        Visit visit;
+        try {
+<span class="nc" id="L101">            Map&lt;String, Object&gt; params = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L102">            params.put(&quot;id&quot;, id);</span>
+<span class="nc" id="L103">            visit = this.namedParameterJdbcTemplate.queryForObject(</span>
+                &quot;SELECT id as visit_id, visits.pet_id as pets_id, visit_date, description FROM visits WHERE id= :id&quot;,
+                params,
+                new JdbcVisitRowMapperExt());
+<span class="nc" id="L107">        } catch (EmptyResultDataAccessException ex) {</span>
+<span class="nc" id="L108">            throw new ObjectRetrievalFailureException(Visit.class, id);</span>
+<span class="nc" id="L109">        }</span>
+<span class="nc" id="L110">        return visit;</span>
+    }
+
+    @Override
+    public Collection&lt;Visit&gt; findAll() throws DataAccessException {
+<span class="nc" id="L115">        Map&lt;String, Object&gt; params = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L116">        return this.namedParameterJdbcTemplate.query(</span>
+            &quot;SELECT id as visit_id, pets.id as pets_id, visit_date, description FROM visits LEFT JOIN pets ON visits.pet_id = pets.id&quot;,
+            params, new JdbcVisitRowMapperExt());
+    }
+
+    @Override
+    public void save(Visit visit) throws DataAccessException {
+<span class="nc bnc" id="L123" title="All 2 branches missed.">        if (visit.isNew()) {</span>
+<span class="nc" id="L124">            Number newKey = this.insertVisit.executeAndReturnKey(createVisitParameterSource(visit));</span>
+<span class="nc" id="L125">            visit.setId(newKey.intValue());</span>
+<span class="nc" id="L126">        } else {</span>
+<span class="nc" id="L127">            this.namedParameterJdbcTemplate.update(</span>
+                &quot;UPDATE visits SET visit_date=:visit_date, description=:description, pet_id=:pet_id WHERE id=:id &quot;,
+<span class="nc" id="L129">                createVisitParameterSource(visit));</span>
+        }
+<span class="nc" id="L131">    }</span>
+
+    @Override
+    public void delete(Visit visit) throws DataAccessException {
+<span class="nc" id="L135">        Map&lt;String, Object&gt; params = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L136">        params.put(&quot;id&quot;, visit.getId());</span>
+<span class="nc" id="L137">        this.namedParameterJdbcTemplate.update(&quot;DELETE FROM visits WHERE id=:id&quot;, params);</span>
+<span class="nc" id="L138">    }</span>
+
+<span class="nc" id="L140">    protected class JdbcVisitRowMapperExt implements RowMapper&lt;Visit&gt; {</span>
+
+        @Override
+        public Visit mapRow(ResultSet rs, int rowNum) throws SQLException {
+<span class="nc" id="L144">            Visit visit = new Visit();</span>
+<span class="nc" id="L145">            JdbcPet pet = new JdbcPet();</span>
+<span class="nc" id="L146">            PetType petType = new PetType();</span>
+<span class="nc" id="L147">            Owner owner = new Owner();</span>
+<span class="nc" id="L148">            visit.setId(rs.getInt(&quot;visit_id&quot;));</span>
+<span class="nc" id="L149">            Date visitDate = rs.getDate(&quot;visit_date&quot;);</span>
+<span class="nc" id="L150">            visit.setDate(new java.sql.Date(visitDate.getTime()).toLocalDate());</span>
+<span class="nc" id="L151">            visit.setDescription(rs.getString(&quot;description&quot;));</span>
+<span class="nc" id="L152">            Map&lt;String, Object&gt; params = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L153">            params.put(&quot;id&quot;, rs.getInt(&quot;pets_id&quot;));</span>
+<span class="nc" id="L154">            pet = JdbcVisitRepositoryImpl.this.namedParameterJdbcTemplate.queryForObject(</span>
+                &quot;SELECT pets.id as pets_id, name, birth_date, type_id, owner_id FROM pets WHERE pets.id=:id&quot;,
+                params,
+                new JdbcPetRowMapper());
+<span class="nc" id="L158">            params.put(&quot;type_id&quot;, pet.getTypeId());</span>
+<span class="nc" id="L159">            petType = JdbcVisitRepositoryImpl.this.namedParameterJdbcTemplate.queryForObject(</span>
+                &quot;SELECT id, name FROM types WHERE id= :type_id&quot;,
+                params,
+<span class="nc" id="L162">                BeanPropertyRowMapper.newInstance(PetType.class));</span>
+<span class="nc" id="L163">            pet.setType(petType);</span>
+<span class="nc" id="L164">            params.put(&quot;owner_id&quot;, pet.getOwnerId());</span>
+<span class="nc" id="L165">            owner = JdbcVisitRepositoryImpl.this.namedParameterJdbcTemplate.queryForObject(</span>
+                &quot;SELECT id, first_name, last_name, address, city, telephone FROM owners WHERE id= :owner_id&quot;,
+                params,
+<span class="nc" id="L168">                BeanPropertyRowMapper.newInstance(Owner.class));</span>
+<span class="nc" id="L169">            pet.setOwner(owner);</span>
+<span class="nc" id="L170">            visit.setPet(pet);</span>
+<span class="nc" id="L171">            return visit;</span>
+        }
+    }
+
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.13.202504020838</span></div></body></html>
