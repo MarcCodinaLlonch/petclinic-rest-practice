@@ -1,0 +1,272 @@
+{
+  "projecte": "petclinic-backend",
+  "data": "2026-12-15",
+  "font": "SonarQube 26.8 (mode MQR) · GET /api/issues/search?components=petclinic-backend&issueStatuses=OPEN,CONFIRMED",
+  "nota": "Un issue pot tenir impacte en més d'una qualitat (p. ex. java:S2077 compta a SECURITY i a MAINTAINABILITY); per això la suma per tipus supera el total.",
+  "total_oberts": 58,
+  "per_tipus": {
+    "SECURITY": {
+      "total": 19,
+      "per_regla": [
+        {
+          "regla": "java:S2077",
+          "oberts": 17,
+          "exemple_missatge": "Make sure using a dynamically formatted SQL query is safe here."
+        },
+        {
+          "regla": "java:S3752",
+          "oberts": 1,
+          "exemple_missatge": "Explicitly specify the HTTP methods this endpoint accepts."
+        },
+        {
+          "regla": "java:S4507",
+          "oberts": 1,
+          "exemple_missatge": "Make sure this debug feature is deactivated before delivering the code in production."
+        }
+      ],
+      "detall": [
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaPetRepositoryImpl.java",
+          "linia": 77,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaPetTypeRepositoryImpl.java",
+          "linia": 80,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataPetRepositoryImpl.java",
+          "linia": 39,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataPetTypeRepositoryImpl.java",
+          "linia": 45,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaPetTypeRepositoryImpl.java",
+          "linia": 84,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaPetTypeRepositoryImpl.java",
+          "linia": 86,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataPetTypeRepositoryImpl.java",
+          "linia": 49,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataPetTypeRepositoryImpl.java",
+          "linia": 51,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S3752",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/rest/controller/RootRestController.java",
+          "linia": 41,
+          "severitat": "LOW"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaPetRepositoryImpl.java",
+          "linia": 78,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S4507",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/rest/controller/BindingErrorsResponse.java",
+          "linia": 89,
+          "severitat": "LOW"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaPetTypeRepositoryImpl.java",
+          "linia": 88,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaSpecialtyRepositoryImpl.java",
+          "linia": 76,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/jpa/JpaSpecialtyRepositoryImpl.java",
+          "linia": 77,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataPetTypeRepositoryImpl.java",
+          "linia": 53,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataSpecialtyRepositoryImpl.java",
+          "linia": 40,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataSpecialtyRepositoryImpl.java",
+          "linia": 41,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataPetRepositoryImpl.java",
+          "linia": 40,
+          "severitat": "MEDIUM"
+        },
+        {
+          "regla": "java:S2077",
+          "fitxer": "src/main/java/org/springframework/samples/petclinic/repository/springdatajpa/SpringDataVisitRepositoryImpl.java",
+          "linia": 40,
+          "severitat": "MEDIUM"
+        }
+      ]
+    },
+    "RELIABILITY": {
+      "total": 5,
+      "per_regla": [
+        {
+          "regla": "java:S6813",
+          "oberts": 2,
+          "exemple_missatge": "Remove this field injection and use constructor injection instead."
+        },
+        {
+          "regla": "java:S2259",
+          "oberts": 2,
+          "exemple_missatge": "A \"NullPointerException\" could be thrown; \"vet\" is nullable here."
+        },
+        {
+          "regla": "java:S8688",
+          "oberts": 1,
+          "exemple_missatge": "Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method."
+        }
+      ]
+    },
+    "MAINTAINABILITY": {
+      "total": 54,
+      "per_regla": [
+        {
+          "regla": "java:S2077",
+          "oberts": 17,
+          "exemple_missatge": "Make sure using a dynamically formatted SQL query is safe here."
+        },
+        {
+          "regla": "java:S117",
+          "oberts": 10,
+          "exemple_missatge": "Rename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'."
+        },
+        {
+          "regla": "java:S1854",
+          "oberts": 6,
+          "exemple_missatge": "Remove this useless assignment to local variable \"visits\"."
+        },
+        {
+          "regla": "java:S116",
+          "oberts": 3,
+          "exemple_missatge": "Rename this field \"ADMIN\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'."
+        },
+        {
+          "regla": "java:S1170",
+          "oberts": 3,
+          "exemple_missatge": "Make this final field static too."
+        },
+        {
+          "regla": "java:S5838",
+          "oberts": 3,
+          "exemple_missatge": "Use assertThat(actual).hasToString(expectedString) instead."
+        },
+        {
+          "regla": "java:S1611",
+          "oberts": 2,
+          "exemple_missatge": "Remove the parentheses around the \"authz\" parameter"
+        },
+        {
+          "regla": "java:S6813",
+          "oberts": 2,
+          "exemple_missatge": "Remove this field injection and use constructor injection instead."
+        },
+        {
+          "regla": "java:S6353",
+          "oberts": 1,
+          "exemple_missatge": "Use concise character class syntax '\\\\d' instead of '[0-9]'."
+        },
+        {
+          "regla": "java:S6809",
+          "oberts": 1,
+          "exemple_missatge": "Call transactional methods via an injected dependency instead of directly via 'this'."
+        },
+        {
+          "regla": "java:S8688",
+          "oberts": 1,
+          "exemple_missatge": "Explicitly specify the time zone by passing a ZoneId or a Clock to the .now() method."
+        },
+        {
+          "regla": "java:S2143",
+          "oberts": 1,
+          "exemple_missatge": "Use the \"java.time\" API for date and time."
+        },
+        {
+          "regla": "java:S1940",
+          "oberts": 1,
+          "exemple_missatge": "Use the opposite operator (\"!=\") instead."
+        },
+        {
+          "regla": "java:S1135",
+          "oberts": 1,
+          "exemple_missatge": "Complete the task associated to this TODO comment."
+        },
+        {
+          "regla": "java:S1068",
+          "oberts": 1,
+          "exemple_missatge": "Remove this unused \"visitRepository\" private field."
+        },
+        {
+          "regla": "java:S1118",
+          "oberts": 1,
+          "exemple_missatge": "Add a private constructor to hide the implicit public one."
+        }
+      ]
+    }
+  },
+  "resolts_fals_positiu_o_acceptats": [
+    {
+      "estat": "FALSE_POSITIVE",
+      "regla": "java:S5122",
+      "nombre": 8
+    },
+    {
+      "estat": "ACCEPTED",
+      "regla": "java:S8975",
+      "nombre": 7
+    },
+    {
+      "estat": "FALSE_POSITIVE",
+      "regla": "java:S4502",
+      "nombre": 2
+    },
+    {
+      "estat": "FALSE_POSITIVE",
+      "regla": "java:S5344",
+      "nombre": 1
+    }
+  ]
+}

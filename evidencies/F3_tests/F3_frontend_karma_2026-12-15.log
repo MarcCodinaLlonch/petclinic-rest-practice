@@ -1,0 +1,21 @@
+# F3 - Tests unitaris del frontend amb cobertura (Karma, Chrome headless)
+Data: 2026-12-15
+Repositori: https://github.com/MarcCodinaLlonch/spring-petclinic-angular (branca master)
+Commit: 63fed96fb036e221afb5a0cc4f9e14ee08bb020d
+Entorn: clon net del repositori; npm ci --legacy-peer-deps
+Comanda: npx ng test --no-watch --no-progress --browsers=ChromeHeadlessCI --code-coverage
+Versions: Node v24.24.0 · Angular CLI 16.2.0 · Angular 16.2.1 · Google Chrome 159.0.8154.58
+
+## Resultat dels tests (sortida de Karma)
+Chrome Headless 159.0.0.0 (Linux x86_64): Executed 43 of 43 SUCCESS (0.03 secs / 0.479 secs)
+TOTAL: 43 SUCCESS
+Codi de sortida: 0
+
+## Cobertura (coverage/lcov.info i coverage/index.html)
+Línies:     201/424  47,4 %
+Funcions:   78/219  35,6 %
+Branques:   2/22  9,1 %
+Sentències: 233/467  49,89 %
+
+Nota: SonarQube (anàlisi del 15/12) mostra 44,8 % de cobertura global i 46,6 % de línies; la diferència
+amb el 47,4 % local és que l'escàner no va poder resoldre 2 rutes de l'lcov.info.
