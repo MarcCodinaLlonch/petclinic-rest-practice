@@ -1,0 +1,1029 @@
+Started by GitHub push by MarcCodinaLlonch
+Obtained Jenkinsfile from git https://github.com/MarcCodinaLlonch/petclinic-rest-practice.git
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Still waiting to schedule task
+Esperando por un ejecutor
+Running on Jenkins  in /var/lib/jenkins/workspace/petclinic-qe@2
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Declarative: Checkout SCM)
+[Pipeline] checkout
+The recommended git tool is: git
+No credentials specified
+ > git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/petclinic-qe@2/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url https://github.com/MarcCodinaLlonch/petclinic-rest-practice.git # timeout=10
+Fetching upstream changes from https://github.com/MarcCodinaLlonch/petclinic-rest-practice.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > git fetch --tags --force --progress -- https://github.com/MarcCodinaLlonch/petclinic-rest-practice.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 4b7f5764cfcad44bc49b74e54ea2167cff6b3ff4 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 4b7f5764cfcad44bc49b74e54ea2167cff6b3ff4 # timeout=10
+Commit message: "test(newman): add strict negative case GET /owners/999999 expects 404"
+ > git rev-list --no-walk 4b7f5764cfcad44bc49b74e54ea2167cff6b3ff4 # timeout=10
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] timestamps
+[Pipeline] {
+[Pipeline] timeout
+[2026-12-15T14:20:30.529Z] Timeout set to expire in 30 Min
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Checkout)
+[Pipeline] checkout
+[2026-12-15T14:20:30.769Z] The recommended git tool is: git
+[2026-12-15T14:20:30.769Z] No credentials specified
+[2026-12-15T14:20:30.771Z]  > git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/petclinic-qe@2/.git # timeout=10
+[2026-12-15T14:20:30.780Z] Fetching changes from the remote Git repository
+[2026-12-15T14:20:30.783Z]  > git config remote.origin.url https://github.com/MarcCodinaLlonch/petclinic-rest-practice.git # timeout=10
+[2026-12-15T14:20:30.792Z] Fetching upstream changes from https://github.com/MarcCodinaLlonch/petclinic-rest-practice.git
+[2026-12-15T14:20:30.792Z]  > git --version # timeout=10
+[2026-12-15T14:20:30.800Z]  > git --version # 'git version 2.53.0'
+[2026-12-15T14:20:30.801Z]  > git fetch --tags --force --progress -- https://github.com/MarcCodinaLlonch/petclinic-rest-practice.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-12-15T14:20:31.279Z]  > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+[2026-12-15T14:20:31.288Z] Checking out Revision 4b7f5764cfcad44bc49b74e54ea2167cff6b3ff4 (refs/remotes/origin/main)
+[2026-12-15T14:20:31.288Z]  > git config core.sparsecheckout # timeout=10
+[2026-12-15T14:20:31.296Z]  > git checkout -f 4b7f5764cfcad44bc49b74e54ea2167cff6b3ff4 # timeout=10
+[2026-12-15T14:20:31.314Z] Commit message: "test(newman): add strict negative case GET /owners/999999 expects 404"
+[Pipeline] dir
+[2026-12-15T14:20:31.373Z] Running in /var/lib/jenkins/workspace/petclinic-qe@2/frontend
+[Pipeline] {
+[Pipeline] git
+[2026-12-15T14:20:31.477Z] The recommended git tool is: NONE
+[2026-12-15T14:20:31.477Z] No credentials specified
+[2026-12-15T14:20:31.478Z]  > git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/petclinic-qe@2/frontend/.git # timeout=10
+[2026-12-15T14:20:31.485Z] Fetching changes from the remote Git repository
+[2026-12-15T14:20:31.494Z]  > git config remote.origin.url https://github.com/MarcCodinaLlonch/spring-petclinic-angular.git # timeout=10
+[2026-12-15T14:20:31.502Z] Fetching upstream changes from https://github.com/MarcCodinaLlonch/spring-petclinic-angular.git
+[2026-12-15T14:20:31.502Z]  > git --version # timeout=10
+[2026-12-15T14:20:31.508Z]  > git --version # 'git version 2.53.0'
+[2026-12-15T14:20:31.508Z]  > git fetch --tags --force --progress -- https://github.com/MarcCodinaLlonch/spring-petclinic-angular.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-12-15T14:20:32.235Z]  > git rev-parse refs/remotes/origin/master^{commit} # timeout=10
+[2026-12-15T14:20:32.241Z] Checking out Revision 63fed96fb036e221afb5a0cc4f9e14ee08bb020d (refs/remotes/origin/master)
+[2026-12-15T14:20:32.241Z]  > git config core.sparsecheckout # timeout=10
+[2026-12-15T14:20:32.247Z]  > git checkout -f 63fed96fb036e221afb5a0cc4f9e14ee08bb020d # timeout=10
+[2026-12-15T14:20:32.394Z]  > git branch -a -v --no-abbrev # timeout=10
+[2026-12-15T14:20:32.402Z]  > git branch -D master # timeout=10
+[2026-12-15T14:20:32.409Z]  > git checkout -b master 63fed96fb036e221afb5a0cc4f9e14ee08bb020d # timeout=10
+[2026-12-15T14:20:32.423Z] Commit message: "docs: note headless test command with coverage"
+[2026-12-15T14:20:32.424Z]  > git rev-list --no-walk e0a6bdb90aea268f4dba4b653ed63f1f89083a9d # timeout=10
+[Pipeline] }
+[Pipeline] // dir
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Build + Unit Tests + JaCoCo)
+[Pipeline] sh
+[2026-12-15T14:20:33.000Z] + mvn -B clean verify
+[2026-12-15T14:20:34.863Z] [INFO] Scanning for projects...
+[2026-12-15T14:20:35.418Z] [INFO] 
+[2026-12-15T14:20:35.418Z] [INFO] ---------< org.springframework.samples:spring-petclinic-rest >----------
+[2026-12-15T14:20:35.418Z] [INFO] Building spring-petclinic-rest 3.4.3
+[2026-12-15T14:20:35.418Z] [INFO]   from pom.xml
+[2026-12-15T14:20:35.418Z] [INFO] --------------------------------[ jar ]---------------------------------
+[2026-12-15T14:20:36.770Z] [INFO] 
+[2026-12-15T14:20:36.770Z] [INFO] --- clean:3.4.1:clean (default-clean) @ spring-petclinic-rest ---
+[2026-12-15T14:20:36.770Z] [INFO] Deleting /var/lib/jenkins/workspace/petclinic-qe@2/target
+[2026-12-15T14:20:36.770Z] [INFO] 
+[2026-12-15T14:20:36.770Z] [INFO] --- enforcer:3.5.0:enforce (enforce-java) @ spring-petclinic-rest ---
+[2026-12-15T14:20:37.021Z] [INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[2026-12-15T14:20:37.021Z] [INFO] 
+[2026-12-15T14:20:37.021Z] [INFO] --- enforcer:3.5.0:enforce (enforce-maven) @ spring-petclinic-rest ---
+[2026-12-15T14:20:37.021Z] [INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[2026-12-15T14:20:37.021Z] [INFO] 
+[2026-12-15T14:20:37.021Z] [INFO] --- jacoco:0.8.13:prepare-agent (prepare-agent) @ spring-petclinic-rest ---
+[2026-12-15T14:20:37.272Z] [INFO] argLine set to -javaagent:/var/lib/jenkins/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/var/lib/jenkins/workspace/petclinic-qe@2/target/jacoco.exec,excludes=**/org/springframework/samples/petclinic/rest/dto/**:**/org/springframework/samples/petclinic/rest/api/**
+[2026-12-15T14:20:37.272Z] [INFO] 
+[2026-12-15T14:20:37.272Z] [INFO] --- openapi-generator:7.14.0:generate (default) @ spring-petclinic-rest ---
+[2026-12-15T14:20:39.761Z] [INFO] Generating with dryRun=false
+[2026-12-15T14:20:39.761Z] [INFO] Output directory (/var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi) does not exist, or is inaccessible. No file (.openapi-generator-ignore) will be evaluated.
+[2026-12-15T14:20:39.761Z] [INFO] OpenAPI Generator: spring (server)
+[2026-12-15T14:20:39.761Z] [INFO] Generator 'spring' is considered stable.
+[2026-12-15T14:20:39.761Z] [INFO] ----------------------------------
+[2026-12-15T14:20:39.761Z] [INFO] Environment variable JAVA_POST_PROCESS_FILE not defined so the Java code may not be properly formatted. To define it, try 'export JAVA_POST_PROCESS_FILE="/usr/local/bin/clang-format -i"' (Linux/Mac)
+[2026-12-15T14:20:39.761Z] [INFO] NOTE: To enable file post-processing, 'enablePostProcessFile' must be set to `true` (--enable-post-process-file for CLI).
+[2026-12-15T14:20:39.761Z] [INFO] Invoker Package Name, originally not set, is now derived from api package name: org.springframework.samples.petclinic.rest
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation failingRequest
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation listOwners
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation addOwner
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation getOwner
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation updateOwner
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation deleteOwner
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation addPetToOwner
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation getOwnersPet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation updateOwnersPet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation addVisitToOwner
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation listPetTypes
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation addPetType
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation getPetType
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation updatePetType
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation deletePetType
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation listPets
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation getPet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation updatePet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation deletePet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation listVisits
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation addVisit
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation getVisit
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation updateVisit
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation deleteVisit
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation listSpecialties
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation addSpecialty
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation getSpecialty
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation updateSpecialty
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation deleteSpecialty
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation listVets
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation addVet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation getVet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation updateVet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation deleteVet
+[2026-12-15T14:20:40.012Z] [INFO] Processing operation addUser
+[2026-12-15T14:20:40.564Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerDto.java
+[2026-12-15T14:20:40.564Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerFieldsDto.java
+[2026-12-15T14:20:40.564Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetDto.java
+[2026-12-15T14:20:40.564Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetFieldsDto.java
+[2026-12-15T14:20:40.564Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeDto.java
+[2026-12-15T14:20:40.564Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeFieldsDto.java
+[2026-12-15T14:20:40.815Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ProblemDetailDto.java
+[2026-12-15T14:20:40.815Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/RoleDto.java
+[2026-12-15T14:20:40.815Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/SpecialtyDto.java
+[2026-12-15T14:20:40.815Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/UserDto.java
+[2026-12-15T14:20:40.815Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ValidationMessageDto.java
+[2026-12-15T14:20:40.815Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetDto.java
+[2026-12-15T14:20:40.815Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetFieldsDto.java
+[2026-12-15T14:20:40.815Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitDto.java
+[2026-12-15T14:20:41.066Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitFieldsDto.java
+[2026-12-15T14:20:41.067Z] [WARNING] No application/json content media type found in response. Response examples can currently only be generated for application/json media type.
+[2026-12-15T14:20:41.318Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OopsApi.java
+[2026-12-15T14:20:41.318Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OwnersApi.java
+[2026-12-15T14:20:41.318Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PetsApi.java
+[2026-12-15T14:20:41.318Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PettypesApi.java
+[2026-12-15T14:20:41.318Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/SpecialtiesApi.java
+[2026-12-15T14:20:41.318Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/UsersApi.java
+[2026-12-15T14:20:41.318Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VetsApi.java
+[2026-12-15T14:20:41.572Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VisitsApi.java
+[2026-12-15T14:20:41.572Z] [INFO] Skipping generation of Webhooks.
+[2026-12-15T14:20:41.823Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/pom.xml
+[2026-12-15T14:20:41.823Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/README.md
+[2026-12-15T14:20:41.823Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/ApiUtil.java
+[2026-12-15T14:20:41.823Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/.openapi-generator-ignore
+[2026-12-15T14:20:41.823Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/.openapi-generator/VERSION
+[2026-12-15T14:20:41.823Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/.openapi-generator/FILES
+[2026-12-15T14:20:41.823Z] ############################################################################################
+[2026-12-15T14:20:41.823Z] # Thanks for using OpenAPI Generator.                                                      #
+[2026-12-15T14:20:41.823Z] # We appreciate your support! Please consider donation to help us maintain this project.   #
+[2026-12-15T14:20:41.823Z] # https://opencollective.com/openapi_generator/donate                                      #
+[2026-12-15T14:20:41.823Z] ############################################################################################
+[2026-12-15T14:20:41.823Z] [INFO] 
+[2026-12-15T14:20:41.823Z] [INFO] --- build-helper:3.6.1:add-source (add-source) @ spring-petclinic-rest ---
+[2026-12-15T14:20:42.074Z] [INFO] Source directory: /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java added.
+[2026-12-15T14:20:42.074Z] [INFO] 
+[2026-12-15T14:20:42.074Z] [INFO] --- spring-boot:3.5.4:build-info (default) @ spring-petclinic-rest ---
+[2026-12-15T14:20:42.074Z] [INFO] 
+[2026-12-15T14:20:42.074Z] [INFO] --- resources:3.3.1:resources (default-resources) @ spring-petclinic-rest ---
+[2026-12-15T14:20:42.325Z] [INFO] Copying 5 resources from src/main/resources to target/classes
+[2026-12-15T14:20:42.325Z] [INFO] Copying 15 resources from src/main/resources to target/classes
+[2026-12-15T14:20:42.325Z] [INFO] 
+[2026-12-15T14:20:42.325Z] [INFO] --- compiler:3.14.0:compile (default-compile) @ spring-petclinic-rest ---
+[2026-12-15T14:20:42.325Z] [INFO] Recompiling the module because of changed source code.
+[2026-12-15T14:20:42.325Z] [INFO] Compiling 107 source files with javac [debug parameters release 17] to target/classes
+[2026-12-15T14:20:47.535Z] [INFO] 
+[2026-12-15T14:20:47.535Z] [INFO] --- resources:3.3.1:testResources (default-testResources) @ spring-petclinic-rest ---
+[2026-12-15T14:20:47.535Z] [INFO] Copying 1 resource from src/test/resources to target/test-classes
+[2026-12-15T14:20:47.535Z] [INFO] 
+[2026-12-15T14:20:47.535Z] [INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ spring-petclinic-rest ---
+[2026-12-15T14:20:47.535Z] [INFO] Recompiling the module because of changed dependency.
+[2026-12-15T14:20:47.535Z] [INFO] Compiling 22 source files with javac [debug parameters release 17] to target/test-classes
+[2026-12-15T14:20:48.881Z] [INFO] Annotation processing is enabled because one or more processors were found
+[2026-12-15T14:20:48.881Z]   on the class path. A future release of javac may disable annotation processing
+[2026-12-15T14:20:48.881Z]   unless at least one processor is specified by name (-processor), or a search
+[2026-12-15T14:20:48.881Z]   path is specified (--processor-path, --processor-module-path), or annotation
+[2026-12-15T14:20:48.881Z]   processing is enabled explicitly (-proc:only, -proc:full).
+[2026-12-15T14:20:48.881Z]   Use -Xlint:-options to suppress this message.
+[2026-12-15T14:20:48.881Z]   Use -proc:none to disable annotation processing.
+[2026-12-15T14:20:48.881Z] [INFO] 
+[2026-12-15T14:20:48.881Z] [INFO] --- surefire:3.5.3:test (default-test) @ spring-petclinic-rest ---
+[2026-12-15T14:20:49.132Z] [INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[2026-12-15T14:20:49.132Z] [INFO] 
+[2026-12-15T14:20:49.132Z] [INFO] -------------------------------------------------------
+[2026-12-15T14:20:49.132Z] [INFO]  T E S T S
+[2026-12-15T14:20:49.132Z] [INFO] -------------------------------------------------------
+[2026-12-15T14:20:50.996Z] [INFO] Running org.springframework.samples.petclinic.mapper.OwnerMapperTests
+[2026-12-15T14:20:51.907Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.mapper.OwnerMapperTests
+[2026-12-15T14:20:52.819Z] 
+[2026-12-15T14:20:52.819Z]   .   ____          _            __ _ _
+[2026-12-15T14:20:52.819Z]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[2026-12-15T14:20:52.819Z] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[2026-12-15T14:20:52.819Z]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[2026-12-15T14:20:52.819Z]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[2026-12-15T14:20:52.819Z]  =========|_|==============|___/=/_/_/_/
+[2026-12-15T14:20:52.819Z] 
+[2026-12-15T14:20:52.819Z]  :: Spring Boot ::                (v3.5.4)
+[2026-12-15T14:20:52.819Z] 
+[2026-12-15T14:20:52.819Z] INFO  Version - HV000001: Hibernate Validator 8.0.2.Final
+[2026-12-15T14:20:52.819Z] INFO  OwnerMapperTests - Starting OwnerMapperTests using Java 21.0.13.1 with PID 1154692 (started by jenkins in /var/lib/jenkins/workspace/petclinic-qe@2)
+[2026-12-15T14:20:52.819Z] DEBUG OwnerMapperTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+[2026-12-15T14:20:52.819Z] INFO  OwnerMapperTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+[2026-12-15T14:20:54.681Z] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-12-15T14:20:54.932Z] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 111 ms. Found 7 JPA repository interfaces.
+[2026-12-15T14:20:55.843Z] INFO  HikariDataSource - HikariPool-1 - Starting...
+[2026-12-15T14:20:56.094Z] INFO  PoolBase - HikariPool-1 - Driver does not support get/set network timeout for connections. (característica no soportada)
+[2026-12-15T14:20:56.094Z] INFO  HikariPool - HikariPool-1 - Added connection org.hsqldb.jdbc.JDBCConnection@5f966dee
+[2026-12-15T14:20:56.094Z] INFO  HikariDataSource - HikariPool-1 - Start completed.
+[2026-12-15T14:20:56.345Z] INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-12-15T14:20:56.345Z] INFO  Version - HHH000412: Hibernate ORM core version 6.6.22.Final
+[2026-12-15T14:20:56.345Z] INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+[2026-12-15T14:20:56.896Z] INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-12-15T14:20:57.147Z] INFO  pooling - HHH10001005: Database info:
+[2026-12-15T14:20:57.147Z] 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+[2026-12-15T14:20:57.147Z] 	Database driver: undefined/unknown
+[2026-12-15T14:20:57.147Z] 	Database version: 2.7.3
+[2026-12-15T14:20:57.147Z] 	Autocommit mode: undefined/unknown
+[2026-12-15T14:20:57.147Z] 	Isolation level: undefined/unknown
+[2026-12-15T14:20:57.147Z] 	Minimum pool size: undefined/unknown
+[2026-12-15T14:20:57.147Z] 	Maximum pool size: undefined/unknown
+[2026-12-15T14:20:58.490Z] INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-12-15T14:20:58.490Z] INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-12-15T14:20:58.490Z] Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+[2026-12-15T14:20:58.741Z] OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[2026-12-15T14:20:58.741Z] WARNING: A Java agent has been loaded dynamically (/var/lib/jenkins/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.6/byte-buddy-agent-1.17.6.jar)
+[2026-12-15T14:20:58.741Z] WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+[2026-12-15T14:20:58.741Z] WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+[2026-12-15T14:20:58.741Z] WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[2026-12-15T14:20:59.291Z] INFO  QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-12-15T14:21:00.635Z] WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+[2026-12-15T14:21:01.546Z] INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[2026-12-15T14:21:01.546Z] WARN  UserDetailsServiceAutoConfiguration - 
+[2026-12-15T14:21:01.546Z] 
+[2026-12-15T14:21:01.546Z] Using generated security password: [REDACTAT]
+[2026-12-15T14:21:01.546Z] 
+[2026-12-15T14:21:01.546Z] This generated password is for development use only. Your security configuration must be updated before running your application in production.
+[2026-12-15T14:21:01.546Z] 
+[2026-12-15T14:21:01.797Z] INFO  OwnerMapperTests - Started OwnerMapperTests in 9.537 seconds (process running for 12.501)
+[2026-12-15T14:21:02.048Z] [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.05 s -- in org.springframework.samples.petclinic.mapper.OwnerMapperTests
+[2026-12-15T14:21:02.048Z] [INFO] Running org.springframework.samples.petclinic.mapper.VetAndSpecialtyMapperTests
+[2026-12-15T14:21:02.048Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.mapper.VetAndSpecialtyMapperTests
+[2026-12-15T14:21:02.048Z] [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 s -- in org.springframework.samples.petclinic.mapper.VetAndSpecialtyMapperTests
+[2026-12-15T14:21:02.048Z] [INFO] Running org.springframework.samples.petclinic.mapper.VisitPetTypeUserMapperTests
+[2026-12-15T14:21:02.048Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.mapper.VisitPetTypeUserMapperTests
+[2026-12-15T14:21:02.048Z] [INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.059 s -- in org.springframework.samples.petclinic.mapper.VisitPetTypeUserMapperTests
+[2026-12-15T14:21:02.048Z] [INFO] Running org.springframework.samples.petclinic.mapper.PetMapperTests
+[2026-12-15T14:21:02.048Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.mapper.PetMapperTests
+[2026-12-15T14:21:02.048Z] [INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.060 s -- in org.springframework.samples.petclinic.mapper.PetMapperTests
+[2026-12-15T14:21:02.048Z] [INFO] Running org.springframework.samples.petclinic.model.OwnerModelTests
+[2026-12-15T14:21:02.048Z] [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in org.springframework.samples.petclinic.model.OwnerModelTests
+[2026-12-15T14:21:02.048Z] [INFO] Running org.springframework.samples.petclinic.model.ValidatorTests
+[2026-12-15T14:21:02.048Z] [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.040 s -- in org.springframework.samples.petclinic.model.ValidatorTests
+[2026-12-15T14:21:02.048Z] [INFO] Running org.springframework.samples.petclinic.SpringConfigTests
+[2026-12-15T14:21:02.298Z] 
+[2026-12-15T14:21:02.298Z]   .   ____          _            __ _ _
+[2026-12-15T14:21:02.298Z]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[2026-12-15T14:21:02.298Z] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[2026-12-15T14:21:02.298Z]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[2026-12-15T14:21:02.298Z]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[2026-12-15T14:21:02.298Z]  =========|_|==============|___/=/_/_/_/
+[2026-12-15T14:21:02.298Z] 
+[2026-12-15T14:21:02.298Z]  :: Spring Boot ::                (v3.5.4)
+[2026-12-15T14:21:02.298Z] 
+[2026-12-15T14:21:02.298Z] INFO  SpringConfigTests - Starting SpringConfigTests using Java 21.0.13.1 with PID 1154692 (started by jenkins in /var/lib/jenkins/workspace/petclinic-qe@2)
+[2026-12-15T14:21:02.298Z] DEBUG SpringConfigTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+[2026-12-15T14:21:02.298Z] INFO  SpringConfigTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+[2026-12-15T14:21:02.549Z] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-12-15T14:21:02.549Z] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 23 ms. Found 7 JPA repository interfaces.
+[2026-12-15T14:21:02.549Z] INFO  HikariDataSource - HikariPool-2 - Starting...
+[2026-12-15T14:21:02.549Z] INFO  PoolBase - HikariPool-2 - Driver does not support get/set network timeout for connections. (característica no soportada)
+[2026-12-15T14:21:02.549Z] INFO  HikariPool - HikariPool-2 - Added connection org.hsqldb.jdbc.JDBCConnection@47815bf7
+[2026-12-15T14:21:02.549Z] INFO  HikariDataSource - HikariPool-2 - Start completed.
+[2026-12-15T14:21:02.549Z] INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-12-15T14:21:02.549Z] INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+[2026-12-15T14:21:02.549Z] INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-12-15T14:21:02.549Z] INFO  pooling - HHH10001005: Database info:
+[2026-12-15T14:21:02.549Z] 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+[2026-12-15T14:21:02.549Z] 	Database driver: undefined/unknown
+[2026-12-15T14:21:02.549Z] 	Database version: 2.7.3
+[2026-12-15T14:21:02.549Z] 	Autocommit mode: undefined/unknown
+[2026-12-15T14:21:02.549Z] 	Isolation level: undefined/unknown
+[2026-12-15T14:21:02.549Z] 	Minimum pool size: undefined/unknown
+[2026-12-15T14:21:02.549Z] 	Maximum pool size: undefined/unknown
+[2026-12-15T14:21:02.800Z] INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-12-15T14:21:02.800Z] INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-12-15T14:21:03.050Z] WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+[2026-12-15T14:21:03.050Z] INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[2026-12-15T14:21:03.050Z] WARN  UserDetailsServiceAutoConfiguration - 
+[2026-12-15T14:21:03.050Z] 
+[2026-12-15T14:21:03.050Z] Using generated security password: [REDACTAT]
+[2026-12-15T14:21:03.050Z] 
+[2026-12-15T14:21:03.050Z] This generated password is for development use only. Your security configuration must be updated before running your application in production.
+[2026-12-15T14:21:03.050Z] 
+[2026-12-15T14:21:03.050Z] INFO  SpringConfigTests - Started SpringConfigTests in 1.015 seconds (process running for 13.996)
+[2026-12-15T14:21:03.301Z] [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.026 s -- in org.springframework.samples.petclinic.SpringConfigTests
+[2026-12-15T14:21:03.301Z] [INFO] Running org.springframework.samples.petclinic.util.CallMonitoringAspectTests
+[2026-12-15T14:21:03.852Z] [INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.790 s -- in org.springframework.samples.petclinic.util.CallMonitoringAspectTests
+[2026-12-15T14:21:04.102Z] [INFO] Running org.springframework.samples.petclinic.service.UserServiceImplTests
+[2026-12-15T14:21:04.102Z] [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 s -- in org.springframework.samples.petclinic.service.UserServiceImplTests
+[2026-12-15T14:21:04.102Z] [INFO] Running org.springframework.samples.petclinic.service.clinicService.ClinicServiceSpringDataJpaTests
+[2026-12-15T14:21:04.353Z] INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceSpringDataJpaTests]: ClinicServiceSpringDataJpaTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-12-15T14:21:04.353Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceSpringDataJpaTests
+[2026-12-15T14:21:04.353Z] 
+[2026-12-15T14:21:04.353Z]   .   ____          _            __ _ _
+[2026-12-15T14:21:04.353Z]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[2026-12-15T14:21:04.353Z] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[2026-12-15T14:21:04.353Z]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[2026-12-15T14:21:04.353Z]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[2026-12-15T14:21:04.353Z]  =========|_|==============|___/=/_/_/_/
+[2026-12-15T14:21:04.353Z] 
+[2026-12-15T14:21:04.353Z]  :: Spring Boot ::                (v3.5.4)
+[2026-12-15T14:21:04.353Z] 
+[2026-12-15T14:21:04.353Z] INFO  ClinicServiceSpringDataJpaTests - Starting ClinicServiceSpringDataJpaTests using Java 21.0.13.1 with PID 1154692 (started by jenkins in /var/lib/jenkins/workspace/petclinic-qe@2)
+[2026-12-15T14:21:04.353Z] DEBUG ClinicServiceSpringDataJpaTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+[2026-12-15T14:21:04.353Z] INFO  ClinicServiceSpringDataJpaTests - The following 2 profiles are active: "spring-data-jpa", "hsqldb"
+[2026-12-15T14:21:04.904Z] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-12-15T14:21:04.904Z] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 44 ms. Found 7 JPA repository interfaces.
+[2026-12-15T14:21:05.155Z] INFO  HikariDataSource - HikariPool-3 - Starting...
+[2026-12-15T14:21:05.155Z] INFO  PoolBase - HikariPool-3 - Driver does not support get/set network timeout for connections. (característica no soportada)
+[2026-12-15T14:21:05.155Z] INFO  HikariPool - HikariPool-3 - Added connection org.hsqldb.jdbc.JDBCConnection@19a7fa94
+[2026-12-15T14:21:05.155Z] INFO  HikariDataSource - HikariPool-3 - Start completed.
+[2026-12-15T14:21:05.155Z] INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-12-15T14:21:05.155Z] INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+[2026-12-15T14:21:05.155Z] INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-12-15T14:21:05.155Z] INFO  pooling - HHH10001005: Database info:
+[2026-12-15T14:21:05.155Z] 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+[2026-12-15T14:21:05.155Z] 	Database driver: undefined/unknown
+[2026-12-15T14:21:05.155Z] 	Database version: 2.7.3
+[2026-12-15T14:21:05.155Z] 	Autocommit mode: undefined/unknown
+[2026-12-15T14:21:05.155Z] 	Isolation level: undefined/unknown
+[2026-12-15T14:21:05.155Z] 	Minimum pool size: undefined/unknown
+[2026-12-15T14:21:05.155Z] 	Maximum pool size: undefined/unknown
+[2026-12-15T14:21:05.406Z] INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-12-15T14:21:05.406Z] INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-12-15T14:21:05.656Z] WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+[2026-12-15T14:21:06.207Z] INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[2026-12-15T14:21:06.207Z] WARN  UserDetailsServiceAutoConfiguration - 
+[2026-12-15T14:21:06.207Z] 
+[2026-12-15T14:21:06.207Z] Using generated security password: [REDACTAT]
+[2026-12-15T14:21:06.207Z] 
+[2026-12-15T14:21:06.207Z] This generated password is for development use only. Your security configuration must be updated before running your application in production.
+[2026-12-15T14:21:06.207Z] 
+[2026-12-15T14:21:06.207Z] INFO  ClinicServiceSpringDataJpaTests - Started ClinicServiceSpringDataJpaTests in 1.941 seconds (process running for 16.954)
+[2026-12-15T14:21:07.552Z] [INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.270 s -- in org.springframework.samples.petclinic.service.clinicService.ClinicServiceSpringDataJpaTests
+[2026-12-15T14:21:07.552Z] [INFO] Running org.springframework.samples.petclinic.service.clinicService.ClinicServiceJdbcTests
+[2026-12-15T14:21:07.552Z] INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceJdbcTests]: ClinicServiceJdbcTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-12-15T14:21:07.552Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceJdbcTests
+[2026-12-15T14:21:07.552Z] 
+[2026-12-15T14:21:07.552Z]   .   ____          _            __ _ _
+[2026-12-15T14:21:07.552Z]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[2026-12-15T14:21:07.552Z] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[2026-12-15T14:21:07.552Z]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[2026-12-15T14:21:07.552Z]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[2026-12-15T14:21:07.552Z]  =========|_|==============|___/=/_/_/_/
+[2026-12-15T14:21:07.552Z] 
+[2026-12-15T14:21:07.552Z]  :: Spring Boot ::                (v3.5.4)
+[2026-12-15T14:21:07.552Z] 
+[2026-12-15T14:21:07.552Z] INFO  ClinicServiceJdbcTests - Starting ClinicServiceJdbcTests using Java 21.0.13.1 with PID 1154692 (started by jenkins in /var/lib/jenkins/workspace/petclinic-qe@2)
+[2026-12-15T14:21:07.552Z] DEBUG ClinicServiceJdbcTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+[2026-12-15T14:21:07.552Z] INFO  ClinicServiceJdbcTests - The following 2 profiles are active: "jdbc", "hsqldb"
+[2026-12-15T14:21:07.803Z] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-12-15T14:21:07.803Z] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
+[2026-12-15T14:21:07.803Z] INFO  HikariDataSource - HikariPool-4 - Starting...
+[2026-12-15T14:21:07.803Z] INFO  PoolBase - HikariPool-4 - Driver does not support get/set network timeout for connections. (característica no soportada)
+[2026-12-15T14:21:07.803Z] INFO  HikariPool - HikariPool-4 - Added connection org.hsqldb.jdbc.JDBCConnection@11ec6e88
+[2026-12-15T14:21:07.803Z] INFO  HikariDataSource - HikariPool-4 - Start completed.
+[2026-12-15T14:21:07.803Z] INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-12-15T14:21:07.803Z] INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+[2026-12-15T14:21:07.803Z] INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-12-15T14:21:07.803Z] INFO  pooling - HHH10001005: Database info:
+[2026-12-15T14:21:07.803Z] 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+[2026-12-15T14:21:07.803Z] 	Database driver: undefined/unknown
+[2026-12-15T14:21:07.803Z] 	Database version: 2.7.3
+[2026-12-15T14:21:07.803Z] 	Autocommit mode: undefined/unknown
+[2026-12-15T14:21:07.803Z] 	Isolation level: undefined/unknown
+[2026-12-15T14:21:07.803Z] 	Minimum pool size: undefined/unknown
+[2026-12-15T14:21:07.803Z] 	Maximum pool size: undefined/unknown
+[2026-12-15T14:21:08.054Z] INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-12-15T14:21:08.054Z] INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-12-15T14:21:08.304Z] WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+[2026-12-15T14:21:08.555Z] INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[2026-12-15T14:21:08.555Z] WARN  UserDetailsServiceAutoConfiguration - 
+[2026-12-15T14:21:08.555Z] 
+[2026-12-15T14:21:08.555Z] Using generated security password: [REDACTAT]
+[2026-12-15T14:21:08.555Z] 
+[2026-12-15T14:21:08.555Z] This generated password is for development use only. Your security configuration must be updated before running your application in production.
+[2026-12-15T14:21:08.555Z] 
+[2026-12-15T14:21:08.555Z] INFO  ClinicServiceJdbcTests - Started ClinicServiceJdbcTests in 1.209 seconds (process running for 19.442)
+[2026-12-15T14:21:09.106Z] [INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.682 s -- in org.springframework.samples.petclinic.service.clinicService.ClinicServiceJdbcTests
+[2026-12-15T14:21:09.106Z] [INFO] Running org.springframework.samples.petclinic.service.clinicService.ClinicServiceJpaTests
+[2026-12-15T14:21:09.106Z] INFO  AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.clinicService.ClinicServiceJpaTests]: ClinicServiceJpaTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-12-15T14:21:09.106Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.clinicService.ClinicServiceJpaTests
+[2026-12-15T14:21:09.106Z] 
+[2026-12-15T14:21:09.106Z]   .   ____          _            __ _ _
+[2026-12-15T14:21:09.106Z]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[2026-12-15T14:21:09.106Z] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[2026-12-15T14:21:09.106Z]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[2026-12-15T14:21:09.106Z]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[2026-12-15T14:21:09.106Z]  =========|_|==============|___/=/_/_/_/
+[2026-12-15T14:21:09.106Z] 
+[2026-12-15T14:21:09.106Z]  :: Spring Boot ::                (v3.5.4)
+[2026-12-15T14:21:09.106Z] 
+[2026-12-15T14:21:09.106Z] INFO  ClinicServiceJpaTests - Starting ClinicServiceJpaTests using Java 21.0.13.1 with PID 1154692 (started by jenkins in /var/lib/jenkins/workspace/petclinic-qe@2)
+[2026-12-15T14:21:09.106Z] DEBUG ClinicServiceJpaTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+[2026-12-15T14:21:09.106Z] INFO  ClinicServiceJpaTests - The following 2 profiles are active: "jpa", "hsqldb"
+[2026-12-15T14:21:09.357Z] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-12-15T14:21:09.357Z] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
+[2026-12-15T14:21:09.608Z] INFO  HikariDataSource - HikariPool-5 - Starting...
+[2026-12-15T14:21:09.608Z] INFO  PoolBase - HikariPool-5 - Driver does not support get/set network timeout for connections. (característica no soportada)
+[2026-12-15T14:21:09.608Z] INFO  HikariPool - HikariPool-5 - Added connection org.hsqldb.jdbc.JDBCConnection@4480de63
+[2026-12-15T14:21:09.608Z] INFO  HikariDataSource - HikariPool-5 - Start completed.
+[2026-12-15T14:21:09.608Z] INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-12-15T14:21:09.608Z] INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+[2026-12-15T14:21:09.608Z] INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-12-15T14:21:09.608Z] INFO  pooling - HHH10001005: Database info:
+[2026-12-15T14:21:09.608Z] 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+[2026-12-15T14:21:09.608Z] 	Database driver: undefined/unknown
+[2026-12-15T14:21:09.608Z] 	Database version: 2.7.3
+[2026-12-15T14:21:09.608Z] 	Autocommit mode: undefined/unknown
+[2026-12-15T14:21:09.608Z] 	Isolation level: undefined/unknown
+[2026-12-15T14:21:09.608Z] 	Minimum pool size: undefined/unknown
+[2026-12-15T14:21:09.608Z] 	Maximum pool size: undefined/unknown
+[2026-12-15T14:21:09.608Z] INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-12-15T14:21:09.608Z] INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-12-15T14:21:09.859Z] WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+[2026-12-15T14:21:10.109Z] INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[2026-12-15T14:21:10.110Z] WARN  UserDetailsServiceAutoConfiguration - 
+[2026-12-15T14:21:10.110Z] 
+[2026-12-15T14:21:10.110Z] Using generated security password: [REDACTAT]
+[2026-12-15T14:21:10.110Z] 
+[2026-12-15T14:21:10.110Z] This generated password is for development use only. Your security configuration must be updated before running your application in production.
+[2026-12-15T14:21:10.110Z] 
+[2026-12-15T14:21:10.110Z] INFO  ClinicServiceJpaTests - Started ClinicServiceJpaTests in 1.018 seconds (process running for 20.931)
+[2026-12-15T14:21:10.360Z] [INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.397 s -- in org.springframework.samples.petclinic.service.clinicService.ClinicServiceJpaTests
+[2026-12-15T14:21:10.611Z] [INFO] Running org.springframework.samples.petclinic.rest.controller.OwnerRestControllerTests
+[2026-12-15T14:21:10.611Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.OwnerRestControllerTests
+[2026-12-15T14:21:10.611Z] 
+[2026-12-15T14:21:10.611Z]   .   ____          _            __ _ _
+[2026-12-15T14:21:10.611Z]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[2026-12-15T14:21:10.611Z] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[2026-12-15T14:21:10.611Z]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[2026-12-15T14:21:10.611Z]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[2026-12-15T14:21:10.611Z]  =========|_|==============|___/=/_/_/_/
+[2026-12-15T14:21:10.611Z] 
+[2026-12-15T14:21:10.611Z]  :: Spring Boot ::                (v3.5.4)
+[2026-12-15T14:21:10.611Z] 
+[2026-12-15T14:21:10.611Z] INFO  OwnerRestControllerTests - Starting OwnerRestControllerTests using Java 21.0.13.1 with PID 1154692 (started by jenkins in /var/lib/jenkins/workspace/petclinic-qe@2)
+[2026-12-15T14:21:10.611Z] DEBUG OwnerRestControllerTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+[2026-12-15T14:21:10.611Z] INFO  OwnerRestControllerTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+[2026-12-15T14:21:10.862Z] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-12-15T14:21:10.862Z] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 7 JPA repository interfaces.
+[2026-12-15T14:21:11.112Z] INFO  HikariDataSource - HikariPool-6 - Starting...
+[2026-12-15T14:21:11.113Z] INFO  PoolBase - HikariPool-6 - Driver does not support get/set network timeout for connections. (característica no soportada)
+[2026-12-15T14:21:11.113Z] INFO  HikariPool - HikariPool-6 - Added connection org.hsqldb.jdbc.JDBCConnection@21135cfe
+[2026-12-15T14:21:11.113Z] INFO  HikariDataSource - HikariPool-6 - Start completed.
+[2026-12-15T14:21:11.113Z] INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-12-15T14:21:11.113Z] INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+[2026-12-15T14:21:11.113Z] INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-12-15T14:21:11.113Z] INFO  pooling - HHH10001005: Database info:
+[2026-12-15T14:21:11.113Z] 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-6)']
+[2026-12-15T14:21:11.113Z] 	Database driver: undefined/unknown
+[2026-12-15T14:21:11.113Z] 	Database version: 2.7.3
+[2026-12-15T14:21:11.113Z] 	Autocommit mode: undefined/unknown
+[2026-12-15T14:21:11.113Z] 	Isolation level: undefined/unknown
+[2026-12-15T14:21:11.113Z] 	Minimum pool size: undefined/unknown
+[2026-12-15T14:21:11.113Z] 	Maximum pool size: undefined/unknown
+[2026-12-15T14:21:11.113Z] INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-12-15T14:21:11.113Z] INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-12-15T14:21:11.113Z] WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+[2026-12-15T14:21:11.664Z] INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[2026-12-15T14:21:11.664Z] WARN  UserDetailsServiceAutoConfiguration - 
+[2026-12-15T14:21:11.664Z] 
+[2026-12-15T14:21:11.664Z] Using generated security password: [REDACTAT]
+[2026-12-15T14:21:11.664Z] 
+[2026-12-15T14:21:11.664Z] This generated password is for development use only. Your security configuration must be updated before running your application in production.
+[2026-12-15T14:21:11.664Z] 
+[2026-12-15T14:21:11.664Z] INFO  OwnerRestControllerTests - Started OwnerRestControllerTests in 1.011 seconds (process running for 22.348)
+[2026-12-15T14:21:11.664Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:11.664Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:11.664Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:11.914Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:11.914Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:11.914Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:11.914Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:11.914Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:11.914Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.165Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.165Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] [INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.824 s -- in org.springframework.samples.petclinic.rest.controller.OwnerRestControllerTests
+[2026-12-15T14:21:12.416Z] [INFO] Running org.springframework.samples.petclinic.rest.controller.SpecialtyRestControllerTests
+[2026-12-15T14:21:12.416Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.SpecialtyRestControllerTests
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.416Z] [INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.143 s -- in org.springframework.samples.petclinic.rest.controller.SpecialtyRestControllerTests
+[2026-12-15T14:21:12.416Z] [INFO] Running org.springframework.samples.petclinic.rest.controller.VetRestControllerTests
+[2026-12-15T14:21:12.416Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.VetRestControllerTests
+[2026-12-15T14:21:12.416Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.416Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.667Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.667Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.667Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.667Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.667Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.667Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.667Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.917Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.917Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.917Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:12.917Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.917Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.917Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.917Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:12.917Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:12.918Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:12.918Z] [INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.393 s -- in org.springframework.samples.petclinic.rest.controller.VetRestControllerTests
+[2026-12-15T14:21:12.918Z] [INFO] Running org.springframework.samples.petclinic.rest.controller.UserRestControllerTests
+[2026-12-15T14:21:12.918Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.UserRestControllerTests
+[2026-12-15T14:21:12.918Z] 
+[2026-12-15T14:21:12.918Z]   .   ____          _            __ _ _
+[2026-12-15T14:21:12.918Z]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[2026-12-15T14:21:12.918Z] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[2026-12-15T14:21:12.918Z]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[2026-12-15T14:21:12.918Z]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[2026-12-15T14:21:12.918Z]  =========|_|==============|___/=/_/_/_/
+[2026-12-15T14:21:12.918Z] 
+[2026-12-15T14:21:12.918Z]  :: Spring Boot ::                (v3.5.4)
+[2026-12-15T14:21:12.918Z] 
+[2026-12-15T14:21:12.918Z] INFO  UserRestControllerTests - Starting UserRestControllerTests using Java 21.0.13.1 with PID 1154692 (started by jenkins in /var/lib/jenkins/workspace/petclinic-qe@2)
+[2026-12-15T14:21:12.918Z] DEBUG UserRestControllerTests - Running with Spring Boot v3.5.4, Spring v6.2.9
+[2026-12-15T14:21:12.918Z] INFO  UserRestControllerTests - The following 2 profiles are active: "hsqldb", "spring-data-jpa"
+[2026-12-15T14:21:13.168Z] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-12-15T14:21:13.168Z] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 7 JPA repository interfaces.
+[2026-12-15T14:21:13.168Z] INFO  HikariDataSource - HikariPool-7 - Starting...
+[2026-12-15T14:21:13.168Z] INFO  PoolBase - HikariPool-7 - Driver does not support get/set network timeout for connections. (característica no soportada)
+[2026-12-15T14:21:13.168Z] INFO  HikariPool - HikariPool-7 - Added connection org.hsqldb.jdbc.JDBCConnection@1ec09bf1
+[2026-12-15T14:21:13.168Z] INFO  HikariDataSource - HikariPool-7 - Start completed.
+[2026-12-15T14:21:13.168Z] INFO  LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-12-15T14:21:13.168Z] INFO  RegionFactoryInitiator - HHH000026: Second-level cache disabled
+[2026-12-15T14:21:13.168Z] INFO  SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-12-15T14:21:13.168Z] INFO  pooling - HHH10001005: Database info:
+[2026-12-15T14:21:13.168Z] 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-7)']
+[2026-12-15T14:21:13.168Z] 	Database driver: undefined/unknown
+[2026-12-15T14:21:13.168Z] 	Database version: 2.7.3
+[2026-12-15T14:21:13.168Z] 	Autocommit mode: undefined/unknown
+[2026-12-15T14:21:13.168Z] 	Isolation level: undefined/unknown
+[2026-12-15T14:21:13.168Z] 	Minimum pool size: undefined/unknown
+[2026-12-15T14:21:13.168Z] 	Maximum pool size: undefined/unknown
+[2026-12-15T14:21:13.419Z] INFO  JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-12-15T14:21:13.419Z] INFO  LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-12-15T14:21:13.419Z] WARN  InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+[2026-12-15T14:21:13.669Z] INFO  EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[2026-12-15T14:21:13.669Z] WARN  UserDetailsServiceAutoConfiguration - 
+[2026-12-15T14:21:13.669Z] 
+[2026-12-15T14:21:13.669Z] Using generated security password: [REDACTAT]
+[2026-12-15T14:21:13.669Z] 
+[2026-12-15T14:21:13.669Z] This generated password is for development use only. Your security configuration must be updated before running your application in production.
+[2026-12-15T14:21:13.669Z] 
+[2026-12-15T14:21:13.669Z] INFO  UserRestControllerTests - Started UserRestControllerTests in 0.791 seconds (process running for 24.476)
+[2026-12-15T14:21:13.670Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:13.670Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.670Z] [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.869 s -- in org.springframework.samples.petclinic.rest.controller.UserRestControllerTests
+[2026-12-15T14:21:13.670Z] [INFO] Running org.springframework.samples.petclinic.rest.controller.VisitRestControllerTests
+[2026-12-15T14:21:13.670Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.VisitRestControllerTests
+[2026-12-15T14:21:13.670Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.670Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.670Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.670Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:13.920Z] [INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.160 s -- in org.springframework.samples.petclinic.rest.controller.VisitRestControllerTests
+[2026-12-15T14:21:13.920Z] [INFO] Running org.springframework.samples.petclinic.rest.controller.BindingErrorsResponseTests
+[2026-12-15T14:21:13.920Z] [INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in org.springframework.samples.petclinic.rest.controller.BindingErrorsResponseTests
+[2026-12-15T14:21:13.920Z] [INFO] Running org.springframework.samples.petclinic.rest.controller.PetTypeRestControllerTests
+[2026-12-15T14:21:13.920Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.PetTypeRestControllerTests
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:13.920Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:13.920Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:14.171Z] [INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.149 s -- in org.springframework.samples.petclinic.rest.controller.PetTypeRestControllerTests
+[2026-12-15T14:21:14.171Z] [INFO] Running org.springframework.samples.petclinic.rest.controller.PetRestControllerTests
+[2026-12-15T14:21:14.171Z] INFO  SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.rest.controller.PetRestControllerTests
+[2026-12-15T14:21:14.171Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:14.171Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:14.171Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:14.171Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Completed initialization in 1 ms
+[2026-12-15T14:21:14.171Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:14.171Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:14.171Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:14.171Z] INFO  MockServletContext - Initializing Spring TestDispatcherServlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Initializing Servlet ''
+[2026-12-15T14:21:14.171Z] INFO  TestDispatcherServlet - Completed initialization in 0 ms
+[2026-12-15T14:21:14.171Z] [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.144 s -- in org.springframework.samples.petclinic.rest.controller.PetRestControllerTests
+[2026-12-15T14:21:14.421Z] [INFO] 
+[2026-12-15T14:21:14.422Z] [INFO] Results:
+[2026-12-15T14:21:14.422Z] [INFO] 
+[2026-12-15T14:21:14.422Z] [INFO] Tests run: 194, Failures: 0, Errors: 0, Skipped: 0
+[2026-12-15T14:21:14.422Z] [INFO] 
+[2026-12-15T14:21:14.422Z] [INFO] 
+[2026-12-15T14:21:14.422Z] [INFO] --- jar:3.4.2:jar (default-jar) @ spring-petclinic-rest ---
+[2026-12-15T14:21:14.422Z] [INFO] Building jar: /var/lib/jenkins/workspace/petclinic-qe@2/target/spring-petclinic-rest-3.4.3.jar
+[2026-12-15T14:21:14.422Z] [INFO] 
+[2026-12-15T14:21:14.422Z] [INFO] --- spring-boot:3.5.4:repackage (repackage) @ spring-petclinic-rest ---
+[2026-12-15T14:21:14.972Z] [INFO] Replacing main artifact /var/lib/jenkins/workspace/petclinic-qe@2/target/spring-petclinic-rest-3.4.3.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[2026-12-15T14:21:14.972Z] [INFO] The original artifact has been renamed to /var/lib/jenkins/workspace/petclinic-qe@2/target/spring-petclinic-rest-3.4.3.jar.original
+[2026-12-15T14:21:14.972Z] [INFO] 
+[2026-12-15T14:21:14.972Z] [INFO] --- jacoco:0.8.13:check (check) @ spring-petclinic-rest ---
+[2026-12-15T14:21:14.972Z] [INFO] Loading execution data file /var/lib/jenkins/workspace/petclinic-qe@2/target/jacoco.exec
+[2026-12-15T14:21:14.972Z] [INFO] Analyzed bundle 'spring-petclinic-rest' with 63 classes
+[2026-12-15T14:21:14.972Z] [INFO] All coverage checks have been met.
+[2026-12-15T14:21:14.972Z] [INFO] 
+[2026-12-15T14:21:14.972Z] [INFO] --- jacoco:0.8.13:report (report) @ spring-petclinic-rest ---
+[2026-12-15T14:21:14.972Z] [INFO] Loading execution data file /var/lib/jenkins/workspace/petclinic-qe@2/target/jacoco.exec
+[2026-12-15T14:21:14.972Z] [INFO] Analyzed bundle 'spring-petclinic-rest' with 63 classes
+[2026-12-15T14:21:15.223Z] [INFO] 
+[2026-12-15T14:21:15.223Z] [INFO] >>> surefire-report:3.2.5:report (surefire-report) > [surefire]test @ spring-petclinic-rest >>>
+[2026-12-15T14:21:15.223Z] [INFO] 
+[2026-12-15T14:21:15.223Z] [INFO] --- enforcer:3.5.0:enforce (enforce-java) @ spring-petclinic-rest ---
+[2026-12-15T14:21:15.223Z] [INFO] 
+[2026-12-15T14:21:15.223Z] [INFO] --- enforcer:3.5.0:enforce (enforce-maven) @ spring-petclinic-rest ---
+[2026-12-15T14:21:15.223Z] [INFO] 
+[2026-12-15T14:21:15.223Z] [INFO] --- jacoco:0.8.13:prepare-agent (prepare-agent) @ spring-petclinic-rest ---
+[2026-12-15T14:21:15.223Z] [INFO] argLine set to -javaagent:/var/lib/jenkins/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/var/lib/jenkins/workspace/petclinic-qe@2/target/jacoco.exec,excludes=**/org/springframework/samples/petclinic/rest/dto/**:**/org/springframework/samples/petclinic/rest/api/**
+[2026-12-15T14:21:15.223Z] [INFO] 
+[2026-12-15T14:21:15.223Z] [INFO] --- openapi-generator:7.14.0:generate (default) @ spring-petclinic-rest ---
+[2026-12-15T14:21:15.223Z] [INFO] Generating with dryRun=false
+[2026-12-15T14:21:15.223Z] [INFO] OpenAPI Generator: spring (server)
+[2026-12-15T14:21:15.223Z] [INFO] Generator 'spring' is considered stable.
+[2026-12-15T14:21:15.223Z] [INFO] ----------------------------------
+[2026-12-15T14:21:15.223Z] [INFO] Environment variable JAVA_POST_PROCESS_FILE not defined so the Java code may not be properly formatted. To define it, try 'export JAVA_POST_PROCESS_FILE="/usr/local/bin/clang-format -i"' (Linux/Mac)
+[2026-12-15T14:21:15.223Z] [INFO] NOTE: To enable file post-processing, 'enablePostProcessFile' must be set to `true` (--enable-post-process-file for CLI).
+[2026-12-15T14:21:15.223Z] [INFO] Invoker Package Name, originally not set, is now derived from api package name: org.springframework.samples.petclinic.rest
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation failingRequest
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation listOwners
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation addOwner
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation getOwner
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation updateOwner
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation deleteOwner
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation addPetToOwner
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation getOwnersPet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation updateOwnersPet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation addVisitToOwner
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation listPetTypes
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation addPetType
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation getPetType
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation updatePetType
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation deletePetType
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation listPets
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation getPet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation updatePet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation deletePet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation listVisits
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation addVisit
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation getVisit
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation updateVisit
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation deleteVisit
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation listSpecialties
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation addSpecialty
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation getSpecialty
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation updateSpecialty
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation deleteSpecialty
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation listVets
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation addVet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation getVet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation updateVet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation deleteVet
+[2026-12-15T14:21:15.223Z] [INFO] Processing operation addUser
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/OwnerFieldsDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetFieldsDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/PetTypeFieldsDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ProblemDetailDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/RoleDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/SpecialtyDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/UserDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/ValidationMessageDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VetFieldsDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitDto.java
+[2026-12-15T14:21:15.474Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/dto/VisitFieldsDto.java
+[2026-12-15T14:21:15.474Z] [WARNING] No application/json content media type found in response. Response examples can currently only be generated for application/json media type.
+[2026-12-15T14:21:15.724Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OopsApi.java
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/OwnersApi.java
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PetsApi.java
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/PettypesApi.java
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/SpecialtiesApi.java
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/UsersApi.java
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VetsApi.java
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/VisitsApi.java
+[2026-12-15T14:21:15.725Z] [INFO] Skipping generation of Webhooks.
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/pom.xml
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/README.md
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java/org/springframework/samples/petclinic/rest/api/ApiUtil.java
+[2026-12-15T14:21:15.725Z] [INFO] Skipped /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/.openapi-generator-ignore (Skipped by supportingFiles options supplied by user.)
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/.openapi-generator/VERSION
+[2026-12-15T14:21:15.725Z] [INFO] writing file /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/.openapi-generator/FILES
+[2026-12-15T14:21:15.725Z] ############################################################################################
+[2026-12-15T14:21:15.725Z] # Thanks for using OpenAPI Generator.                                                      #
+[2026-12-15T14:21:15.725Z] # We appreciate your support! Please consider donation to help us maintain this project.   #
+[2026-12-15T14:21:15.725Z] # https://opencollective.com/openapi_generator/donate                                      #
+[2026-12-15T14:21:15.725Z] ############################################################################################
+[2026-12-15T14:21:15.725Z] [INFO] 
+[2026-12-15T14:21:15.725Z] [INFO] --- build-helper:3.6.1:add-source (add-source) @ spring-petclinic-rest ---
+[2026-12-15T14:21:15.725Z] [INFO] Source directory: /var/lib/jenkins/workspace/petclinic-qe@2/target/generated-sources/openapi/src/main/java added.
+[2026-12-15T14:21:15.725Z] [INFO] 
+[2026-12-15T14:21:15.725Z] [INFO] --- spring-boot:3.5.4:build-info (default) @ spring-petclinic-rest ---
+[2026-12-15T14:21:15.725Z] [INFO] 
+[2026-12-15T14:21:15.725Z] [INFO] --- resources:3.3.1:resources (default-resources) @ spring-petclinic-rest ---
+[2026-12-15T14:21:15.725Z] [INFO] Copying 5 resources from src/main/resources to target/classes
+[2026-12-15T14:21:15.725Z] [INFO] Copying 15 resources from src/main/resources to target/classes
+[2026-12-15T14:21:15.725Z] [INFO] 
+[2026-12-15T14:21:15.725Z] [INFO] --- compiler:3.14.0:compile (default-compile) @ spring-petclinic-rest ---
+[2026-12-15T14:21:15.975Z] [INFO] Recompiling the module because of changed source code.
+[2026-12-15T14:21:15.975Z] [INFO] Compiling 107 source files with javac [debug parameters release 17] to target/classes
+[2026-12-15T14:21:17.319Z] [WARNING] Overwriting artifact's file from /var/lib/jenkins/workspace/petclinic-qe@2/target/spring-petclinic-rest-3.4.3.jar to /var/lib/jenkins/workspace/petclinic-qe@2/target/classes
+[2026-12-15T14:21:17.319Z] [INFO] 
+[2026-12-15T14:21:17.319Z] [INFO] --- resources:3.3.1:testResources (default-testResources) @ spring-petclinic-rest ---
+[2026-12-15T14:21:17.319Z] [INFO] Copying 1 resource from src/test/resources to target/test-classes
+[2026-12-15T14:21:17.319Z] [INFO] 
+[2026-12-15T14:21:17.319Z] [INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ spring-petclinic-rest ---
+[2026-12-15T14:21:17.319Z] [INFO] Recompiling the module because of changed dependency.
+[2026-12-15T14:21:17.319Z] [INFO] Compiling 22 source files with javac [debug parameters release 17] to target/test-classes
+[2026-12-15T14:21:18.231Z] [INFO] Annotation processing is enabled because one or more processors were found
+[2026-12-15T14:21:18.231Z]   on the class path. A future release of javac may disable annotation processing
+[2026-12-15T14:21:18.231Z]   unless at least one processor is specified by name (-processor), or a search
+[2026-12-15T14:21:18.231Z]   path is specified (--processor-path, --processor-module-path), or annotation
+[2026-12-15T14:21:18.231Z]   processing is enabled explicitly (-proc:only, -proc:full).
+[2026-12-15T14:21:18.231Z]   Use -Xlint:-options to suppress this message.
+[2026-12-15T14:21:18.231Z]   Use -proc:none to disable annotation processing.
+[2026-12-15T14:21:18.231Z] [INFO] 
+[2026-12-15T14:21:18.231Z] [INFO] --- surefire:3.5.3:test (default-test) @ spring-petclinic-rest ---
+[2026-12-15T14:21:18.231Z] [INFO] Skipping execution of surefire because it has already been run for this configuration
+[2026-12-15T14:21:18.231Z] [INFO] 
+[2026-12-15T14:21:18.231Z] [INFO] <<< surefire-report:3.2.5:report (surefire-report) < [surefire]test @ spring-petclinic-rest <<<
+[2026-12-15T14:21:18.231Z] [INFO] 
+[2026-12-15T14:21:18.231Z] [INFO] 
+[2026-12-15T14:21:18.231Z] [INFO] --- surefire-report:3.2.5:report (surefire-report) @ spring-petclinic-rest ---
+[2026-12-15T14:21:18.231Z] [INFO] Rendering content with org.apache.maven.skins:maven-default-skin:jar:1.3 skin.
+[2026-12-15T14:21:18.482Z] [INFO] ------------------------------------------------------------------------
+[2026-12-15T14:21:18.482Z] [INFO] BUILD SUCCESS
+[2026-12-15T14:21:18.482Z] [INFO] ------------------------------------------------------------------------
+[2026-12-15T14:21:18.482Z] [INFO] Total time:  43.762 s
+[2026-12-15T14:21:18.482Z] [INFO] Finished at: 2026-12-15T15:21:18+01:00
+[2026-12-15T14:21:18.482Z] [INFO] ------------------------------------------------------------------------
+Post stage
+[Pipeline] junit
+[2026-12-15T14:21:18.783Z] Grabando resultados de tests
+[2026-12-15T14:21:18.825Z] [Checks API] No suitable checks publisher found.
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (SonarQube Scan)
+[Pipeline] withSonarQubeEnv
+[2026-12-15T14:21:19.014Z] Injecting SonarQube environment variables using the configuration: MySonar
+[Pipeline] {
+[Pipeline] sh
+[2026-12-15T14:21:19.347Z] + mvn -B org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=petclinic-backend -Dsonar.projectName=petclinic-backend -Dsonar.coverage.jacoco.xmlReportPaths=target/site/jacoco/jacoco.xml
+[2026-12-15T14:21:20.690Z] [INFO] Scanning for projects...
+[2026-12-15T14:21:20.941Z] [INFO] 
+[2026-12-15T14:21:20.941Z] [INFO] ---------< org.springframework.samples:spring-petclinic-rest >----------
+[2026-12-15T14:21:20.941Z] [INFO] Building spring-petclinic-rest 3.4.3
+[2026-12-15T14:21:20.941Z] [INFO]   from pom.xml
+[2026-12-15T14:21:20.941Z] [INFO] --------------------------------[ jar ]---------------------------------
+[2026-12-15T14:21:21.492Z] [INFO] 
+[2026-12-15T14:21:21.492Z] [INFO] --- sonar:5.9.0.7382:sonar (default-cli) @ spring-petclinic-rest ---
+[2026-12-15T14:21:21.743Z] [WARNING] Using an unspecified version instead of an explicit plugin version may introduce breaking analysis changes at an unwanted time. It is highly recommended to use an explicit version, e.g. 'org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382'.
+[2026-12-15T14:21:21.743Z] [INFO] Java 21.0.13.1 Ubuntu (64-bit)
+[2026-12-15T14:21:21.743Z] [INFO] Linux 7.0.0-44-generic (amd64)
+[2026-12-15T14:21:22.654Z] [ERROR] Failed to query server version: GET http://localhost:9000/api/v2/analysis/version failed with HTTP 401 Unauthorized. Please check the property sonar.token or the environment variable SONAR_TOKEN.
+[2026-12-15T14:21:22.655Z] [INFO] ------------------------------------------------------------------------
+[2026-12-15T14:21:22.655Z] [INFO] BUILD FAILURE
+[2026-12-15T14:21:22.655Z] [INFO] ------------------------------------------------------------------------
+[2026-12-15T14:21:22.655Z] [INFO] Total time:  2.200 s
+[2026-12-15T14:21:22.655Z] [INFO] Finished at: 2026-12-15T15:21:22+01:00
+[2026-12-15T14:21:22.655Z] [INFO] ------------------------------------------------------------------------
+[2026-12-15T14:21:22.655Z] [ERROR] Failed to execute goal org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382:sonar (default-cli) on project spring-petclinic-rest: The scanner bootstrapping has failed! See the logs for more details. -> [Help 1]
+[2026-12-15T14:21:22.655Z] [ERROR] 
+[2026-12-15T14:21:22.655Z] [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[2026-12-15T14:21:22.655Z] [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[2026-12-15T14:21:22.655Z] [ERROR] 
+[2026-12-15T14:21:22.655Z] [ERROR] For more information about the errors and possible solutions, please read the following articles:
+[2026-12-15T14:21:22.655Z] [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[Pipeline] }
+[2026-12-15T14:21:23.000Z] WARN: Unable to locate 'report-task.txt' in the workspace. Did the SonarScanner succeed?
+[Pipeline] // withSonarQubeEnv
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Quality Gate)
+Stage "Quality Gate" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Start Backend)
+Stage "Start Backend" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Health Check)
+Stage "Health Check" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (API Tests (Newman))
+Stage "API Tests (Newman)" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Frontend + Playwright E2E)
+Stage "Frontend + Playwright E2E" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (AI Impact Analysis)
+Stage "AI Impact Analysis" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] sh
+[2026-12-15T14:21:24.928Z] + [ -f backend.pid ]
+[2026-12-15T14:21:24.928Z] + pkill -f spring-petclinic-rest-.*jar
+[2026-12-15T14:21:24.928Z] + true
+[2026-12-15T14:21:24.928Z] + pkill -f ng serve
+[2026-12-15T14:21:24.928Z] + true
+[Pipeline] archiveArtifacts
+[2026-12-15T14:21:24.994Z] Guardando archivos
+[Pipeline] publishHTML
+[2026-12-15T14:21:25.060Z] [htmlpublisher] Archiving HTML reports...
+[2026-12-15T14:21:25.061Z] [htmlpublisher] Archiving at BUILD level /var/lib/jenkins/workspace/petclinic-qe@2/reports to Newman_20Report
+[2026-12-15T14:21:25.061Z] [htmlpublisher] Specified HTML directory '/var/lib/jenkins/workspace/petclinic-qe@2/reports' does not exist.
+[2026-12-15T14:21:25.061Z] [htmlpublisher] Copying recursive using current thread
+[Pipeline] echo
+[2026-12-15T14:21:25.122Z] Pipeline fallit: mira l'stage que ha petat
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // timeout
+[Pipeline] }
+[Pipeline] // timestamps
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+ERROR: script returned exit code 1
+Finished: FAILURE
