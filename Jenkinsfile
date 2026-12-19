@@ -123,8 +123,12 @@ pipeline {
                                 echo; echo "## FITXERS DEL PROJECTE"
                                 git ls-files | grep -E "\\.(java|xml|properties|json|ts)$" | grep -v "^postman/" | head -150
 
-                                echo; echo "## DIFF DELS ULTIMS COMMITS"
-                                git diff HEAD~3 -- . ':!pom.xml' | head -300
+                                echo; echo "## CANVIS DE CODI DE LA PRACTICA (commits bc3298b..85e56bb)"
+                                git diff --stat bc3298b^ 85e56bb -- src pom.xml
+                                echo; echo "### Diff del commit 85e56bb"
+                                git diff 85e56bb^ 85e56bb -- src
+                                echo; echo "### Diff global (truncat a 400 linies)"
+                                git diff bc3298b^ 85e56bb -- src pom.xml | head -400
 
                                 echo; echo "## CODI DE SEGURETAT"
                                 for f in $SEC_DIR/security/*.java; do
@@ -137,11 +141,6 @@ pipeline {
                                 echo; echo "## SQL/HQL CONCATENAT (linies)"
                                 grep -rn 'createQuery("[^"]*" *+' $SEC_DIR | head -20
 
-                                echo; echo "## DECISIONS DE SONARQUBE SOBRE ISSUES"
-                                echo "- 8 CORS (@CrossOrigin): False Positive, necessari perque el frontend (4200) consumeix el backend (9966)."
-                                echo "- 2 CSRF desactivat i 1 PasswordEncoder: justificats (API stateless amb HTTP Basic; l'encoder ja es BCrypt)."
-                                echo "- 7 'Use the return value of merge()': acceptats, canviar-ho altera el comportament."
-                                echo "- 17 SQL dinamic (Medium) pendents: l'id es un Integer, risc practic baix."
                             } > ai-work/input.md
 
                             cd ai-work
