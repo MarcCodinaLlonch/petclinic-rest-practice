@@ -24,3 +24,11 @@ springboot-petclinic-server/
 
 # newman reports
 ./src/test/postman/reports/
+
+# Informes i fitxers generats en execucions locals i pel pipeline
+postman/reports/
+.attach_pid*
+reports/
+ai-work/
+backend.log
+backend.pid
